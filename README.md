@@ -43,8 +43,6 @@ python -m exp.exp8 ; python -m exp.exp9 ; python -m exp.exp10 ; python -m exp.ex
 bash reproduce.sh                          # tests + all experiments at the paper configuration
 ```
 
-Approximate run times at the paper configuration on 4 CPUs: exp1 109 s, exp2 173 s, exp3 64 s, exp4 162 s, exp5 66 s, exp6 49 s,
-exp7 425 s, exp8 2 s, exp9 9 s, exp10 16 s, exp11 66 s (market data cached after the first download).
 Every experiment overwrites its files in `results/` (aggregate check tables `exp*_checks.csv`, summary tables and static `.png` figures).
 
 ## Layout
