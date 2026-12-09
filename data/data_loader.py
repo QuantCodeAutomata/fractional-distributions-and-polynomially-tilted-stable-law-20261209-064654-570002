@@ -233,6 +233,9 @@ def load_close(asset: str, start_date: str, end_date: str) -> tuple[pd.Series, d
         return close, {"asset": asset, "source": "yahoo", "symbol": YAHOO_SYMBOLS[asset]}
     ticker = DATALOADER_SYMBOLS[asset]
     bars, meta = load_ohlcv([ticker], start_date, end_date, "1d", identity_date=end_date)
+    if ticker.startswith("X:"):
+        # Crypto daily bars are stamped at UTC midnight, so the New York date would fall on the previous day.
+        bars["date"] = bars["timestamp"].dt.tz_convert("UTC").dt.normalize().dt.tz_localize(None)
     close = bars.set_index("date")["close"].astype(float).rename("close")
     sources = {d["ticker"]: d.get("data_source") for d in meta["ticker_details"]}
     return close, {"asset": asset, "source": sources.get(ticker, "dataloader"), "symbol": ticker,
