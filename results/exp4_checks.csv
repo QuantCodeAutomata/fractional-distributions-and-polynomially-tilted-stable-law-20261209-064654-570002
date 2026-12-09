@@ -148,647 +148,647 @@ scipy_levy_stable_convention_alpha2,pdf(0) = 1/(2 sqrt(pi)): cf exp(-t^2),0.2820
 sas_cf_vs_exp_minus_t_alpha,alpha=0.5,2.682591460079209e-08,0.0,2.682591460079209e-08,,0.005,True
 sas_density_vs_levy_stable,alpha=0.5,1.9872992140790302e-14,0.0,1.9872992140790302e-14,,0.005,True
 sas_fft_density_vs_levy_stable,alpha=0.5,0.001379832015859811,0.0,0.001379832015859811,,0.005,True
-sas_mc_empirical_cf_zscore,alpha=0.5,2.608162616370604,0.0,2.608162616370604,2.608162616370604,4.5,True
+sas_mc_empirical_cf_zscore,alpha=0.5,0.8755199291209109,0.0,0.8755199291209109,0.8755199291209109,4.5,True
 sas_cf_vs_exp_minus_t_alpha,alpha=1.0,1.4864702801986596e-08,0.0,1.4864702801986596e-08,,0.005,True
 sas_density_vs_levy_stable,alpha=1.0,8.186057387504775e-11,0.0,8.186057387504775e-11,,0.005,True
 sas_fft_density_vs_levy_stable,alpha=1.0,0.00016442944804923032,0.0,0.00016442944804923032,,0.005,True
-sas_mc_empirical_cf_zscore,alpha=1.0,1.1185004796682363,0.0,1.1185004796682363,1.1185004796682363,4.5,True
+sas_mc_empirical_cf_zscore,alpha=1.0,0.636453717366147,0.0,0.636453717366147,0.636453717366147,4.5,True
 sas_cf_vs_exp_minus_t_alpha,alpha=1.5,3.857476825741557e-07,0.0,3.857476825741557e-07,,0.005,True
 sas_density_vs_levy_stable,alpha=1.5,2.660736037746192e-09,0.0,2.660736037746192e-09,,0.005,True
 sas_fft_density_vs_levy_stable,alpha=1.5,1.431591121935083e-05,0.0,1.431591121935083e-05,,0.005,True
-sas_mc_empirical_cf_zscore,alpha=1.5,1.6345676153232163,0.0,1.6345676153232163,1.6345676153232163,4.5,True
+sas_mc_empirical_cf_zscore,alpha=1.5,0.7863058285824142,0.0,0.7863058285824142,0.7863058285824142,4.5,True
 sas_cf_vs_exp_minus_t_alpha,alpha=1.9,0.0004123238739351942,0.0,0.0004123238739351942,,0.005,True
 sas_density_vs_levy_stable,alpha=1.9,5.999507346643451e-06,0.0,5.999507346643451e-06,,0.005,True
 sas_fft_density_vs_levy_stable,alpha=1.9,6.342371636769428e-06,0.0,6.342371636769428e-06,,0.005,True
-sas_mc_empirical_cf_zscore,alpha=1.9,1.3275599243362675,0.0,1.3275599243362675,1.3275599243362675,4.5,True
+sas_mc_empirical_cf_zscore,alpha=1.9,0.2486206534198145,0.0,0.2486206534198145,0.2486206534198145,4.5,True
 gennorm_density_max_abs_err,alpha=0.5,0.0004818628138773817,0.0,0.0004818628138773817,,0.005,True
 gennorm_scale_ratio_at_0,alpha=0.5,0.9980725487444905,1.0,0.001927451255509527,,0.015,True
 gennorm_variance,alpha=0.5,120.00000000000009,119.99999999999999,9.947598300641403e-14,,1e-09,True
-gennorm_mc_ks,alpha=0.5,0.8870778742623462,0.0,0.8870778742623462,0.8870778742623462,1.95,True
+gennorm_mc_ks,alpha=0.5,1.4868277851154965,0.0,1.4868277851154965,1.4868277851154965,1.95,True
 gennorm_density_max_abs_err,alpha=1.0,0.00019225875458134256,0.0,0.00019225875458134256,,0.005,True
 gennorm_scale_ratio_at_0,alpha=1.0,0.9996154824908373,1.0,0.0003845175091626851,,0.015,True
 gennorm_variance,alpha=1.0,1.9999999999999998,2.0,2.220446049250313e-16,,1e-09,True
-gennorm_mc_ks,alpha=1.0,0.6895205455678266,0.0,0.6895205455678266,0.6895205455678266,1.95,True
+gennorm_mc_ks,alpha=1.0,0.7817521395008242,0.0,0.7817521395008242,0.7817521395008242,1.95,True
 gennorm_density_max_abs_err,alpha=1.5,0.0002778944368196923,0.0,0.0002778944368196923,,0.005,True
 gennorm_scale_ratio_at_0,alpha=1.5,0.9994982642104475,1.0,0.0005017357895524821,,0.015,True
 gennorm_variance,alpha=1.5,0.7384881116216482,0.7384881116216483,1.1102230246251565e-16,,1e-09,True
-gennorm_mc_ks,alpha=1.5,1.1118634289570086,0.0,1.1118634289570086,1.1118634289570086,1.95,True
+gennorm_mc_ks,alpha=1.5,0.5860779277454542,0.0,0.5860779277454542,0.5860779277454542,1.95,True
 gennorm_density_max_abs_err,alpha=1.9,0.0026583061567012622,0.0,0.0026583061567012622,,0.005,True
 gennorm_scale_ratio_at_0,alpha=1.9,1.0032279403800435,1.0,0.0032279403800434814,,0.015,True
 gennorm_variance,alpha=1.9,0.5286613801860164,0.5286613801860163,1.1102230246251565e-16,,1e-09,True
-gennorm_mc_ks,alpha=1.9,0.716772934672589,0.0,0.716772934672589,0.716772934672589,1.95,True
+gennorm_mc_ks,alpha=1.9,0.651892092706885,0.0,0.651892092706885,0.651892092706885,1.95,True
 student_density_max_abs_err,k=2.0,3.804336378365747e-06,0.0,3.804336378365747e-06,,0.005,True
-student_mc_ks,k=2.0,0.8890460408163338,0.0,0.8890460408163338,0.8890460408163338,1.95,True
+student_mc_ks,k=2.0,0.6440083401469954,0.0,0.6440083401469954,0.6440083401469954,1.95,True
 student_density_max_abs_err,k=3.0,1.788561759807905e-08,0.0,1.788561759807905e-08,,0.005,True
-student_mc_ks,k=3.0,0.7758098247393954,0.0,0.7758098247393954,0.7758098247393954,1.95,True
+student_mc_ks,k=3.0,0.5797370880541441,0.0,0.5797370880541441,0.5797370880541441,1.95,True
 student_density_max_abs_err,k=5.0,1.1974199409792163e-11,0.0,1.1974199409792163e-11,,0.005,True
-student_mc_ks,k=5.0,0.7330458643179298,0.0,0.7330458643179298,0.7330458643179298,1.95,True
+student_mc_ks,k=5.0,1.0442829422482314,0.0,1.0442829422482314,1.0442829422482314,1.95,True
 student_density_max_abs_err,k=10.0,2.365330153963896e-13,0.0,2.365330153963896e-13,,0.005,True
-student_mc_ks,k=10.0,0.8416469577388362,0.0,0.8416469577388362,0.8416469577388362,1.95,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=2.0",-1.0017584539199058,0.0,1.0017584539199058,-1.0017584539199058,4.5,True
+student_mc_ks,k=10.0,0.8486949054354875,0.0,0.8486949054354875,0.8486949054354875,1.95,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=2.0",0.898,0.0,0.898,0.898,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=2.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=2.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=2.0, q=2.0",1.0,1.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=2.0, q=3.0",1.0,1.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=2.0, q=4.0",1.0,1.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=2.0",0.7712337723731775,0.0,0.7712337723731775,0.7712337723731775,4.5,True
-divergence_flagged_beyond_threshold,"alpha=0.5, k=2.0, q=2.25, max-term share=0.368",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=0.5, k=2.0",0.25697655167369804,0.0,0.25697655167369804,0.25697655167369804,4.5,True
+divergence_flagged_beyond_threshold,"alpha=0.5, k=2.0, q=2.25, max-term share=0.261",1.0,1.0,0.0,,0.0,True
 spd_estimator_bias_central_density,"alpha=0.5, k=2.0",0.990896735670072,1.0,0.00910326432992803,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=2.0",1.0543315640189441,1.051005384936552,0.003326179082392189,,0.04606229640584326,True
-spd_affine_invariance,"alpha=0.5, k=2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=2.0",1.8189894035458565e-12,0.0,1.8189894035458565e-12,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=3.0",-0.15652475842498528,0.0,0.15652475842498528,-0.15652475842498528,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=2.0",1.0486346127286654,1.051005384936552,0.0023707722078865068,,0.030430702455383145,True
+spd_affine_invariance,"alpha=0.5, k=2.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=2.0",1.4551915228366852e-11,0.0,1.4551915228366852e-11,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=3.0",0.224,0.0,0.224,0.224,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=3.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=3.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=3.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=3.0, q=3.0",1.0,1.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=3.0, q=4.0",1.0,1.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=3.0",0.9985905123484301,0.0,0.9985905123484301,0.9985905123484301,4.5,True
-divergence_flagged_beyond_threshold,"alpha=0.5, k=3.0, q=3.75, max-term share=0.548",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=0.5, k=3.0",0.5012612106960467,0.0,0.5012612106960467,0.5012612106960467,4.5,True
+divergence_flagged_beyond_threshold,"alpha=0.5, k=3.0, q=3.75, max-term share=0.55",1.0,1.0,0.0,,0.0,True
 spd_estimator_bias_central_density,"alpha=0.5, k=3.0",0.9979155885450645,1.0,0.002084411454935542,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=3.0",1.2208419995602051,1.2226215537502796,0.0017795541900744727,,0.05134042381260017,True
-spd_affine_invariance,"alpha=0.5, k=3.0",1.1102230246251565e-16,0.0,1.1102230246251565e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=3.0",1.4210854715202004e-14,0.0,1.4210854715202004e-14,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=5.0",0.7065974808899336,0.0,0.7065974808899336,0.7065974808899336,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=3.0",1.2187983002858416,1.2226215537502796,0.0038232534644380145,,0.02667198548518378,True
+spd_affine_invariance,"alpha=0.5, k=3.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=3.0",4.547473508864641e-13,0.0,4.547473508864641e-13,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=5.0",0.944,0.0,0.944,0.944,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=5.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=5.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=5.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=5.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=5.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=5.0",1.214004073437757,0.0,1.214004073437757,1.214004073437757,4.5,True
-divergence_flagged_beyond_threshold,"alpha=0.5, k=5.0, q=6.75, max-term share=0.716",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=0.5, k=5.0",0.4081956598589614,0.0,0.4081956598589614,0.4081956598589614,4.5,True
+divergence_flagged_beyond_threshold,"alpha=0.5, k=5.0, q=6.75, max-term share=0.399",1.0,1.0,0.0,,0.0,True
 shape_var_formula_vs_src,"alpha=0.5, k=5.0",0.29761904761904723,0.29761904761904723,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=0.5, k=5.0",102.00000000000013,102.00000000000013,0.0,,1.0200000000000013e-07,True
 shape_spd_formula_vs_src,"alpha=0.5, k=5.0",0.7455327387528009,0.7455327387528008,1.1102230246251565e-16,,1e-09,True
 spd_formula_vs_quadrature,"alpha=0.5, k=5.0",0.7455327387529389,0.7455327387528009,1.3800072196090696e-13,,0.007455327387528009,True
 spd_estimator_bias_central_density,"alpha=0.5, k=5.0",0.9999648199648157,1.0,3.5180035184323444e-05,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=5.0",1.3628493054452804,1.3665360068850978,0.003686701439817419,,0.059782960874347535,True
-mc_shape_sd,"alpha=0.5, k=5.0",0.5424528252034426,0.5455447255899806,0.003091900386537949,,0.017958965322800464,True
-mc_shape_spd_vs_estimator_population,"alpha=0.5, k=5.0",0.739287689853481,0.7455065108849585,0.006218821031477417,,0.038369457200858555,True
-spd_affine_invariance,"alpha=0.5, k=5.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=5.0",3.552713678800501e-15,0.0,3.552713678800501e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=10.0",-0.7289581606649315,0.0,0.7289581606649315,-0.7289581606649315,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=5.0",1.3654668237217364,1.3665360068850978,0.0010691831633613536,,0.032342347843491506,True
+mc_shape_sd,"alpha=0.5, k=5.0",0.543205901691389,0.5455447255899806,0.0023388238985915244,,0.012947101940350711,True
+mc_shape_spd_vs_estimator_population,"alpha=0.5, k=5.0",0.7417376871704651,0.7455065108849585,0.0037688237144933856,,0.023409095155186094,True
+spd_affine_invariance,"alpha=0.5, k=5.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=5.0",7.105427357601002e-15,0.0,7.105427357601002e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=10.0",-2.704,0.0,2.704,-2.704,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=10.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=10.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=10.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=10.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=10.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=10.0",1.3317584511203615,0.0,1.3317584511203615,1.3317584511203615,4.5,True
-divergence_flagged_beyond_threshold,"alpha=0.5, k=10.0, q=14.2, max-term share=0.62",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=0.5, k=10.0",0.3626259257711588,0.0,0.3626259257711588,0.3626259257711588,4.5,True
+divergence_flagged_beyond_threshold,"alpha=0.5, k=10.0, q=14.2, max-term share=0.218",1.0,1.0,0.0,,0.0,True
 shape_var_formula_vs_src,"alpha=0.5, k=10.0",0.1225490196078442,0.1225490196078442,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=0.5, k=10.0",4.1328671328670366,4.132867132867035,1.7763568394002505e-15,,4.132867132867035e-09,True
 shape_spd_formula_vs_src,"alpha=0.5, k=10.0",0.5176176845661636,0.5176176845661636,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=0.5, k=10.0",0.517617684566142,0.5176176845661636,2.1649348980190553e-14,,0.005176176845661636,True
 spd_estimator_bias_central_density,"alpha=0.5, k=10.0",1.000351920856177,1.0,0.00035192085617707924,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=10.0",1.4642642117574969,1.4791322134222602,0.01486800166476332,,0.08474967300961991,True
-mc_shape_sd,"alpha=0.5, k=10.0",0.35001933305286126,0.35007002100700396,5.0687954142702996e-05,,0.010281735416533133,True
-mc_shape_spd_vs_estimator_population,"alpha=0.5, k=10.0",0.5125039430941601,0.5177998450248669,0.005295901930706726,,0.030272083819294037,True
-mc_shape_exkurt,"alpha=0.5, k=10.0",3.8469796646368315,4.1328671328670366,0.28588746823020506,,1.6082300736173503,True
-spd_affine_invariance,"alpha=0.5, k=10.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=10.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=-1.0",1.8782971010998233,0.0,1.8782971010998233,1.8782971010998233,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=10.0",1.4722900690423866,1.4791322134222602,0.006842144379873627,,0.02713617806631078,True
+mc_shape_sd,"alpha=0.5, k=10.0",0.35014568729692763,0.35007002100700396,7.566628992367042e-05,,0.006352809497563764,True
+mc_shape_spd_vs_estimator_population,"alpha=0.5, k=10.0",0.5155172030130654,0.5177998450248669,0.0022826420118015056,,0.01158298148959653,True
+mc_shape_exkurt,"alpha=0.5, k=10.0",4.016565800742009,4.1328671328670366,0.11630133212502791,,0.6718408151561284,True
+spd_affine_invariance,"alpha=0.5, k=10.0",1.1102230246251565e-15,0.0,1.1102230246251565e-15,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=10.0",3.552713678800501e-15,0.0,3.552713678800501e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=-1.0",-2.228,0.0,2.228,-2.228,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-1.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-1.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-1.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-1.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-1.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=-1.0",1.5593650747844359,0.0,1.5593650747844359,1.5593650747844359,4.5,True
+abs_moment_mc_zscore,"alpha=0.5, k=-1.0",1.2327568987644772,0.0,1.2327568987644772,1.2327568987644772,4.5,True
 shape_var_formula_vs_src,"alpha=0.5, k=-1.0",120.00000000000009,120.00000000000009,0.0,,1.200000000000001e-07,True
 shape_exkurt_formula_vs_src,"alpha=0.5, k=-1.0",22.199999999999964,22.199999999999964,0.0,,2.2199999999999964e-08,True
 shape_spd_formula_vs_src,"alpha=0.5, k=-1.0",2.7386127875258315,2.7386127875258315,0.0,,2.7386127875258318e-09,True
 spd_formula_vs_quadrature,"alpha=0.5, k=-1.0",2.7333342448701603,2.7386127875258315,0.005278542655671181,,0.027386127875258317,True
 spd_estimator_bias_central_density,"alpha=0.5, k=-1.0",0.6949308191526048,1.0,0.3050691808473952,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=-1.0",0.17213569219597483,0.1733978434681842,0.001262151272209383,,0.007030407943907597,True
-mc_shape_sd,"alpha=0.5, k=-1.0",10.88030453044021,10.954451150103326,0.0741466196631162,,0.5648184144822979,True
-mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-1.0",1.8728575462326034,1.899478205805487,0.02662065957288373,,0.1139941663241628,True
-mc_shape_exkurt,"alpha=0.5, k=-1.0",18.781601960831576,22.199999999999964,3.4183980391683875,,4.115267889338789,True
-spd_affine_invariance,"alpha=0.5, k=-1.0",0.0,0.0,0.0,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=-1.0",7.105427357601002e-15,0.0,7.105427357601002e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=-2.0",0.6976532089799344,0.0,0.6976532089799344,0.6976532089799344,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=-1.0",0.17376576862023102,0.1733978434681842,0.00036792515204681076,,0.005287522999231485,True
+mc_shape_sd,"alpha=0.5, k=-1.0",10.920691585335156,10.954451150103326,0.03375956476816988,,0.30722660175564753,True
+mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-1.0",1.8976778426564962,1.899478205805487,0.0018003631489909022,,0.0756550664358713,True
+mc_shape_exkurt,"alpha=0.5, k=-1.0",22.48664848070349,22.199999999999964,0.28664848070352633,,6.1998046341047655,True
+spd_affine_invariance,"alpha=0.5, k=-1.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=-1.0",0.0,0.0,0.0,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=-2.0",-0.648,0.0,0.648,-0.648,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-2.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-2.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-2.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-2.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-2.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=-2.0",0.35104031446350753,0.0,0.35104031446350753,0.35104031446350753,4.5,True
+abs_moment_mc_zscore,"alpha=0.5, k=-2.0",1.8512390819562785,0.0,1.8512390819562785,1.8512390819562785,4.5,True
 shape_var_formula_vs_src,"alpha=0.5, k=-2.0",52.5,52.5,0.0,,5.25e-08,True
 shape_exkurt_formula_vs_src,"alpha=0.5, k=-2.0",11.142857142857121,11.142857142857121,0.0,,1.1142857142857121e-08,True
 shape_spd_formula_vs_src,"alpha=0.5, k=-2.0",1.0872352440145021,1.0872352440145021,0.0,,1.0872352440145023e-09,True
 spd_formula_vs_quadrature,"alpha=0.5, k=-2.0",1.0872333182430034,1.0872352440145021,1.925771498711981e-06,,0.010872352440145021,True
 spd_estimator_bias_central_density,"alpha=0.5, k=-2.0",0.940656066256198,1.0,0.05934393374380198,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=-2.0",0.1411273318533866,0.1411477507145845,2.0418861197885052e-05,,0.0064126504434706515,True
-mc_shape_sd,"alpha=0.5, k=-2.0",7.252522998966107,7.245688373094719,0.006834625871388056,,0.18936707124975846,True
-mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-2.0",1.0234952844115663,1.0227126162411366,0.0007826681704297123,,0.04633375211758499,True
-mc_shape_exkurt,"alpha=0.5, k=-2.0",10.733550849173428,11.142857142857121,0.4093062936836933,,2.339412738265141,True
-spd_affine_invariance,"alpha=0.5, k=-2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=-2.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=-3.0",-1.0375355415599024,0.0,1.0375355415599024,-1.0375355415599024,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=-2.0",0.1407712034601683,0.1411477507145845,0.0003765472544161874,,0.0037039209133526074,True
+mc_shape_sd,"alpha=0.5, k=-2.0",7.228958911560467,7.245688373094719,0.016729461534252366,,0.12415351314816095,True
+mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-2.0",1.017632185301151,1.0227126162411366,0.0050804309399856695,,0.028943354682895384,True
+mc_shape_exkurt,"alpha=0.5, k=-2.0",10.57066610124745,11.142857142857121,0.5721910416096705,,1.7957197603159676,True
+spd_affine_invariance,"alpha=0.5, k=-2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=-2.0",7.105427357601002e-15,0.0,7.105427357601002e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=-3.0",1.7,0.0,1.7,1.7,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-3.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-3.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-3.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-3.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-3.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=-3.0",1.4276259750706488,0.0,1.4276259750706488,1.4276259750706488,4.5,True
+abs_moment_mc_zscore,"alpha=0.5, k=-3.0",1.5523497420857018,0.0,1.5523497420857018,1.5523497420857018,4.5,True
 shape_var_formula_vs_src,"alpha=0.5, k=-3.0",37.33333333333331,37.33333333333331,0.0,,3.733333333333331e-08,True
 shape_exkurt_formula_vs_src,"alpha=0.5, k=-3.0",7.214285714285751,7.214285714285751,0.0,,7.214285714285751e-09,True
 shape_spd_formula_vs_src,"alpha=0.5, k=-3.0",0.7937253933193764,0.7937253933193762,2.220446049250313e-16,,1e-09,True
 spd_formula_vs_quadrature,"alpha=0.5, k=-3.0",0.7937253750495413,0.7937253933193764,1.8269835089235187e-08,,0.007937253933193764,True
 spd_estimator_bias_central_density,"alpha=0.5, k=-3.0",0.9818534592530282,1.0,0.01814654074697175,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=-3.0",0.12693271851555077,0.12754650284016905,0.0006137843246182828,,0.005719767019398307,True
-mc_shape_sd,"alpha=0.5, k=-3.0",6.120465982925358,6.110100926607784,0.010365056317573895,,0.16874234939238694,True
-mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-3.0",0.7769140113635741,0.7793220051892993,0.0024079938257252076,,0.04089492265971769,True
-mc_shape_exkurt,"alpha=0.5, k=-3.0",7.438912729002949,7.214285714285751,0.22462701471719804,,1.7655872794135907,True
-spd_affine_invariance,"alpha=0.5, k=-3.0",0.0,0.0,0.0,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=-3.0",5.329070518200751e-15,0.0,5.329070518200751e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=-6.0",0.23255106965997813,0.0,0.23255106965997813,0.23255106965997813,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=-3.0",0.12814449711875167,0.12754650284016905,0.0005979942785826198,,0.0031400300950169676,True
+mc_shape_sd,"alpha=0.5, k=-3.0",6.1046923443358185,6.110100926607784,0.005408582271965834,,0.11337858535268483,True
+mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-3.0",0.7822749136833204,0.7793220051892993,0.002952908494021078,,0.019004646505528924,True
+mc_shape_exkurt,"alpha=0.5, k=-3.0",7.121083249917203,7.214285714285751,0.09320246436854784,,0.9222944357388674,True
+spd_affine_invariance,"alpha=0.5, k=-3.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=-3.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=-6.0",-1.262,0.0,1.262,-1.262,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-6.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-6.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-6.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-6.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-6.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=-6.0",2.1898221216475844,0.0,2.1898221216475844,2.1898221216475844,4.5,True
+abs_moment_mc_zscore,"alpha=0.5, k=-6.0",1.4889044284196837,0.0,1.4889044284196837,1.4889044284196837,4.5,True
 shape_var_formula_vs_src,"alpha=0.5, k=-6.0",25.277777777777867,25.277777777777867,0.0,,2.5277777777777867e-08,True
 shape_exkurt_formula_vs_src,"alpha=0.5, k=-6.0",3.389010989010952,3.389010989010952,0.0,,3.3890109890109523e-09,True
 shape_spd_formula_vs_src,"alpha=0.5, k=-6.0",0.5701938066597676,0.5701938066597676,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=0.5, k=-6.0",0.5701938066545418,0.5701938066597676,5.225819776910612e-12,,0.005701938066597676,True
 spd_estimator_bias_central_density,"alpha=0.5, k=-6.0",0.9985460646885913,1.0,0.001453935311408694,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=-6.0",0.11248216682992422,0.11324555236582334,0.0007633855358991221,,0.0048192510070302185,True
-mc_shape_sd,"alpha=0.5, k=-6.0",5.0532570346294605,5.027701042999461,0.02555599162999922,,0.09165099011993512,True
-mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-6.0",0.5684008872303745,0.5693647817447002,0.0009638945143256583,,0.024865526132903878,True
-mc_shape_exkurt,"alpha=0.5, k=-6.0",3.2531303742075104,3.389010989010952,0.1358806148034417,,0.6830096979919956,True
-spd_affine_invariance,"alpha=0.5, k=-6.0",0.0,0.0,0.0,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=-6.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=0.5, k=-10.0",2.477563319069767,0.0,2.477563319069767,2.477563319069767,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=-6.0",0.11346892478813367,0.11324555236582334,0.00022337242231032506,,0.0026021643973547434,True
+mc_shape_sd,"alpha=0.5, k=-6.0",5.019705738929356,5.027701042999461,0.007995304070105291,,0.09115252256521236,True
+mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-6.0",0.5695758684753333,0.5693647817447002,0.00021108673063308103,,0.013048465663711602,True
+mc_shape_exkurt,"alpha=0.5, k=-6.0",3.4138174047238268,3.389010989010952,0.024806415712874674,,0.3422065775929425,True
+spd_affine_invariance,"alpha=0.5, k=-6.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=-6.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=0.5, k=-10.0",-0.03,0.0,0.03,-0.03,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-10.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-10.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-10.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-10.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=0.5, k=-10.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=0.5, k=-10.0",1.1484288950054513,0.0,1.1484288950054513,1.1484288950054513,4.5,True
+abs_moment_mc_zscore,"alpha=0.5, k=-10.0",1.790857317338801,0.0,1.790857317338801,1.790857317338801,4.5,True
 shape_var_formula_vs_src,"alpha=0.5, k=-10.0",21.251999999999963,21.251999999999963,0.0,,2.1251999999999964e-08,True
 shape_exkurt_formula_vs_src,"alpha=0.5, k=-10.0",1.9548277809147558,1.9548277809147576,1.7763568394002505e-15,,1.954827780914758e-09,True
 shape_spd_formula_vs_src,"alpha=0.5, k=-10.0",0.496210386084812,0.496210386084812,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=0.5, k=-10.0",0.49621038608469414,0.496210386084812,1.1785017406396037e-13,,0.00496210386084812,True
 spd_estimator_bias_central_density,"alpha=0.5, k=-10.0",1.0000824344157053,1.0,8.243441570532362e-05,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=0.5, k=-10.0",0.10766622778338057,0.1076469541077603,1.927367562026827e-05,,0.00413434669505486,True
-mc_shape_sd,"alpha=0.5, k=-10.0",4.607788187643228,4.609989154000252,0.002200966357023937,,0.14061231782988307,True
-mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-10.0",0.4961215685602909,0.4962512908979379,0.00012972233764702024,,0.024296523428243424,True
-mc_shape_exkurt,"alpha=0.5, k=-10.0",1.8550438925175865,1.9548277809147558,0.09978388839716934,,0.272487899098942,True
-spd_affine_invariance,"alpha=0.5, k=-10.0",0.0,0.0,0.0,,1e-09,True
-exkurt_affine_invariance,"alpha=0.5, k=-10.0",2.6645352591003757e-15,0.0,2.6645352591003757e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=2.0",0.6529318494299386,0.0,0.6529318494299386,0.6529318494299386,4.5,True
+mc_central_density_vs_estimator_population,"alpha=0.5, k=-10.0",0.10713691416101281,0.1076469541077603,0.0005100399467474898,,0.0032106850206767637,True
+mc_shape_sd,"alpha=0.5, k=-10.0",4.614602190423468,4.609989154000252,0.004613036423215533,,0.07665302160795649,True
+mc_shape_spd_vs_estimator_population,"alpha=0.5, k=-10.0",0.4943864612263309,0.4962512908979379,0.0018648296716070045,,0.013717860983752949,True
+mc_shape_exkurt,"alpha=0.5, k=-10.0",1.939218326191649,1.9548277809147558,0.01560945472310693,,0.1664864454551462,True
+spd_affine_invariance,"alpha=0.5, k=-10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=0.5, k=-10.0",0.0,0.0,0.0,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=2.0",-0.824,0.0,0.824,-0.824,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=2.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=2.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=2.0, q=2.0",1.0,1.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=2.0, q=3.0",1.0,1.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=2.0, q=4.0",1.0,1.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=2.0",0.875308690633548,0.0,0.875308690633548,0.875308690633548,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.0, k=2.0, q=3, max-term share=0.429",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.0, k=2.0",0.5979294377697384,0.0,0.5979294377697384,0.5979294377697384,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.0, k=2.0, q=3, max-term share=0.948",1.0,1.0,0.0,,0.0,True
 spd_estimator_bias_central_density,"alpha=1.0, k=2.0",1.000501246223238,1.0,0.0005012462232381054,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=2.0",0.3538723883734962,0.35373441413830936,0.00013797423518685514,,0.012776049449643823,True
-spd_affine_invariance,"alpha=1.0, k=2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.0, k=2.0",2.842170943040401e-14,0.0,2.842170943040401e-14,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=3.0",-0.31752165280497013,0.0,0.31752165280497013,-0.31752165280497013,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=2.0",0.35366669132466055,0.35373441413830936,6.772281364880728e-05,,0.011376698663909777,True
+spd_affine_invariance,"alpha=1.0, k=2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.0, k=2.0",0.0,0.0,0.0,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=3.0",-0.06,0.0,0.06,-0.06,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=3.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=3.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=3.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=3.0, q=3.0",1.0,1.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=3.0, q=4.0",1.0,1.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=3.0",1.093760421247699,0.0,1.093760421247699,1.093760421247699,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.0, k=3.0, q=4.5, max-term share=0.627",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.0, k=3.0",0.38601238540220667,0.0,0.38601238540220667,0.38601238540220667,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.0, k=3.0, q=4.5, max-term share=0.188",1.0,1.0,0.0,,0.0,True
 spd_estimator_bias_central_density,"alpha=1.0, k=3.0",1.000452148807475,1.0,0.0004521488074749058,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=3.0",0.3678422572283112,0.36771880330996026,0.00012345391835094643,,0.016253158963042542,True
-spd_affine_invariance,"alpha=1.0, k=3.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.0, k=3.0",7.105427357601002e-15,0.0,7.105427357601002e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=5.0",1.614441079754848,0.0,1.614441079754848,1.614441079754848,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=3.0",0.3688876728599852,0.36771880330996026,0.0011688695500249313,,0.008755880507957715,True
+spd_affine_invariance,"alpha=1.0, k=3.0",3.3306690738754696e-16,0.0,3.3306690738754696e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.0, k=3.0",1.4210854715202004e-14,0.0,1.4210854715202004e-14,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=5.0",0.4,0.0,0.4,0.4,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=5.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=5.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=5.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=5.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=5.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=5.0",0.4378764556017659,0.0,0.4378764556017659,0.4378764556017659,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.0, k=5.0, q=7.5, max-term share=0.925",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.0, k=5.0",0.7354847833798509,0.0,0.7354847833798509,0.7354847833798509,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.0, k=5.0, q=7.5, max-term share=0.416",1.0,1.0,0.0,,0.0,True
 shape_var_formula_vs_src,"alpha=1.0, k=5.0",1.6666666666666663,1.6666666666666663,0.0,,1.6666666666666665e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.0, k=5.0",5.999999999999998,6.000000000000002,3.552713678800501e-15,,6.0000000000000024e-09,True
 shape_spd_formula_vs_src,"alpha=1.0, k=5.0",0.49007012926381494,0.49007012926381494,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.0, k=5.0",0.4900701292792736,0.49007012926381494,1.545868988372945e-11,,0.004900701292638149,True
 spd_estimator_bias_central_density,"alpha=1.0, k=5.0",1.0003968556573042,1.0,0.0003968556573041848,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=5.0",0.37695487911865744,0.37975733889687996,0.0028024597782225213,,0.012797023371578628,True
-mc_shape_sd,"alpha=1.0, k=5.0",1.286633242006626,1.2909944487358054,0.00436120672917939,,0.04014017231995612,True
-mc_shape_spd_vs_estimator_population,"alpha=1.0, k=5.0",0.4850237101430347,0.490264616382554,0.005240906239519283,,0.022806805731733364,True
-spd_affine_invariance,"alpha=1.0, k=5.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.0, k=5.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=10.0",0.22807893370497856,0.0,0.22807893370497856,0.22807893370497856,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=5.0",0.3802284277157203,0.37975733889687996,0.00047108881884033726,,0.010557360496975844,True
+mc_shape_sd,"alpha=1.0, k=5.0",1.293381513860812,1.2909944487358054,0.0023870651250066377,,0.024420346017953298,True
+mc_shape_spd_vs_estimator_population,"alpha=1.0, k=5.0",0.4917829082195371,0.490264616382554,0.0015182918369830989,,0.015179447304888086,True
+spd_affine_invariance,"alpha=1.0, k=5.0",3.3306690738754696e-16,0.0,3.3306690738754696e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.0, k=5.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=10.0",0.098,0.0,0.098,0.098,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=10.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=10.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=10.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=10.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=10.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=10.0",0.9253346827576863,0.0,0.9253346827576863,0.9253346827576863,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.0, k=10.0, q=15, max-term share=0.301",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.0, k=10.0",0.541919539445139,0.0,0.541919539445139,0.541919539445139,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.0, k=10.0, q=15, max-term share=0.97",1.0,1.0,0.0,,0.0,True
 shape_var_formula_vs_src,"alpha=1.0, k=10.0",1.250000000000001,1.250000000000001,0.0,,1.2500000000000013e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.0, k=10.0",0.9999999999999956,0.999999999999996,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.0, k=10.0",0.43503639858156834,0.4350363985815684,5.551115123125783e-17,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.0, k=10.0",0.4350363985813033,0.43503639858156834,2.650657471292561e-13,,0.004350363985815684,True
 spd_estimator_bias_central_density,"alpha=1.0, k=10.0",1.0003536757874203,1.0,0.0003536757874202934,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=10.0",0.38986467008884096,0.38924600217988564,0.0006186679089553171,,0.020351104763942106,True
-mc_shape_sd,"alpha=1.0, k=10.0",1.1190392700050624,1.1180339887498953,0.0010052812551670787,,0.021955867069279142,True
-mc_shape_spd_vs_estimator_population,"alpha=1.0, k=10.0",0.4362721731253421,0.435190260422128,0.0010819127032141163,,0.023121912350942034,True
-mc_shape_exkurt,"alpha=1.0, k=10.0",0.9220074434673184,0.9999999999999956,0.07799255653267712,,0.18978371526703558,True
-spd_affine_invariance,"alpha=1.0, k=10.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.0, k=10.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=-1.0",-1.8335757415498275,0.0,1.8335757415498275,-1.8335757415498275,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=10.0",0.3898222635598655,0.38924600217988564,0.0005762613799798477,,0.010718413779684837,True
+mc_shape_sd,"alpha=1.0, k=10.0",1.1174991952960656,1.1180339887498953,0.0005347934538297849,,0.015275050135540461,True
+mc_shape_spd_vs_estimator_population,"alpha=1.0, k=10.0",0.4356234140639903,0.435190260422128,0.000433153641862305,,0.011519923805531991,True
+mc_shape_exkurt,"alpha=1.0, k=10.0",1.0151766322785867,0.9999999999999956,0.015176632278591118,,0.17603661101586315,True
+spd_affine_invariance,"alpha=1.0, k=10.0",5.551115123125783e-16,0.0,5.551115123125783e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.0, k=10.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=-1.0",1.406,0.0,1.406,1.406,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-1.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-1.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-1.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-1.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-1.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=-1.0",0.48250100402440493,0.0,0.48250100402440493,0.48250100402440493,4.5,True
+abs_moment_mc_zscore,"alpha=1.0, k=-1.0",1.4587373544529216,0.0,1.4587373544529216,1.4587373544529216,4.5,True
 shape_var_formula_vs_src,"alpha=1.0, k=-1.0",1.9999999999999998,1.9999999999999998,0.0,,1.9999999999999997e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.0, k=-1.0",3.0,3.000000000000001,8.881784197001252e-16,,3.0000000000000012e-09,True
 shape_spd_formula_vs_src,"alpha=1.0, k=-1.0",0.7071067811865476,0.7071067811865475,1.1102230246251565e-16,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.0, k=-1.0",0.7068348862483336,0.7071067811865476,0.00027189493821400124,,0.007071067811865476,True
 spd_estimator_bias_central_density,"alpha=1.0, k=-1.0",0.9499848790033942,1.0,0.050015120996605766,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=-1.0",0.47881707240377025,0.4748097965919888,0.004007275811781452,,0.024006942363554756,True
-mc_shape_sd,"alpha=1.0, k=-1.0",1.4158541247966472,1.414213562373095,0.001640562423552261,,0.037563496459379564,True
-mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-1.0",0.677887217843886,0.6714824538880011,0.006404763955884851,,0.03148477891003412,True
-mc_shape_exkurt,"alpha=1.0, k=-1.0",3.005014215502819,3.0,0.005014215502819219,,0.7212706145437436,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=-1.0",0.47415052975372446,0.4748097965919888,0.0006592668382643385,,0.012094665107976653,True
+mc_shape_sd,"alpha=1.0, k=-1.0",1.4129245655931642,1.414213562373095,0.0012889967799307733,,0.021642013877245916,True
+mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-1.0",0.669935747858918,0.6714824538880011,0.0015467060290831336,,0.016877593696081803,True
+mc_shape_exkurt,"alpha=1.0, k=-1.0",2.9491483542828307,3.0,0.05085164571716927,,0.2427564188587331,True
 spd_affine_invariance,"alpha=1.0, k=-1.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.0, k=-1.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=-2.0",-0.9212600067299134,0.0,0.9212600067299134,-0.9212600067299134,4.5,True
+exkurt_affine_invariance,"alpha=1.0, k=-1.0",3.552713678800501e-15,0.0,3.552713678800501e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=-2.0",1.46,0.0,1.46,1.46,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-2.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-2.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-2.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-2.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-2.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=-2.0",0.955714638063893,0.0,0.955714638063893,0.955714638063893,4.5,True
+abs_moment_mc_zscore,"alpha=1.0, k=-2.0",1.3978928685133474,0.0,1.3978928685133474,1.3978928685133474,4.5,True
 shape_var_formula_vs_src,"alpha=1.0, k=-2.0",1.5000000000000002,1.5000000000000002,0.0,,1.5000000000000004e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.0, k=-2.0",2.0000000000000018,2.000000000000001,8.881784197001252e-16,,2.000000000000001e-09,True
 shape_spd_formula_vs_src,"alpha=1.0, k=-2.0",0.5513288954217921,0.5513288954217922,1.1102230246251565e-16,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.0, k=-2.0",0.551323665767297,0.5513288954217921,5.229654495120251e-06,,0.005513288954217921,True
 spd_estimator_bias_central_density,"alpha=1.0, k=-2.0",0.9924833167105414,1.0,0.007516683289458648,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=-2.0",0.44912113807449294,0.4467702238752959,0.0023509141991970295,,0.02065100224624094,True
-mc_shape_sd,"alpha=1.0, k=-2.0",1.226741780749116,1.2247448713915892,0.0019969093575269437,,0.026735138268013187,True
-mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-2.0",0.550932923531546,0.5471795403817408,0.003753383149805223,,0.02378991516866051,True
-mc_shape_exkurt,"alpha=1.0, k=-2.0",1.98361349925203,2.0000000000000018,0.016386500747971766,,0.24386840239943103,True
-spd_affine_invariance,"alpha=1.0, k=-2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.0, k=-2.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=-3.0",-0.00894427190999916,0.0,0.00894427190999916,-0.00894427190999916,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=-2.0",0.4468591717678957,0.4467702238752959,8.894789259977776e-05,,0.010905707690421027,True
+mc_shape_sd,"alpha=1.0, k=-2.0",1.2238450264511813,1.2247448713915892,0.0008998449404078457,,0.019013127973330574,True
+mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-2.0",0.5468859601945428,0.5471795403817408,0.0002935801871979393,,0.013799778102220352,True
+mc_shape_exkurt,"alpha=1.0, k=-2.0",2.0142118452562583,2.0000000000000018,0.014211845256256517,,0.13955501944628226,True
+spd_affine_invariance,"alpha=1.0, k=-2.0",0.0,0.0,0.0,,1e-09,True
+exkurt_affine_invariance,"alpha=1.0, k=-2.0",0.0,0.0,0.0,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=-3.0",0.324,0.0,0.324,0.324,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-3.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-3.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-3.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-3.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-3.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=-3.0",1.9773175938631897,0.0,1.9773175938631897,1.9773175938631897,4.5,True
+abs_moment_mc_zscore,"alpha=1.0, k=-3.0",1.607146809948148,0.0,1.607146809948148,1.607146809948148,4.5,True
 shape_var_formula_vs_src,"alpha=1.0, k=-3.0",1.333333333333333,1.333333333333333,0.0,,1.333333333333333e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.0, k=-3.0",1.5000000000000018,1.5000000000000018,0.0,,1.5000000000000019e-09,True
 shape_spd_formula_vs_src,"alpha=1.0, k=-3.0",0.4999999999999999,0.5,1.1102230246251565e-16,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.0, k=-3.0",0.49999962602291037,0.4999999999999999,3.739770895183625e-07,,0.004999999999999999,True
 spd_estimator_bias_central_density,"alpha=1.0, k=-3.0",0.9983792378790091,1.0,0.0016207621209909373,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=-3.0",0.43787248510097737,0.4323105679583466,0.005561917142630768,,0.015459711206666626,True
-mc_shape_sd,"alpha=1.0, k=-3.0",1.1522035663939356,1.1547005383792515,0.0024969719853158434,,0.02257837043439172,True
-mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-3.0",0.5045073896997706,0.49918924556854277,0.005318144131227831,,0.017008351748659035,True
-mc_shape_exkurt,"alpha=1.0, k=-3.0",1.5302352235974557,1.5000000000000018,0.030235223597453897,,0.30237185730746874,True
-spd_affine_invariance,"alpha=1.0, k=-3.0",0.0,0.0,0.0,,1e-09,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=-3.0",0.4326247329926594,0.4323105679583466,0.00031416503431280773,,0.011729035832874008,True
+mc_shape_sd,"alpha=1.0, k=-3.0",1.1533260339279015,1.1547005383792515,0.0013745044513500115,,0.018822171137125553,True
+mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-3.0",0.49895911042232727,0.49918924556854277,0.00023013514621550435,,0.014446253874726131,True
+mc_shape_exkurt,"alpha=1.0, k=-3.0",1.4759871446174941,1.5000000000000018,0.024012855382507636,,0.13860048281356507,True
+spd_affine_invariance,"alpha=1.0, k=-3.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
 exkurt_affine_invariance,"alpha=1.0, k=-3.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=-6.0",-0.393547964039963,0.0,0.393547964039963,-0.393547964039963,4.5,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=-6.0",1.114,0.0,1.114,1.114,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-6.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-6.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-6.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-6.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-6.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=-6.0",0.8637701413639625,0.0,0.8637701413639625,0.8637701413639625,4.5,True
+abs_moment_mc_zscore,"alpha=1.0, k=-6.0",0.31892943650957684,0.0,0.31892943650957684,0.31892943650957684,4.5,True
 shape_var_formula_vs_src,"alpha=1.0, k=-6.0",1.1666666666666674,1.1666666666666674,0.0,,1.1666666666666674e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.0, k=-6.0",0.8571428571428488,0.8571428571428488,0.0,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.0, k=-6.0",0.4491566926376451,0.449156692637645,1.1102230246251565e-16,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.0, k=-6.0",0.44915669052761004,0.4491566926376451,2.1100350910963073e-09,,0.004491566926376451,True
 spd_estimator_bias_central_density,"alpha=1.0, k=-6.0",1.0002136519155556,1.0,0.00021365191555555718,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=-6.0",0.41481175489465716,0.415927136685436,0.0011153817907788577,,0.017611407522443077,True
-mc_shape_sd,"alpha=1.0, k=-6.0",1.0815072177936829,1.0801234497346437,0.0013837680590391699,,0.023905896000233358,True
-mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-6.0",0.4485901782310763,0.44925265371492584,0.0006624754838495672,,0.015747026712795743,True
-mc_shape_exkurt,"alpha=1.0, k=-6.0",0.8733233454658279,0.8571428571428488,0.016180488322979136,,0.1251076689662158,True
-spd_affine_invariance,"alpha=1.0, k=-6.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.0, k=-6.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.0, k=-10.0",1.1761717561648894,0.0,1.1761717561648894,1.1761717561648894,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=-6.0",0.4167037774170904,0.415927136685436,0.0007766407316543988,,0.01325792316793837,True
+mc_shape_sd,"alpha=1.0, k=-6.0",1.0799803849181366,1.0801234497346437,0.00014306481650705472,,0.01640029328958509,True
+mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-6.0",0.4500317867274603,0.44925265371492584,0.0007791330125344609,,0.014566980652506861,True
+mc_shape_exkurt,"alpha=1.0, k=-6.0",0.8556384067238753,0.8571428571428488,0.001504450418973513,,0.06569025906169033,True
+spd_affine_invariance,"alpha=1.0, k=-6.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.0, k=-6.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.0, k=-10.0",-0.15,0.0,0.15,-0.15,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-10.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-10.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-10.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-10.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.0, k=-10.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.0, k=-10.0",0.6734783117949995,0.0,0.6734783117949995,0.6734783117949995,4.5,True
+abs_moment_mc_zscore,"alpha=1.0, k=-10.0",1.5965260554661034,0.0,1.5965260554661034,1.5965260554661034,4.5,True
 shape_var_formula_vs_src,"alpha=1.0, k=-10.0",1.099999999999999,1.099999999999999,0.0,,1.099999999999999e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.0, k=-10.0",0.5454545454545623,0.5454545454545623,0.0,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.0, k=-10.0",0.4289887327623572,0.4289887327623572,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.0, k=-10.0",0.42898873273675797,0.4289887327623572,2.5599244946050703e-11,,0.004289887327623572,True
 spd_estimator_bias_central_density,"alpha=1.0, k=-10.0",1.000322300785082,1.0,0.000322300785082108,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.0, k=-10.0",0.40918124971168196,0.40915653685684017,2.4712854841790755e-05,,0.011049580247375144,True
-mc_shape_sd,"alpha=1.0, k=-10.0",1.0500170230942505,1.048808848170151,0.0012081749240995254,,0.019125219474872453,True
-mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-10.0",0.4296498732197673,0.4291269961421105,0.0005228770776568026,,0.012936499221673428,True
-mc_shape_exkurt,"alpha=1.0, k=-10.0",0.5454567763768177,0.5454545454545623,2.230922255375134e-06,,0.1384655454758033,True
-spd_affine_invariance,"alpha=1.0, k=-10.0",0.0,0.0,0.0,,1e-09,True
-exkurt_affine_invariance,"alpha=1.0, k=-10.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=2.0",0.10285912696499033,0.0,0.10285912696499033,0.10285912696499033,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.0, k=-10.0",0.40888600153730037,0.40915653685684017,0.0002705353195397997,,0.010593187312877637,True
+mc_shape_sd,"alpha=1.0, k=-10.0",1.0475873925211208,1.048808848170151,0.0012214556490302009,,0.01566109290113174,True
+mc_shape_spd_vs_estimator_population,"alpha=1.0, k=-10.0",0.42834193055169595,0.4291269961421105,0.0007850655904145243,,0.010951441827912453,True
+mc_shape_exkurt,"alpha=1.0, k=-10.0",0.5363874746943702,0.5454545454545623,0.009067070760192086,,0.08108230365962499,True
+spd_affine_invariance,"alpha=1.0, k=-10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.0, k=-10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=2.0",-0.402,0.0,0.402,-0.402,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=2.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=2.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=2.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=2.0, q=3.0",1.0,1.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=2.0, q=4.0",1.0,1.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=2.0",1.6262037217465626,0.0,1.6262037217465626,1.6262037217465626,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.5, k=2.0, q=3.75, max-term share=0.334",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.5, k=2.0",0.18554354309044852,0.0,0.18554354309044852,0.18554354309044852,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.5, k=2.0, q=3.75, max-term share=0.458",1.0,1.0,0.0,,0.0,True
 spd_estimator_bias_central_density,"alpha=1.5, k=2.0",1.0002915464735,1.0,0.00029154647350004836,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=2.0",0.29793868972539544,0.2939058892740763,0.004032800451319152,,0.011607512596707843,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=2.0",0.29360743575764364,0.2939058892740763,0.0002984535164326507,,0.007166487445703718,True
 spd_affine_invariance,"alpha=1.5, k=2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.5, k=2.0",8.526512829121202e-14,0.0,8.526512829121202e-14,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=3.0",0.2906888370749727,0.0,0.2906888370749727,0.2906888370749727,4.5,True
+exkurt_affine_invariance,"alpha=1.5, k=2.0",2.842170943040401e-14,0.0,2.842170943040401e-14,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=3.0",0.078,0.0,0.078,0.078,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=3.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=3.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=3.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=3.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=3.0, q=4.0",1.0,1.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=3.0",1.588860920560119,0.0,1.588860920560119,1.588860920560119,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.5, k=3.0, q=5.25, max-term share=0.255",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.5, k=3.0",1.6519445895836458,0.0,1.6519445895836458,1.6519445895836458,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.5, k=3.0, q=5.25, max-term share=0.137",1.0,1.0,0.0,,0.0,True
 spd_estimator_bias_central_density,"alpha=1.5, k=3.0",1.0003672656459732,1.0,0.00036726564597322486,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=3.0",0.2949675901096607,0.2969288635770988,0.001961273467438074,,0.014906689803129963,True
-spd_affine_invariance,"alpha=1.5, k=3.0",3.3306690738754696e-16,0.0,3.3306690738754696e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.5, k=3.0",7.105427357601002e-15,0.0,7.105427357601002e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=5.0",0.0670820393249937,0.0,0.0670820393249937,0.0670820393249937,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=3.0",0.2960013022852387,0.2969288635770988,0.0009275612918601128,,0.006778996977456079,True
+spd_affine_invariance,"alpha=1.5, k=3.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.5, k=3.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=5.0",-0.242,0.0,0.242,-0.242,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=5.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=5.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=5.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=5.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=5.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=5.0",1.2557987252327916,0.0,1.2557987252327916,1.2557987252327916,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.5, k=5.0, q=8.25, max-term share=0.201",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.5, k=5.0",0.5404493634433226,0.0,0.5404493634433226,0.5404493634433226,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.5, k=5.0, q=8.25, max-term share=0.68",1.0,1.0,0.0,,0.0,True
 shape_var_formula_vs_src,"alpha=1.5, k=5.0",2.029773178656517,2.029773178656517,0.0,,2.0297731786565175e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.5, k=5.0",1.2453501027237,1.2453501027237008,8.881784197001252e-16,,1.245350102723701e-09,True
 shape_spd_formula_vs_src,"alpha=1.5, k=5.0",0.4269044250809573,0.4269044250809573,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.5, k=5.0",0.4269044745306933,0.4269044250809573,4.944973602816205e-08,,0.004269044250809573,True
 spd_estimator_bias_central_density,"alpha=1.5, k=5.0",1.000344337974316,1.0,0.0003443379743159891,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=5.0",0.2983500492362675,0.29974812173484333,0.0013980724985758197,,0.01169640849371437,True
-mc_shape_sd,"alpha=1.5, k=5.0",1.4210159296183107,1.42470108396692,0.0036851543486093874,,0.03332195008958828,True
-mc_shape_spd_vs_estimator_population,"alpha=1.5, k=5.0",0.4239391143483887,0.4270514739526796,0.003112359604290904,,0.014956846254832373,True
-spd_affine_invariance,"alpha=1.5, k=5.0",0.0,0.0,0.0,,1e-09,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=5.0",0.29963373082542366,0.29974812173484333,0.00011439090941967045,,0.007956785869450384,True
+mc_shape_sd,"alpha=1.5, k=5.0",1.4245165736074086,1.42470108396692,0.00018451035951150274,,0.01968276630821247,True
+mc_shape_spd_vs_estimator_population,"alpha=1.5, k=5.0",0.4268366921203908,0.4270514739526796,0.00021478183228879066,,0.012309064827205812,True
+spd_affine_invariance,"alpha=1.5, k=5.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
 exkurt_affine_invariance,"alpha=1.5, k=5.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=10.0",-1.3103358348148768,0.0,1.3103358348148768,-1.3103358348148768,4.5,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=10.0",0.328,0.0,0.328,0.328,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=10.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=10.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=10.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=10.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=10.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=10.0",1.5242600061590585,0.0,1.5242600061590585,1.5242600061590585,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.5, k=10.0, q=15.8, max-term share=0.216",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.5, k=10.0",1.671654057988836,0.0,1.671654057988836,1.671654057988836,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.5, k=10.0, q=15.8, max-term share=0.227",1.0,1.0,0.0,,0.0,True
 shape_var_formula_vs_src,"alpha=1.5, k=10.0",1.8488610457472776,1.8488610457472776,0.0,,1.8488610457472778e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.5, k=10.0",0.3008302575756394,0.30083025757563897,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.5, k=10.0",0.41060184360553154,0.41060184360553154,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.5, k=10.0",0.41060184271432987,0.41060184360553154,8.91201668018482e-10,,0.0041060184360553155,True
 spd_estimator_bias_central_density,"alpha=1.5, k=10.0",1.000326440776438,1.0,0.0003264407764380639,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=10.0",0.3010417046061809,0.3020720245001604,0.0010303198939795033,,0.017981928525971778,True
-mc_shape_sd,"alpha=1.5, k=10.0",1.361119847267965,1.3597282985020491,0.001391548765915962,,0.02640626446857856,True
-mc_shape_spd_vs_estimator_population,"alpha=1.5, k=10.0",0.40974967900130943,0.4107358798986724,0.0009862008973629544,,0.024594393134521997,True
-mc_shape_exkurt,"alpha=1.5, k=10.0",0.2711645735699356,0.3008302575756394,0.029665684005703796,,0.11582756201432283,True
-spd_affine_invariance,"alpha=1.5, k=10.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=10.0",0.30136929676328617,0.3020720245001604,0.0007027277368742424,,0.0066268154801350215,True
+mc_shape_sd,"alpha=1.5, k=10.0",1.3611825677688336,1.3597282985020491,0.0014542692667844914,,0.021489007347896487,True
+mc_shape_spd_vs_estimator_population,"alpha=1.5, k=10.0",0.41022167501113477,0.4107358798986724,0.0005142048875376171,,0.010416466411074967,True
+mc_shape_exkurt,"alpha=1.5, k=10.0",0.30392844852986084,0.3008302575756394,0.0030981909542214248,,0.07476272616348781,True
+spd_affine_invariance,"alpha=1.5, k=10.0",1.1102230246251565e-16,0.0,1.1102230246251565e-16,,1e-09,True
 exkurt_affine_invariance,"alpha=1.5, k=10.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=-1.0",0.45168573145495755,0.0,0.45168573145495755,0.45168573145495755,4.5,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=-1.0",0.102,0.0,0.102,0.102,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-1.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-1.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-1.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-1.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-1.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=-1.0",2.230191070506282,0.0,2.230191070506282,2.230191070506282,4.5,True
+abs_moment_mc_zscore,"alpha=1.5, k=-1.0",2.5079984041760737,0.0,2.5079984041760737,2.5079984041760737,4.5,True
 shape_var_formula_vs_src,"alpha=1.5, k=-1.0",0.7384881116216482,0.7384881116216482,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.5, k=-1.0",0.7619542369302339,0.7619542369302335,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.5, k=-1.0",0.4759666524071485,0.4759666524071484,1.1102230246251565e-16,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.5, k=-1.0",0.4757278429030024,0.4759666524071485,0.00023880950414612023,,0.004759666524071485,True
 spd_estimator_bias_central_density,"alpha=1.5, k=-1.0",0.9928057074867404,1.0,0.007194292513259648,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=-1.0",0.5526685868913406,0.5496055139138547,0.00306307297748587,,0.03018239635024968,True
-mc_shape_sd,"alpha=1.5, k=-1.0",0.8609471674536964,0.859353310124333,0.0015938573293633462,,0.015769515925246193,True
-mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-1.0",0.47578120213458525,0.4723053176444562,0.003475884490129033,,0.022720979616660666,True
-mc_shape_exkurt,"alpha=1.5, k=-1.0",0.817079238504656,0.7619542369302339,0.05512500157442213,,0.10766254721169057,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=-1.0",0.5496126064641917,0.5496055139138547,7.092550337040038e-06,,0.015325469146946259,True
+mc_shape_sd,"alpha=1.5, k=-1.0",0.8610992207790463,0.859353310124333,0.0017459106547133008,,0.012081192662127808,True
+mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-1.0",0.4732744488429609,0.4723053176444562,0.0009691311985046691,,0.014127150398485156,True
+mc_shape_exkurt,"alpha=1.5, k=-1.0",0.7719195002920184,0.7619542369302339,0.009965263361784493,,0.06590538693087657,True
 spd_affine_invariance,"alpha=1.5, k=-1.0",1.1102230246251565e-16,0.0,1.1102230246251565e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.5, k=-1.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=-2.0",0.8228730157199227,0.0,0.8228730157199227,0.8228730157199227,4.5,True
+exkurt_affine_invariance,"alpha=1.5, k=-1.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=-2.0",-0.082,0.0,0.082,-0.082,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-2.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-2.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-2.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-2.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-2.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=-2.0",1.6496084604744492,0.0,1.6496084604744492,1.6496084604744492,4.5,True
+abs_moment_mc_zscore,"alpha=1.5, k=-2.0",0.581767732479392,0.0,0.581767732479392,0.581767732479392,4.5,True
 shape_var_formula_vs_src,"alpha=1.5, k=-2.0",0.6686504790627757,0.6686504790627757,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.5, k=-2.0",0.5502263214813539,0.5502263214813534,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.5, k=-2.0",0.4430332997754646,0.4430332997754646,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.5, k=-2.0",0.44300237843104506,0.4430332997754646,3.092134441951e-05,,0.004430332997754646,True
 spd_estimator_bias_central_density,"alpha=1.5, k=-2.0",0.9992015189260057,1.0,0.0007984810739942727,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=-2.0",0.5453265340325603,0.5413268433088742,0.003999690723686111,,0.024659661699224837,True
-mc_shape_sd,"alpha=1.5, k=-2.0",0.8192195021869362,0.8177105105492871,0.0015089916376490597,,0.016689548764108376,True
-mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-2.0",0.44673225720913035,0.4426486494161334,0.004083607792996935,,0.01973468346952296,True
-mc_shape_exkurt,"alpha=1.5, k=-2.0",0.5781629924305607,0.5502263214813539,0.02793667094920682,,0.12231062664052057,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=-2.0",0.5414189166792894,0.5413268433088742,9.207337041527985e-05,,0.016570093191685027,True
+mc_shape_sd,"alpha=1.5, k=-2.0",0.817371295325269,0.8177105105492871,0.0003392152240181412,,0.011666896593356521,True
+mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-2.0",0.442541927009896,0.4426486494161334,0.00010672240623743612,,0.014038159659413116,True
+mc_shape_exkurt,"alpha=1.5, k=-2.0",0.5562219499494969,0.5502263214813539,0.005995628468143055,,0.06671619598320051,True
 spd_affine_invariance,"alpha=1.5, k=-2.0",0.0,0.0,0.0,,1e-09,True
-exkurt_affine_invariance,"alpha=1.5, k=-2.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=-3.0",1.5920803999798503,0.0,1.5920803999798503,1.5920803999798503,4.5,True
+exkurt_affine_invariance,"alpha=1.5, k=-2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=-3.0",0.954,0.0,0.954,0.954,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-3.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-3.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-3.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-3.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-3.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=-3.0",0.9694488784570696,0.0,0.9694488784570696,0.9694488784570696,4.5,True
+abs_moment_mc_zscore,"alpha=1.5, k=-3.0",2.506318897201746,0.0,2.506318897201746,2.506318897201746,4.5,True
 shape_var_formula_vs_src,"alpha=1.5, k=-3.0",0.6420891681147612,0.6420891681147612,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.5, k=-3.0",0.4309360013848611,0.43093600138486154,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.5, k=-3.0",0.42966440818392326,0.42966440818392326,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.5, k=-3.0",0.4296574911375982,0.42966440818392326,6.91704632505008e-06,,0.004296644081839233,True
 spd_estimator_bias_central_density,"alpha=1.5, k=-3.0",1.0000645550877687,1.0,6.455508776870289e-05,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=-3.0",0.5367275822853463,0.5362320298703069,0.000495552415039402,,0.023469999280336027,True
-mc_shape_sd,"alpha=1.5, k=-3.0",0.8026085969973661,0.8013046662255008,0.0013039307718653026,,0.01611265942882552,True
-mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-3.0",0.4307736419739879,0.42968522771464907,0.0010884142593388102,,0.018478477177978687,True
-mc_shape_exkurt,"alpha=1.5, k=-3.0",0.43291872874640286,0.4309360013848611,0.0019827273615417584,,0.10157533494257812,True
-spd_affine_invariance,"alpha=1.5, k=-3.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-09,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=-3.0",0.534206678826693,0.5362320298703069,0.002025351043613899,,0.014507817150521192,True
+mc_shape_sd,"alpha=1.5, k=-3.0",0.8020794673500351,0.8013046662255008,0.0007748011245343189,,0.01128828603116438,True
+mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-3.0",0.4284770518259995,0.42968522771464907,0.0012081758886495764,,0.012030731328606702,True
+mc_shape_exkurt,"alpha=1.5, k=-3.0",0.417435526342277,0.4309360013848611,0.013500475042584115,,0.06552116115613178,True
+spd_affine_invariance,"alpha=1.5, k=-3.0",5.551115123125783e-16,0.0,5.551115123125783e-16,,1e-09,True
 exkurt_affine_invariance,"alpha=1.5, k=-3.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=-6.0",0.1341640786499874,0.0,0.1341640786499874,0.1341640786499874,4.5,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=-6.0",-0.736,0.0,0.736,-0.736,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-6.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-6.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-6.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-6.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-6.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=-6.0",2.0221305881957243,0.0,2.0221305881957243,2.0221305881957243,4.5,True
+abs_moment_mc_zscore,"alpha=1.5, k=-6.0",1.4387411668577237,0.0,1.4387411668577237,1.4387411668577237,4.5,True
 shape_var_formula_vs_src,"alpha=1.5, k=-6.0",0.6134393181479555,0.6134393181479555,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.5, k=-6.0",0.2614193409614143,0.2614193409614156,1.3322676295501878e-15,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.5, k=-6.0",0.4149562449828899,0.4149562449828899,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.5, k=-6.0",0.4149559555965163,0.4149562449828899,2.8938637358644215e-07,,0.004149562449828899,True
 spd_estimator_bias_central_density,"alpha=1.5, k=-6.0",1.0003102298810804,1.0,0.00031022988108042604,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=-6.0",0.5259398560713671,0.5299695386234783,0.0040296825521112245,,0.028738702838312365,True
-mc_shape_sd,"alpha=1.5, k=-6.0",0.7856489163149013,0.7832236705743485,0.002425245740552806,,0.01454824424648312,True
-mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-6.0",0.41318092137450424,0.41508468733327464,0.0019037659587703981,,0.020764263872689846,True
-mc_shape_exkurt,"alpha=1.5, k=-6.0",0.26551114750416016,0.2614193409614143,0.004091806542745879,,0.08486511814406439,True
-spd_affine_invariance,"alpha=1.5, k=-6.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.5, k=-6.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.5, k=-10.0",-2.1645138022197963,0.0,2.1645138022197963,-2.1645138022197963,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=-6.0",0.5313551890543465,0.5299695386234783,0.001385650430868246,,0.013379499091781918,True
+mc_shape_sd,"alpha=1.5, k=-6.0",0.7823813618865436,0.7832236705743485,0.0008423086878048824,,0.011504341958267765,True
+mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-6.0",0.415718644798657,0.41508468733327464,0.0006339574653823621,,0.009741865569701923,True
+mc_shape_exkurt,"alpha=1.5, k=-6.0",0.26795184845571896,0.2614193409614143,0.0065325074943046735,,0.04114206413952403,True
+spd_affine_invariance,"alpha=1.5, k=-6.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.5, k=-6.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.5, k=-10.0",-0.12,0.0,0.12,-0.12,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-10.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-10.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-10.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-10.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.5, k=-10.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.5, k=-10.0",0.5885391952035154,0.0,0.5885391952035154,0.5885391952035154,4.5,True
+abs_moment_mc_zscore,"alpha=1.5, k=-10.0",2.029248933736154,0.0,2.029248933736154,2.029248933736154,4.5,True
 shape_var_formula_vs_src,"alpha=1.5, k=-10.0",0.6013241008239195,0.6013241008239195,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.5, k=-10.0",0.17158709411384976,0.1715870941138502,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.5, k=-10.0",0.4087009789956555,0.4087009789956555,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.5, k=-10.0",0.4087009632822204,0.4087009789956555,1.571343510864409e-08,,0.004087009789956555,True
 spd_estimator_bias_central_density,"alpha=1.5, k=-10.0",1.000320180474559,1.0,0.00032018047455895093,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.5, k=-10.0",0.5257209542799748,0.5272181907278498,0.0014972364478750277,,0.02693711383845019,True
-mc_shape_sd,"alpha=1.5, k=-10.0",0.7750144532990573,0.7754509016204182,0.00043644832136091605,,0.015781007898779845,True
-mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-10.0",0.407420804223576,0.40883182135059676,0.0014110171270207417,,0.0193583271420793,True
-mc_shape_exkurt,"alpha=1.5, k=-10.0",0.17544178459407728,0.17158709411384976,0.0038546904802275184,,0.07728725879340191,True
-spd_affine_invariance,"alpha=1.5, k=-10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+mc_central_density_vs_estimator_population,"alpha=1.5, k=-10.0",0.5268086251981534,0.5272181907278498,0.0004095655296963985,,0.012110057132349581,True
+mc_shape_sd,"alpha=1.5, k=-10.0",0.7745566266076799,0.7754509016204182,0.0008942750127383103,,0.011167321973991963,True
+mc_shape_spd_vs_estimator_population,"alpha=1.5, k=-10.0",0.4080408922329732,0.40883182135059676,0.0007909291176235733,,0.008996504926609255,True
+mc_shape_exkurt,"alpha=1.5, k=-10.0",0.16272015624334082,0.17158709411384976,0.008866937870508934,,0.04866426545370967,True
+spd_affine_invariance,"alpha=1.5, k=-10.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
 exkurt_affine_invariance,"alpha=1.5, k=-10.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=2.0",1.2700866112198805,0.0,1.2700866112198805,1.2700866112198805,4.5,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=2.0",-1.438,0.0,1.438,-1.438,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=2.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=2.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=2.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=2.0, q=3.0",1.0,1.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=2.0, q=4.0",1.0,1.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=2.0",0.07445053464010111,0.0,0.07445053464010111,0.07445053464010111,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.9, k=2.0, q=4.35, max-term share=0.283",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.9, k=2.0",2.5178748541341807,0.0,2.5178748541341807,2.5178748541341807,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.9, k=2.0, q=4.35, max-term share=0.648",1.0,1.0,0.0,,0.0,True
 spd_estimator_bias_central_density,"alpha=1.9, k=2.0",1.0002042149076458,1.0,0.00020421490764577221,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=2.0",0.28300839493387064,0.28690336308401404,0.0038949681501433964,,0.012165789102844313,True
-spd_affine_invariance,"alpha=1.9, k=2.0",1.1102230246251565e-16,0.0,1.1102230246251565e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.9, k=2.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=3.0",0.9436206865049113,0.0,0.9436206865049113,0.9436206865049113,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=2.0",0.2850167832636093,0.28690336308401404,0.0018865798204047435,,0.006804463288968214,True
+spd_affine_invariance,"alpha=1.9, k=2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.9, k=2.0",2.2737367544323206e-13,0.0,2.2737367544323206e-13,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=3.0",-0.426,0.0,0.426,-0.426,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=3.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=3.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=3.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=3.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=3.0, q=4.0",1.0,1.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=3.0",0.25129661071824233,0.0,0.25129661071824233,0.25129661071824233,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.9, k=3.0, q=5.85, max-term share=0.741",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.9, k=3.0",0.8653979656468856,0.0,0.8653979656468856,0.8653979656468856,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.9, k=3.0, q=5.85, max-term share=0.362",1.0,1.0,0.0,,0.0,True
 spd_estimator_bias_central_density,"alpha=1.9, k=3.0",1.0003094229327159,1.0,0.00030942293271585264,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=3.0",0.2823702000497822,0.28458398384658407,0.0022137837968018714,,0.009186380267422085,True
-spd_affine_invariance,"alpha=1.9, k=3.0",0.0,0.0,0.0,,1e-09,True
-exkurt_affine_invariance,"alpha=1.9, k=3.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=5.0",1.0822569011098981,0.0,1.0822569011098981,1.0822569011098981,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=3.0",0.28381066789922027,0.28458398384658407,0.0007733159473637952,,0.008292511752155693,True
+spd_affine_invariance,"alpha=1.9, k=3.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.9, k=3.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=5.0",-0.71,0.0,0.71,-0.71,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=5.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=5.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=5.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=5.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=5.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=5.0",1.3373336907881717,0.0,1.3373336907881717,1.3373336907881717,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.9, k=5.0, q=8.85, max-term share=0.826",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.9, k=5.0",2.4057820096530196,0.0,2.4057820096530196,2.4057820096530196,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.9, k=5.0, q=8.85, max-term share=0.0856",1.0,1.0,0.0,,0.0,True
 shape_var_formula_vs_src,"alpha=1.9, k=5.0",2.0171709559665727,2.0171709559665727,0.0,,2.0171709559665727e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.9, k=5.0",0.163361765051524,0.16336176505152356,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.9, k=5.0",0.40319302297148923,0.40319302297148923,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.9, k=5.0",0.403401336702345,0.40319302297148923,0.0002083137308557803,,0.0040319302297148925,True
 spd_estimator_bias_central_density,"alpha=1.9, k=5.0",1.0003154489985033,1.0,0.0003154489985033315,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=5.0",0.28145228411823187,0.2841207522848477,0.0026684681666158117,,0.01703128760082986,True
-mc_shape_sd,"alpha=1.9, k=5.0",1.420792097397093,1.4202714374254566,0.0005206599716363058,,0.022778738394385822,True
-mc_shape_spd_vs_estimator_population,"alpha=1.9, k=5.0",0.39988015847113934,0.4035285892500027,0.003648430778863343,,0.023925685158645855,True
-spd_affine_invariance,"alpha=1.9, k=5.0",0.0,0.0,0.0,,1e-09,True
-exkurt_affine_invariance,"alpha=1.9, k=5.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=10.0",-0.5142956348249517,0.0,0.5142956348249517,-0.5142956348249517,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=5.0",0.2851256538671276,0.2841207522848477,0.001004901582279949,,0.008327480767480945,True
+mc_shape_sd,"alpha=1.9, k=5.0",1.4183406994025183,1.4202714374254566,0.0019307380229383053,,0.02037151088639812,True
+mc_shape_spd_vs_estimator_population,"alpha=1.9, k=5.0",0.4044050243067572,0.4035285892500027,0.0008764350567544987,,0.011955061301255069,True
+spd_affine_invariance,"alpha=1.9, k=5.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.9, k=5.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=10.0",-0.05,0.0,0.05,-0.05,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=10.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=10.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=10.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=10.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=10.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=10.0",1.027328219487233,0.0,1.027328219487233,1.027328219487233,4.5,True
-divergence_flagged_beyond_threshold,"alpha=1.9, k=10.0, q=16.4, max-term share=0.204",1.0,1.0,0.0,,0.0,True
+abs_moment_mc_zscore,"alpha=1.9, k=10.0",0.7492405830509262,0.0,0.7492405830509262,0.7492405830509262,4.5,True
+divergence_flagged_beyond_threshold,"alpha=1.9, k=10.0, q=16.4, max-term share=0.706",1.0,1.0,0.0,,0.0,True
 shape_var_formula_vs_src,"alpha=1.9, k=10.0",1.9882560423484013,1.9882560423484013,0.0,,1.9882560423484014e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.9, k=10.0",0.04548444801962681,0.04548444801962681,0.0,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.9, k=10.0",0.40075782880803146,0.40075782880803146,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.9, k=10.0",0.40076356320875817,0.40075782880803146,5.734400726709055e-06,,0.004007578288080314,True
 spd_estimator_bias_central_density,"alpha=1.9, k=10.0",1.0003133055397027,1.0,0.0003133055397026574,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=10.0",0.2858683978426398,0.2843073709578827,0.0015610268847570663,,0.009738196218956522,True
-mc_shape_sd,"alpha=1.9, k=10.0",1.4084795595953177,1.410055333080373,0.0015757734850552207,,0.025002796458832473,True
-mc_shape_spd_vs_estimator_population,"alpha=1.9, k=10.0",0.4026457620248505,0.40088912465322246,0.0017566373716280115,,0.015103733672686047,True
-mc_shape_exkurt,"alpha=1.9, k=10.0",0.03452333446683085,0.04548444801962681,0.010961113552795963,,0.09320389536974415,True
-spd_affine_invariance,"alpha=1.9, k=10.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=10.0",0.2850666083142895,0.2843073709578827,0.0007592373564067612,,0.006545593578068583,True
+mc_shape_sd,"alpha=1.9, k=10.0",1.4102965092706625,1.410055333080373,0.000241176190289627,,0.01957303233226304,True
+mc_shape_spd_vs_estimator_population,"alpha=1.9, k=10.0",0.4020271758744943,0.40088912465322246,0.001138051221271863,,0.009073242113930308,True
+mc_shape_exkurt,"alpha=1.9, k=10.0",0.05098478116969703,0.04548444801962681,0.005500333150070216,,0.030459329439292845,True
+spd_affine_invariance,"alpha=1.9, k=10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
 exkurt_affine_invariance,"alpha=1.9, k=10.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=-1.0",1.0912011730198974,0.0,1.0912011730198974,1.0912011730198974,4.5,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=-1.0",0.324,0.0,0.324,0.324,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-1.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-1.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-1.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-1.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-1.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=-1.0",0.6281979380883529,0.0,0.6281979380883529,0.6281979380883529,4.5,True
+abs_moment_mc_zscore,"alpha=1.9, k=-1.0",0.9252663716100602,0.0,0.9252663716100602,0.9252663716100602,4.5,True
 shape_var_formula_vs_src,"alpha=1.9, k=-1.0",0.5286613801860164,0.5286613801860164,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.9, k=-1.0",0.1075123199670509,0.10751231996705135,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.9, k=-1.0",0.4096918515776712,0.4096918515776712,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.9, k=-1.0",0.4110143124487534,0.4096918515776712,0.0013224608710822316,,0.004096918515776712,True
 spd_estimator_bias_central_density,"alpha=1.9, k=-1.0",1.000113513091043,1.0,0.00011351309104301599,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=-1.0",0.5651213410813354,0.5653500668303995,0.00022872574906407372,,0.021992720434296363,True
-mc_shape_sd,"alpha=1.9, k=-1.0",0.7268415973485138,0.7270910398196476,0.00024944247113378726,,0.01352746937586994,True
-mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-1.0",0.41075015596507647,0.4110609679538224,0.0003108119887459404,,0.016027552335698372,True
-mc_shape_exkurt,"alpha=1.9, k=-1.0",0.09611748708201255,0.1075123199670509,0.011394832885038356,,0.07645161257412632,True
-spd_affine_invariance,"alpha=1.9, k=-1.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.9, k=-1.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=-2.0",0.12074767078498864,0.0,0.12074767078498864,0.12074767078498864,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=-1.0",0.5628661785696993,0.5653500668303995,0.002483888260700118,,0.016969465007494557,True
+mc_shape_sd,"alpha=1.9, k=-1.0",0.7273804656602563,0.7270910398196476,0.00028942584060864807,,0.00923847849570363,True
+mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-1.0",0.4094179076336446,0.4110609679538224,0.0016430603201778027,,0.01242552813369969,True
+mc_shape_exkurt,"alpha=1.9, k=-1.0",0.11244252138246344,0.1075123199670509,0.004930201415412533,,0.04719559690855007,True
+spd_affine_invariance,"alpha=1.9, k=-1.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.9, k=-1.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=-2.0",0.22,0.0,0.22,0.22,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-2.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-2.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-2.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-2.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-2.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=-2.0",1.29576890449629,0.0,1.29576890449629,1.29576890449629,4.5,True
+abs_moment_mc_zscore,"alpha=1.9, k=-2.0",0.7568838184832758,0.0,0.7568838184832758,0.7568838184832758,4.5,True
 shape_var_formula_vs_src,"alpha=1.9, k=-2.0",0.520237321025867,0.520237321025867,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.9, k=-2.0",0.08015826834000261,0.08015826834000173,8.881784197001252e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.9, k=-2.0",0.40546802359261996,0.40546802359261996,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.9, k=-2.0",0.40570868958887324,0.40546802359261996,0.00024066599625327534,,0.004054680235926199,True
 spd_estimator_bias_central_density,"alpha=1.9, k=-2.0",1.0002833858824465,1.0,0.0002833858824464741,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=-2.0",0.558136386359234,0.5626477841444928,0.004511397785258775,,0.01875584537174553,True
-mc_shape_sd,"alpha=1.9, k=-2.0",0.7204918456847224,0.7212747888467106,0.0007829431619882365,,0.012659956803693688,True
-mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-2.0",0.4021266307530791,0.4058236617038886,0.0036970309508095323,,0.01295479385228612,True
-mc_shape_exkurt,"alpha=1.9, k=-2.0",0.06234878909548218,0.08015826834000261,0.017809479244520435,,0.08700103890745235,True
-spd_affine_invariance,"alpha=1.9, k=-2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.9, k=-2.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=-3.0",-0.8944271909999159,0.0,0.8944271909999159,-0.8944271909999159,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=-2.0",0.5636123817710994,0.5626477841444928,0.0009645976266066114,,0.015331779777684008,True
+mc_shape_sd,"alpha=1.9, k=-2.0",0.7210052997663371,0.7212747888467106,0.0002694890803734973,,0.010706454959958523,True
+mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-2.0",0.4063624516327615,0.4058236617038886,0.000538789928872907,,0.010082732644353444,True
+mc_shape_exkurt,"alpha=1.9, k=-2.0",0.07677669137718417,0.08015826834000261,0.0033815769628184472,,0.039881845301109324,True
+spd_affine_invariance,"alpha=1.9, k=-2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.9, k=-2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=-3.0",-1.488,0.0,1.488,-1.488,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-3.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-3.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-3.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-3.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-3.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=-3.0",0.7304773432029207,0.0,0.7304773432029207,0.7304773432029207,4.5,True
+abs_moment_mc_zscore,"alpha=1.9, k=-3.0",0.7264158921488104,0.0,0.7264158921488104,0.7264158921488104,4.5,True
 shape_var_formula_vs_src,"alpha=1.9, k=-3.0",0.5168416982815935,0.5168416982815935,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.9, k=-3.0",0.06391139279833613,0.06391139279833569,4.440892098500626e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.9, k=-3.0",0.4035925354530229,0.4035925354530229,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.9, k=-3.0",0.4036304118396514,0.4035925354530229,3.787638662849924e-05,,0.004035925354530229,True
 spd_estimator_bias_central_density,"alpha=1.9, k=-3.0",1.0003055096038174,1.0,0.0003055096038173666,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=-3.0",0.5601054040580353,0.5616137983614882,0.0015083943034528424,,0.026556829412568126,True
-mc_shape_sd,"alpha=1.9, k=-3.0",0.71831384344974,0.7189170315701204,0.0006031881203804046,,0.016366622371615507,True
-mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-3.0",0.40232270056796515,0.4037537248068612,0.0014310242388960726,,0.01904965809375843,True
-mc_shape_exkurt,"alpha=1.9, k=-3.0",0.05563438354544821,0.06391139279833613,0.00827700925288792,,0.04826518441745322,True
-spd_affine_invariance,"alpha=1.9, k=-3.0",1.1102230246251565e-16,0.0,1.1102230246251565e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.9, k=-3.0",0.0,0.0,0.0,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=-6.0",0.6395154415649399,0.0,0.6395154415649399,0.6395154415649399,4.5,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=-3.0",0.5626224677080032,0.5616137983614882,0.001008669346515001,,0.016758617753543533,True
+mc_shape_sd,"alpha=1.9, k=-3.0",0.7189046724253305,0.7189170315701204,1.2359144789919618e-05,,0.010058175184369663,True
+mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-3.0",0.40446833894635514,0.4037537248068612,0.0007146141394939187,,0.011470531117533642,True
+mc_shape_exkurt,"alpha=1.9, k=-3.0",0.06997665327059517,0.06391139279833613,0.00606526047225904,,0.04218443225459307,True
+spd_affine_invariance,"alpha=1.9, k=-3.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.9, k=-3.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=-6.0",-0.042,0.0,0.042,-0.042,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-6.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-6.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-6.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-6.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-6.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=-6.0",0.4666251796203465,0.0,0.4666251796203465,0.4666251796203465,4.5,True
+abs_moment_mc_zscore,"alpha=1.9, k=-6.0",0.6849563388958573,0.0,0.6849563388958573,0.6849563388958573,4.5,True
 shape_var_formula_vs_src,"alpha=1.9, k=-6.0",0.5130595499361631,0.5130595499361631,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.9, k=-6.0",0.03975515275736008,0.03975515275735919,8.881784197001252e-16,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.9, k=-6.0",0.4014210925393678,0.40142109253936775,5.551115123125783e-17,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.9, k=-6.0",0.401403414218174,0.4014210925393678,1.767832119381474e-05,,0.004014210925393678,True
 spd_estimator_bias_central_density,"alpha=1.9, k=-6.0",1.0003126544868046,1.0,0.00031265448680461994,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=-6.0",0.5580449512925403,0.5605739822562588,0.0025290309637184816,,0.03205319410373634,True
-mc_shape_sd,"alpha=1.9, k=-6.0",0.7160890023362028,0.7162817531782888,0.00019275084208603133,,0.014035626262728876,True
-mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-6.0",0.39957541853393064,0.401528914796648,0.001953496262717347,,0.020213577518194963,True
-mc_shape_exkurt,"alpha=1.9, k=-6.0",0.04434643352473442,0.03975515275736008,0.004591280767374341,,0.11031157929586084,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=-6.0",0.5627148625475002,0.5605739822562588,0.002140880291241487,,0.013492134553272797,True
+mc_shape_sd,"alpha=1.9, k=-6.0",0.7164566585482645,0.7162817531782888,0.0001749053699756642,,0.009158163119950949,True
+mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-6.0",0.40315914810900866,0.401528914796648,0.0016302333123606738,,0.009288611293273229,True
+mc_shape_exkurt,"alpha=1.9, k=-6.0",0.04360529054552158,0.03975515275736008,0.003850137788161498,,0.044378978666663085,True
 spd_affine_invariance,"alpha=1.9, k=-6.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.9, k=-6.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-09,True
-mc_sign_symmetry_zscore,"alpha=1.9, k=-10.0",1.5965525359348498,0.0,1.5965525359348498,1.5965525359348498,4.5,True
+exkurt_affine_invariance,"alpha=1.9, k=-6.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-09,True
+mc_sign_symmetry_zscore,"alpha=1.9, k=-10.0",-0.676,0.0,0.676,-0.676,4.5,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-10.0, q=0.5",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-10.0, q=1.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-10.0, q=2.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-10.0, q=3.0",0.0,0.0,0.0,,0.0,True
 abs_moment_domain_nan_iff_q_ge_threshold,"alpha=1.9, k=-10.0, q=4.0",0.0,0.0,0.0,,0.0,True
-abs_moment_mc_zscore,"alpha=1.9, k=-10.0",0.7683904287397626,0.0,0.7683904287397626,0.7683904287397626,4.5,True
+abs_moment_mc_zscore,"alpha=1.9, k=-10.0",1.7405927830799814,0.0,1.7405927830799814,1.7405927830799814,4.5,True
 shape_var_formula_vs_src,"alpha=1.9, k=-10.0",0.5114249479380243,0.5114249479380243,0.0,,1e-09,True
 shape_exkurt_formula_vs_src,"alpha=1.9, k=-10.0",0.026437666203534604,0.026437666203534604,0.0,,1e-09,True
 shape_spd_formula_vs_src,"alpha=1.9, k=-10.0",0.4004656099181454,0.4004656099181454,0.0,,1e-09,True
 spd_formula_vs_quadrature,"alpha=1.9, k=-10.0",0.4004567399072738,0.4004656099181454,8.870010871575573e-06,,0.004004656099181454,True
 spd_estimator_bias_central_density,"alpha=1.9, k=-10.0",1.0003125119942022,1.0,0.00031251199420223585,,0.35,True
-mc_central_density_vs_estimator_population,"alpha=1.9, k=-10.0",0.5626727889025698,0.5601448581165432,0.002527930786026533,,0.02543485720478033,True
-mc_shape_sd,"alpha=1.9, k=-10.0",0.7145126461800005,0.7151398100637555,0.0006271638837549443,,0.01522522807170048,True
-mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-10.0",0.40203174961723465,0.400581887441654,0.0014498621755806296,,0.018317408308824674,True
-mc_shape_exkurt,"alpha=1.9, k=-10.0",0.018915307773735845,0.026437666203534604,0.007522358429798759,,0.04773528771496623,True
-spd_affine_invariance,"alpha=1.9, k=-10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
-exkurt_affine_invariance,"alpha=1.9, k=-10.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-09,True
+mc_central_density_vs_estimator_population,"alpha=1.9, k=-10.0",0.5600017498647394,0.5601448581165432,0.00014310825180385844,,0.014514080941261432,True
+mc_shape_sd,"alpha=1.9, k=-10.0",0.7142509843140432,0.7151398100637555,0.0008888257497122742,,0.009316677365491625,True
+mc_shape_spd_vs_estimator_population,"alpha=1.9, k=-10.0",0.3999800911004463,0.400581887441654,0.0006017963412077165,,0.010053140325070951,True
+mc_shape_exkurt,"alpha=1.9, k=-10.0",0.03441076466794306,0.026437666203534604,0.007973098464408454,,0.041974758043849945,True
+spd_affine_invariance,"alpha=1.9, k=-10.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-09,True
+exkurt_affine_invariance,"alpha=1.9, k=-10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-09,True
 alpha2_variance,k=5.0,2.0,2.0,0.0,,1e-12,True
 alpha2_exkurt,k=5.0,0.0,0.0,0.0,,1e-12,True
 alpha2_spd_is_gaussian,k=5.0,0.3989422804014327,0.3989422804014327,0.0,,1e-12,True
@@ -861,31 +861,31 @@ tail_slope_vs_k_plus_alpha,"alpha=0.5, k=3.0",3.4123834603984573,3.5,0.087616539
 tail_slope_vs_k_plus_alpha,"alpha=1.0, k=1.0",1.9905295375660221,2.0,0.009470462433977866,,0.3,True
 tail_slope_vs_k_plus_alpha,"alpha=1.0, k=2.0",2.996436358088778,3.0,0.0035636419112221596,,0.44999999999999996,True
 tail_slopes_at_least_4_resolved,5 of 20 configurations resolved,1.0,1.0,0.0,,0.0,True
-limit_sd_rel_err,"alpha=0.5, ordinary, r=100",1.0310753924220872,1.0,0.031075392422087234,,0.05,True
-limit_ks_distance,"alpha=0.5, ordinary, r=100",0.0050316193493125105,0.0,0.0050316193493125105,,0.05,True
+limit_sd_rel_err,"alpha=0.5, ordinary, r=100",1.0304564810434367,1.0,0.03045648104343668,,0.05,True
+limit_ks_distance,"alpha=0.5, ordinary, r=100",0.0050816384955804095,0.0,0.0050816384955804095,,0.05,True
 limit_ks_decreasing_in_r,"alpha=0.5, ordinary, r=100",1.0,1.0,0.0,,0.0,True
-limit_sd_rel_err,"alpha=0.5, characteristic, r=100",1.013625595760907,1.0,0.01362559576090705,,0.05,True
-limit_ks_distance,"alpha=0.5, characteristic, r=100",0.0038804745238179006,0.0,0.0038804745238179006,,0.05,True
+limit_sd_rel_err,"alpha=0.5, characteristic, r=100",1.0158175946532721,1.0,0.01581759465327215,,0.05,True
+limit_ks_distance,"alpha=0.5, characteristic, r=100",0.0025807319329182767,0.0,0.0025807319329182767,,0.05,True
 limit_ks_decreasing_in_r,"alpha=0.5, characteristic, r=100",1.0,1.0,0.0,,0.0,True
-limit_sd_rel_err,"alpha=1.5, ordinary, r=100",1.0049450991885707,1.0,0.0049450991885706674,,0.05,True
-limit_ks_distance,"alpha=1.5, ordinary, r=100",0.0014989981216247256,0.0,0.0014989981216247256,,0.05,True
+limit_sd_rel_err,"alpha=1.5, ordinary, r=100",1.0026143409191572,1.0,0.002614340919157243,,0.05,True
+limit_ks_distance,"alpha=1.5, ordinary, r=100",0.0007036786267964196,0.0,0.0007036786267964196,,0.05,True
 limit_ks_decreasing_in_r,"alpha=1.5, ordinary, r=100",1.0,1.0,0.0,,0.0,True
-limit_sd_rel_err,"alpha=1.5, characteristic, r=100",0.9997161065912498,1.0,0.0002838934087502354,,0.05,True
-limit_ks_distance,"alpha=1.5, characteristic, r=100",0.0017763511111568986,0.0,0.0017763511111568986,,0.05,True
+limit_sd_rel_err,"alpha=1.5, characteristic, r=100",1.0016271552583698,1.0,0.0016271552583697613,,0.05,True
+limit_ks_distance,"alpha=1.5, characteristic, r=100",0.0007019620528033732,0.0,0.0007019620528033732,,0.05,True
 limit_ks_decreasing_in_r,"alpha=1.5, characteristic, r=100",1.0,1.0,0.0,,0.0,True
-near2_sd_vs_gaussian,"alpha=1.99, k=5.0",1.4157363765792856,1.4142135623730951,0.0015228142061904926,,0.14142135623730953,True
+near2_sd_vs_gaussian,"alpha=1.99, k=5.0",1.4133583449123883,1.4142135623730951,0.0008552174607068252,,0.14142135623730953,True
 near2_variance_analytic_vs_gaussian,"alpha=1.99, k=5.0",2.0018532028719624,2.0000000000000004,0.0018532028719620008,,0.20000000000000007,True
 near2_exkurt_analytic_small,"alpha=1.99, k=5.0",0.015124326144052347,0.0,0.015124326144052347,,0.1,True
-near2_exkurt_mc_vs_analytic,"alpha=1.99, k=5.0",0.006541622069078823,0.015124326144052347,0.008582704074973524,,0.10477225575051662,True
-near2_sd_vs_gaussian,"alpha=1.99, k=-5.0",0.7080362925951649,0.7071067811865475,0.0009295114086174117,,0.07071067811865475,True
+near2_exkurt_mc_vs_analytic,"alpha=1.99, k=5.0",0.01566691948527632,0.015124326144052347,0.0005425933412239736,,0.07449489742783179,True
+near2_sd_vs_gaussian,"alpha=1.99, k=-5.0",0.7072745444952994,0.7071067811865475,0.00016776330875190038,,0.07071067811865475,True
 near2_variance_analytic_vs_gaussian,"alpha=1.99, k=-5.0",0.5012482451014125,0.4999999999999999,0.0012482451014126372,,0.04999999999999999,True
 near2_exkurt_analytic_small,"alpha=1.99, k=-5.0",0.004310633067722058,0.0,0.004310633067722058,,0.1,True
-near2_exkurt_mc_vs_analytic,"alpha=1.99, k=-5.0",-0.0025244005037987627,0.004310633067722058,0.006835033571520821,,0.10477225575051662,True
-near2_sd_vs_gaussian,"alpha=1.999, k=5.0",1.4139690184994262,1.4142135623730951,0.00024454387366890096,,0.028284271247461905,True
+near2_exkurt_mc_vs_analytic,"alpha=1.99, k=-5.0",-0.007050563184130443,0.004310633067722058,0.011361196251852501,,0.07449489742783179,True
+near2_sd_vs_gaussian,"alpha=1.999, k=5.0",1.4137705492474273,1.4142135623730951,0.0004430131256678571,,0.028284271247461905,True
 near2_variance_analytic_vs_gaussian,"alpha=1.999, k=5.0",2.0001865217480126,2.0000000000000004,0.00018652174801214727,,0.04000000000000001,True
 near2_exkurt_analytic_small,"alpha=1.999, k=5.0",0.001501234650260308,0.0,0.001501234650260308,,0.1,True
-near2_exkurt_mc_vs_analytic,"alpha=1.999, k=5.0",0.006615991257762577,0.001501234650260308,0.005114756607502269,,0.10477225575051662,True
-near2_sd_vs_gaussian,"alpha=1.999, k=-5.0",0.707525279731374,0.7071067811865475,0.0004184985448265621,,0.014142135623730949,True
+near2_exkurt_mc_vs_analytic,"alpha=1.999, k=5.0",0.005400053316963582,0.001501234650260308,0.0038988186667032743,,0.07449489742783179,True
+near2_sd_vs_gaussian,"alpha=1.999, k=-5.0",0.7072817639205244,0.7071067811865475,0.0001749827339769805,,0.014142135623730949,True
 near2_variance_analytic_vs_gaussian,"alpha=1.999, k=-5.0",0.5001235681300293,0.4999999999999999,0.00012356813002945,,0.009999999999999998,True
 near2_exkurt_analytic_small,"alpha=1.999, k=-5.0",0.0004288193381172256,0.0,0.0004288193381172256,,0.1,True
-near2_exkurt_mc_vs_analytic,"alpha=1.999, k=-5.0",0.015622496160170307,0.0004288193381172256,0.015193676822053082,,0.10477225575051662,True
+near2_exkurt_mc_vs_analytic,"alpha=1.999, k=-5.0",0.0014146828851955284,0.0004288193381172256,0.0009858635470783028,,0.07449489742783179,True

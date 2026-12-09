@@ -1,698 +1,698 @@
 check,setting,value,reference,abs_err,stat,tol,passed
-paths_AB_ks_scaled,"alpha=0.5, k=3.0, d=1",1.1890164002233412,0.0,1.1890164002233412,1.1890164002233412,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=3.0, d=1",0.022908747720326694,0.0,0.022908747720326694,,0.1131370849898476,True
+paths_AB_ks_scaled,"alpha=0.5, k=3.0, d=1",1.2056170619231112,0.0,1.2056170619231112,1.2056170619231112,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=3.0, d=1",0.016350568300527862,0.0,0.016350568300527862,,0.05059644256269407,True
 moment_finite_inside_domain,"alpha=0.5, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=3.0, d=1, q=1.88, max-term share=0.527",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=3.0, d=2",0.78424485972177,0.0,0.78424485972177,0.78424485972177,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=3.0, d=2",0.03156841217863593,0.0,0.03156841217863593,,0.1131370849898476,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=3.0, d=1, q=1.88, max-term share=0.691",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=3.0, d=2",0.6448813844421483,0.0,0.6448813844421483,0.6448813844421483,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=3.0, d=2",0.006166010244033737,0.0,0.006166010244033737,,0.05059644256269407,True
 moment_finite_inside_domain,"alpha=0.5, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=3.0, d=2, q=1.88, max-term share=0.433",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=3.0, d=5",0.8158676363234416,0.0,0.8158676363234416,0.8158676363234416,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=3.0, d=5",0.02882734498190187,0.0,0.02882734498190187,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=3.0, d=5, 2 orders",1.8379670154282157,0.0,1.8379670154282157,1.8379670154282157,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=3.0, d=5, 2 orders",0.8170775448979204,0.0,0.8170775448979204,0.8170775448979204,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=3.0, d=2, q=1.88, max-term share=0.208",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=3.0, d=5",0.8322646814565549,0.0,0.8322646814565549,0.8322646814565549,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=3.0, d=5",0.011695616288311506,0.0,0.011695616288311506,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=3.0, d=5, 2 orders",0.8897008129049506,0.0,0.8897008129049506,0.8897008129049506,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=3.0, d=5, 2 orders",0.42204017382048814,0.0,0.42204017382048814,0.42204017382048814,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=3.0, d=5, q=1.88, max-term share=0.292",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=3.0, d=10",0.9581701310310469,0.0,0.9581701310310469,0.9581701310310469,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=3.0, d=10",0.04198318677902413,0.0,0.04198318677902413,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=3.0, d=10, 3 orders",1.6144802654938883,0.0,1.6144802654938883,1.6144802654938883,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=3.0, d=10, 3 orders",1.707344537939965,0.0,1.707344537939965,1.707344537939965,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=3.0, d=5, q=1.88, max-term share=0.327",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=3.0, d=10",0.6406387437549855,0.0,0.6406387437549855,0.6406387437549855,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=3.0, d=10",0.004466770754577798,0.0,0.004466770754577798,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=3.0, d=10, 3 orders",0.34070815108705427,0.0,0.34070815108705427,0.34070815108705427,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=3.0, d=10, 3 orders",0.9300912852554959,0.0,0.9300912852554959,0.9300912852554959,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=3.0, d=10, q=1.88, max-term share=0.164",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=5.0, d=1",0.7304861394988977,0.0,0.7304861394988977,0.7304861394988977,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=5.0, d=1",0.02950944093013952,0.0,0.02950944093013952,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=5.0, d=1, 1 orders",0.20331151735188224,0.0,0.20331151735188224,0.20331151735188224,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=5.0, d=1, 1 orders",0.8578051847047884,0.0,0.8578051847047884,0.8578051847047884,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=3.0, d=10, q=1.88, max-term share=0.137",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=5.0, d=1",1.0698525599352369,0.0,1.0698525599352369,1.0698525599352369,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=5.0, d=1",0.010359720530413785,0.0,0.010359720530413785,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=5.0, d=1, 1 orders",0.6356273511352177,0.0,0.6356273511352177,0.6356273511352177,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=5.0, d=1, 1 orders",2.3058306148918586,0.0,2.3058306148918586,2.3058306148918586,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=5.0, d=1, q=3.38, max-term share=0.882",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=5.0, d=2",0.7225804453484864,0.0,0.7225804453484864,0.7225804453484864,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=5.0, d=2",0.01133498591006532,0.0,0.01133498591006532,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=5.0, d=2, 1 orders",1.0261608748360314,0.0,1.0261608748360314,1.0261608748360314,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=5.0, d=2, 1 orders",1.0083802018145664,0.0,1.0083802018145664,1.0083802018145664,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=5.0, d=1, q=3.38, max-term share=0.269",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=5.0, d=2",0.5572001435750071,0.0,0.5572001435750071,0.5572001435750071,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=5.0, d=2",0.004244720484304132,0.0,0.004244720484304132,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=5.0, d=2, 1 orders",0.4617727042743787,0.0,0.4617727042743787,0.4617727042743787,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=5.0, d=2, 1 orders",1.9951531201090675,0.0,1.9951531201090675,1.9951531201090675,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=5.0, d=2, q=3.38, max-term share=0.937",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=5.0, d=5",0.9486832980505148,0.0,0.9486832980505148,0.9486832980505148,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=5.0, d=5",0.011163700881140493,0.0,0.011163700881140493,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=5.0, d=5, 3 orders",0.8451580581848446,0.0,0.8451580581848446,0.8451580581848446,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=5.0, d=5, 3 orders",1.0782825725770087,0.0,1.0782825725770087,1.0782825725770087,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=5.0, d=2, q=3.38, max-term share=0.652",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=5.0, d=5",0.7424621202458717,0.0,0.7424621202458717,0.7424621202458717,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=5.0, d=5",0.005958683997239533,0.0,0.005958683997239533,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=5.0, d=5, 3 orders",0.9671028431015137,0.0,0.9671028431015137,0.9671028431015137,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=5.0, d=5, 3 orders",3.0518243468346817,0.0,3.0518243468346817,3.0518243468346817,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=5.0, d=5, q=3.38, max-term share=0.496",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=5.0, d=10",0.8174487751535274,0.0,0.8174487751535274,0.8174487751535274,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=5.0, d=10",0.009010617730196735,0.0,0.009010617730196735,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=5.0, d=10, 4 orders",0.7942405307044471,0.0,0.7942405307044471,0.7942405307044471,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=5.0, d=10, 4 orders",0.7996008824601121,0.0,0.7996008824601121,0.7996008824601121,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=5.0, d=5, q=3.38, max-term share=0.181",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=5.0, d=10",0.5741707063235013,0.0,0.5741707063235013,0.5741707063235013,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=5.0, d=10",0.007187624130117153,0.0,0.007187624130117153,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=5.0, d=10, 4 orders",0.7077650107212303,0.0,0.7077650107212303,0.7077650107212303,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=5.0, d=10, 4 orders",2.7082147106823755,0.0,2.7082147106823755,2.7082147106823755,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=5.0, d=10, q=3.38, max-term share=0.997",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=10.0, d=1",0.9154793826187398,0.0,0.9154793826187398,0.9154793826187398,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=10.0, d=1",0.017925685383775702,0.0,0.017925685383775702,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=10.0, d=1, 3 orders",0.3138004878743027,0.0,0.3138004878743027,0.3138004878743027,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=10.0, d=1, 3 orders",1.756833575429722,0.0,1.756833575429722,1.756833575429722,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=5.0, d=10, q=3.38, max-term share=0.322",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=10.0, d=1",0.9093393206058872,0.0,0.9093393206058872,0.9093393206058872,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=10.0, d=1",0.016785063928479005,0.0,0.016785063928479005,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=10.0, d=1, 3 orders",1.0268690926951125,0.0,1.0268690926951125,1.0268690926951125,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=10.0, d=1, 3 orders",2.1211580669922934,0.0,2.1211580669922934,2.1211580669922934,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=10.0, d=1, q=7.12, max-term share=0.418",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=10.0, d=2",0.8111242198332018,0.0,0.8111242198332018,0.8111242198332018,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=10.0, d=2",0.009812012325454589,0.0,0.009812012325454589,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=10.0, d=2, 3 orders",0.6526263219915739,0.0,0.6526263219915739,0.6526263219915739,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=10.0, d=2, 3 orders",0.7408949420100135,0.0,0.7408949420100135,0.7408949420100135,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=10.0, d=1, q=7.12, max-term share=0.976",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=10.0, d=2",0.9666149698820156,0.0,0.9666149698820156,0.9666149698820156,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=10.0, d=2",0.005441913010697963,0.0,0.005441913010697963,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=10.0, d=2, 3 orders",1.2004965396297516,0.0,1.2004965396297516,1.2004965396297516,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=10.0, d=2, 3 orders",1.053041780693643,0.0,1.053041780693643,1.053041780693643,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=10.0, d=2, q=7.12, max-term share=0.978",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=10.0, d=5",0.9850494911424611,0.0,0.9850494911424611,0.9850494911424611,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=10.0, d=5",0.007773062964303801,0.0,0.007773062964303801,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=10.0, d=5, 5 orders",1.0661945027252977,0.0,1.0661945027252977,1.0661945027252977,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=10.0, d=5, 5 orders",1.0308452961234258,0.0,1.0308452961234258,1.0308452961234258,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=10.0, d=2, q=7.12, max-term share=0.425",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=10.0, d=5",0.9941921343482988,0.0,0.9941921343482988,0.9941921343482988,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=10.0, d=5",0.0035849133854490844,0.0,0.0035849133854490844,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=10.0, d=5, 5 orders",1.1978089246062087,0.0,1.1978089246062087,1.1978089246062087,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=10.0, d=5, 5 orders",1.264628799789362,0.0,1.264628799789362,1.264628799789362,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=10.0, d=5, q=7.12, max-term share=0.983",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=10.0, d=10",0.5723722564904699,0.0,0.5723722564904699,0.5723722564904699,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=10.0, d=10",0.003943904920080676,0.0,0.003943904920080676,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=10.0, d=10, 6 orders",0.5571700422643107,0.0,0.5571700422643107,0.5571700422643107,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=10.0, d=10, 6 orders",1.4689630939075202,0.0,1.4689630939075202,1.4689630939075202,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=10.0, d=5, q=7.12, max-term share=0.562",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=10.0, d=10",0.4758828637385514,0.0,0.4758828637385514,0.4758828637385514,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=10.0, d=10",0.004220132463923498,0.0,0.004220132463923498,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=10.0, d=10, 6 orders",1.407629148293521,0.0,1.407629148293521,1.407629148293521,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=10.0, d=10, 6 orders",0.8189517897406549,0.0,0.8189517897406549,0.8189517897406549,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=0.5, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=10.0, d=10, q=7.12, max-term share=0.939",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=-2.0, d=1",0.5012210091366716,0.0,0.5012210091366716,0.5012210091366716,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=-2.0, d=1",0.018474362874883354,0.0,0.018474362874883354,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=-2.0, d=1, 3 orders",0.8267833080606571,0.0,0.8267833080606571,0.8267833080606571,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=-2.0, d=1, 3 orders",0.8038467494617956,0.0,0.8038467494617956,0.8038467494617956,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=0.5, k=10.0, d=10, q=7.12, max-term share=0.944",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=0.5, k=-2.0, d=1",1.1045007922133536,0.0,1.1045007922133536,1.1045007922133536,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=-2.0, d=1",0.02800301445307385,0.0,0.02800301445307385,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=-2.0, d=1, 3 orders",1.1996573815831415,0.0,1.1996573815831415,1.1996573815831415,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=-2.0, d=1, 3 orders",1.1165355334376568,0.0,1.1165355334376568,1.1165355334376568,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=0.5, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=-2.0, d=2",0.561304284679887,0.0,0.561304284679887,0.561304284679887,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=-2.0, d=2",0.012812367666425406,0.0,0.012812367666425406,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=-2.0, d=2, 3 orders",2.4431243166886905,0.0,2.4431243166886905,2.4431243166886905,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=-2.0, d=2, 3 orders",0.9136388623048465,0.0,0.9136388623048465,0.9136388623048465,4.5,True
+paths_AB_ks_scaled,"alpha=0.5, k=-2.0, d=2",0.8534778848921726,0.0,0.8534778848921726,0.8534778848921726,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=-2.0, d=2",0.009799612778999212,0.0,0.009799612778999212,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=-2.0, d=2, 3 orders",0.9550918466413606,0.0,0.9550918466413606,0.9550918466413606,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=-2.0, d=2, 3 orders",1.1737290078906528,0.0,1.1737290078906528,1.1737290078906528,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=0.5, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=-2.0, d=5",1.0087665735937215,0.0,1.0087665735937215,1.0087665735937215,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=-2.0, d=5",0.019565201466228865,0.0,0.019565201466228865,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=-2.0, d=5, 3 orders",1.4298337952145164,0.0,1.4298337952145164,1.4298337952145164,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=-2.0, d=5, 3 orders",0.2584651679789705,0.0,0.2584651679789705,0.2584651679789705,4.5,True
+paths_AB_ks_scaled,"alpha=0.5, k=-2.0, d=5",0.8739839815465833,0.0,0.8739839815465833,0.8739839815465833,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=-2.0, d=5",0.008029449932643984,0.0,0.008029449932643984,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=-2.0, d=5, 3 orders",2.2112933686459573,0.0,2.2112933686459573,2.2112933686459573,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=-2.0, d=5, 3 orders",1.111128677983011,0.0,1.111128677983011,1.111128677983011,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=0.5, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=-2.0, d=10",0.6530103368247739,0.0,0.6530103368247739,0.6530103368247739,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=-2.0, d=10",0.014492032740090692,0.0,0.014492032740090692,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=-2.0, d=10, 3 orders",0.6333362065092988,0.0,0.6333362065092988,0.6333362065092988,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=-2.0, d=10, 3 orders",1.0912745935622876,0.0,1.0912745935622876,1.0912745935622876,4.5,True
+paths_AB_ks_scaled,"alpha=0.5, k=-2.0, d=10",1.1214713549618476,0.0,1.1214713549618476,1.1214713549618476,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=-2.0, d=10",0.008541867755456234,0.0,0.008541867755456234,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=-2.0, d=10, 3 orders",0.8745616938824261,0.0,0.8745616938824261,0.8745616938824261,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=-2.0, d=10, 3 orders",1.2463469931251945,0.0,1.2463469931251945,1.2463469931251945,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=0.5, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=-5.0, d=1",0.7130936123679719,0.0,0.7130936123679719,0.7130936123679719,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=-5.0, d=1",0.018761239396352103,0.0,0.018761239396352103,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=-5.0, d=1, 3 orders",1.522328270009331,0.0,1.522328270009331,1.522328270009331,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=-5.0, d=1, 3 orders",0.988968264655527,0.0,0.988968264655527,0.988968264655527,4.5,True
+paths_AB_ks_scaled,"alpha=0.5, k=-5.0, d=1",0.8775195154525,0.0,0.8775195154525,0.8775195154525,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=-5.0, d=1",0.009443653615812453,0.0,0.009443653615812453,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=-5.0, d=1, 3 orders",0.3816990804726062,0.0,0.3816990804726062,0.3816990804726062,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=-5.0, d=1, 3 orders",0.3420698147754306,0.0,0.3420698147754306,0.3420698147754306,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=0.5, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=-5.0, d=2",0.9676569640115265,0.0,0.9676569640115265,0.9676569640115265,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=-5.0, d=2",0.018226194325379197,0.0,0.018226194325379197,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=-5.0, d=2, 3 orders",2.2424509019305936,0.0,2.2424509019305936,2.2424509019305936,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=-5.0, d=2, 3 orders",2.2238281464516723,0.0,2.2238281464516723,2.2238281464516723,4.5,True
+paths_AB_ks_scaled,"alpha=0.5, k=-5.0, d=2",0.5480077554196318,0.0,0.5480077554196318,0.5480077554196318,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=-5.0, d=2",0.0031674338190859075,0.0,0.0031674338190859075,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=-5.0, d=2, 3 orders",1.2316396260680866,0.0,1.2316396260680866,1.2316396260680866,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=-5.0, d=2, 3 orders",1.5729233986389586,0.0,1.5729233986389586,1.5729233986389586,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=0.5, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=-5.0, d=5",0.7668523325908354,0.0,0.7668523325908354,0.7668523325908354,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=-5.0, d=5",0.01027244203925215,0.0,0.01027244203925215,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=-5.0, d=5, 5 orders",0.8452025806510562,0.0,0.8452025806510562,0.8452025806510562,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=-5.0, d=5, 5 orders",1.7753675242180678,0.0,1.7753675242180678,1.7753675242180678,4.5,True
+paths_AB_ks_scaled,"alpha=0.5, k=-5.0, d=5",0.4376990975544593,0.0,0.4376990975544593,0.4376990975544593,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=-5.0, d=5",0.007982317067986078,0.0,0.007982317067986078,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=-5.0, d=5, 5 orders",0.7607377176811901,0.0,0.7607377176811901,0.7607377176811901,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=-5.0, d=5, 5 orders",1.6873300728562441,0.0,1.6873300728562441,1.6873300728562441,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=0.5, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=0.5, k=-5.0, d=10",1.0609441549864904,0.0,1.0609441549864904,1.0609441549864904,1.95,True
-paths_AB_qq_max_log_dev,"alpha=0.5, k=-5.0, d=10",0.01610122283354043,0.0,0.01610122283354043,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=0.5, k=-5.0, d=10, 5 orders",0.9455148341330336,0.0,0.9455148341330336,0.9455148341330336,4.5,True
-moment_zscore_pathB,"alpha=0.5, k=-5.0, d=10, 5 orders",1.6695938446974026,0.0,1.6695938446974026,1.6695938446974026,4.5,True
+paths_AB_ks_scaled,"alpha=0.5, k=-5.0, d=10",0.6653874810965198,0.0,0.6653874810965198,0.6653874810965198,1.95,True
+paths_AB_qq_max_log_dev,"alpha=0.5, k=-5.0, d=10",0.004363462472355195,0.0,0.004363462472355195,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=0.5, k=-5.0, d=10, 5 orders",1.0218381825614593,0.0,1.0218381825614593,1.0218381825614593,4.5,True
+moment_zscore_pathB,"alpha=0.5, k=-5.0, d=10, 5 orders",1.618902403258712,0.0,1.618902403258712,1.618902403258712,4.5,True
 moment_finite_inside_domain,"alpha=0.5, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=0.5, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=0.5, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=0.5, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=3.0, d=1",0.8522338294153793,0.0,0.8522338294153793,0.8522338294153793,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=3.0, d=1",0.04683280472068052,0.0,0.04683280472068052,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=3.0, d=1, 1 orders",0.6761284575981197,0.0,0.6761284575981197,0.6761284575981197,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=3.0, d=1, 1 orders",0.8785233227941089,0.0,0.8785233227941089,0.8785233227941089,4.5,True
+paths_AB_ks_scaled,"alpha=1.0, k=3.0, d=1",0.7622611101190755,0.0,0.7622611101190755,0.7622611101190755,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=3.0, d=1",0.014339493480001853,0.0,0.014339493480001853,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=3.0, d=1, 1 orders",0.9562177404203932,0.0,0.9562177404203932,0.9562177404203932,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=3.0, d=1, 1 orders",1.055037188494057,0.0,1.055037188494057,1.055037188494057,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=3.0, d=1, q=2.25, max-term share=0.436",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=3.0, d=2",0.8411658576047876,0.0,0.8411658576047876,0.8411658576047876,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=3.0, d=2",0.02534655029593802,0.0,0.02534655029593802,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=3.0, d=2, 1 orders",1.6284706691889441,0.0,1.6284706691889441,1.6284706691889441,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=3.0, d=2, 1 orders",0.3590486375009953,0.0,0.3590486375009953,0.3590486375009953,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=3.0, d=1, q=2.25, max-term share=0.289",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=3.0, d=2",0.6102331521639875,0.0,0.6102331521639875,0.6102331521639875,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=3.0, d=2",0.01575656008095594,0.0,0.01575656008095594,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=3.0, d=2, 1 orders",0.8692373581971733,0.0,0.8692373581971733,0.8692373581971733,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=3.0, d=2, 1 orders",0.13181484267396096,0.0,0.13181484267396096,0.13181484267396096,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=3.0, d=2, q=2.25, max-term share=0.304",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=3.0, d=5",0.9028302719780712,0.0,0.9028302719780712,0.9028302719780712,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=3.0, d=5",0.008479156412309119,0.0,0.008479156412309119,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=3.0, d=5, 3 orders",1.849104389783383,0.0,1.849104389783383,1.849104389783383,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=3.0, d=5, 3 orders",1.2039649108840567,0.0,1.2039649108840567,1.2039649108840567,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=3.0, d=2, q=2.25, max-term share=0.181",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=3.0, d=5",0.7014499269370501,0.0,0.7014499269370501,0.7014499269370501,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=3.0, d=5",0.0049615645478926496,0.0,0.0049615645478926496,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=3.0, d=5, 3 orders",1.3137929994054889,0.0,1.3137929994054889,1.3137929994054889,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=3.0, d=5, 3 orders",0.8347172359092944,0.0,0.8347172359092944,0.8347172359092944,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=3.0, d=5, q=2.25, max-term share=0.34",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=3.0, d=10",0.6672405862955283,0.0,0.6672405862955283,0.6672405862955283,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=3.0, d=10",0.009486100244065154,0.0,0.009486100244065154,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=3.0, d=10, 4 orders",1.5408276488967994,0.0,1.5408276488967994,1.5408276488967994,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=3.0, d=10, 4 orders",0.7485426647808147,0.0,0.7485426647808147,0.7485426647808147,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=3.0, d=5, q=2.25, max-term share=0.853",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=3.0, d=10",0.7679179643686128,0.0,0.7679179643686128,0.7679179643686128,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=3.0, d=10",0.003132988778276613,0.0,0.003132988778276613,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=3.0, d=10, 4 orders",0.637573300198051,0.0,0.637573300198051,0.637573300198051,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=3.0, d=10, 4 orders",1.079097501506022,0.0,1.079097501506022,1.079097501506022,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=3.0, d=10, q=2.25, max-term share=0.87",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=5.0, d=1",1.0514573220059933,0.0,1.0514573220059933,1.0514573220059933,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=5.0, d=1",0.01765582102007679,0.0,0.01765582102007679,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=5.0, d=1, 2 orders",0.5568589928433277,0.0,0.5568589928433277,0.5568589928433277,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=5.0, d=1, 2 orders",0.2755692233043628,0.0,0.2755692233043628,0.2755692233043628,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=3.0, d=10, q=2.25, max-term share=0.923",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=5.0, d=1",1.243093721325977,0.0,1.243093721325977,1.243093721325977,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=5.0, d=1",0.02502858010906195,0.0,0.02502858010906195,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=5.0, d=1, 2 orders",0.8611400167788179,0.0,0.8611400167788179,0.8611400167788179,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=5.0, d=1, 2 orders",2.8805234112484714,0.0,2.8805234112484714,2.8805234112484714,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=5.0, d=1, q=3.75, max-term share=0.693",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=5.0, d=2",1.3060206736495479,0.0,1.3060206736495479,1.3060206736495479,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=5.0, d=2",0.014308885710461405,0.0,0.014308885710461405,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=5.0, d=2, 2 orders",1.0730897154469057,0.0,1.0730897154469057,1.0730897154469057,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=5.0, d=2, 2 orders",0.2897618944090042,0.0,0.2897618944090042,0.2897618944090042,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=5.0, d=1, q=3.75, max-term share=0.882",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=5.0, d=2",1.2084454890478211,0.0,1.2084454890478211,1.2084454890478211,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=5.0, d=2",0.0055148316486452464,0.0,0.0055148316486452464,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=5.0, d=2, 2 orders",0.7433394305899642,0.0,0.7433394305899642,0.7433394305899642,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=5.0, d=2, 2 orders",1.599645337035498,0.0,1.599645337035498,1.599645337035498,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=5.0, d=2, q=3.75, max-term share=0.28",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=5.0, d=5",0.5976704777718246,0.0,0.5976704777718246,0.5976704777718246,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=5.0, d=5",0.004985297037500613,0.0,0.004985297037500613,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=5.0, d=5, 4 orders",0.3485071563739116,0.0,0.3485071563739116,0.3485071563739116,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=5.0, d=5, 4 orders",0.6020341220568268,0.0,0.6020341220568268,0.6020341220568268,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=5.0, d=2, q=3.75, max-term share=0.414",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=5.0, d=5",0.784888527117107,0.0,0.784888527117107,0.784888527117107,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=5.0, d=5",0.0029612819546351865,0.0,0.0029612819546351865,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=5.0, d=5, 4 orders",1.0088651413769973,0.0,1.0088651413769973,1.0088651413769973,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=5.0, d=5, 4 orders",0.8827580377316218,0.0,0.8827580377316218,0.8827580377316218,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=5.0, d=5, q=3.75, max-term share=0.363",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=5.0, d=10",0.9502644368805917,0.0,0.9502644368805917,0.9502644368805917,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=5.0, d=10",0.005553313942609245,0.0,0.005553313942609245,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=5.0, d=10, 5 orders",1.8854008057379519,0.0,1.8854008057379519,1.8854008057379519,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=5.0, d=10, 5 orders",0.7602574337591442,0.0,0.7602574337591442,0.7602574337591442,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=5.0, d=5, q=3.75, max-term share=0.271",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=5.0, d=10",1.5535135982668482,0.0,1.5535135982668482,1.5535135982668482,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=5.0, d=10",0.005096911407835303,0.0,0.005096911407835303,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=5.0, d=10, 5 orders",2.858355163372677,0.0,2.858355163372677,2.858355163372677,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=5.0, d=10, 5 orders",1.3816118072535164,0.0,1.3816118072535164,1.3816118072535164,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=5.0, d=10, q=3.75, max-term share=0.319",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=10.0, d=1",1.464134556657967,0.0,1.464134556657967,1.464134556657967,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=10.0, d=1",0.054740418962905935,0.0,0.054740418962905935,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=10.0, d=1, 3 orders",1.5988812080569674,0.0,1.5988812080569674,1.5988812080569674,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=10.0, d=1, 3 orders",1.2383572153121623,0.0,1.2383572153121623,1.2383572153121623,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=5.0, d=10, q=3.75, max-term share=0.118",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=10.0, d=1",0.9553012613830194,0.0,0.9553012613830194,0.9553012613830194,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=10.0, d=1",0.00928812033683224,0.0,0.00928812033683224,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=10.0, d=1, 3 orders",0.9610271563780766,0.0,0.9610271563780766,0.9610271563780766,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=10.0, d=1, 3 orders",0.8886514866872411,0.0,0.8886514866872411,0.8886514866872411,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=10.0, d=1, q=7.5, max-term share=0.85",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=10.0, d=2",0.7194181676883149,0.0,0.7194181676883149,0.7194181676883149,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=10.0, d=2",0.02440178163981077,0.0,0.02440178163981077,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=10.0, d=2, 3 orders",0.49107004126214043,0.0,0.49107004126214043,0.49107004126214043,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=10.0, d=2, 3 orders",1.0994402462349457,0.0,1.0994402462349457,1.0994402462349457,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=10.0, d=1, q=7.5, max-term share=0.251",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=10.0, d=2",1.0408611819065987,0.0,1.0408611819065987,1.0408611819065987,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=10.0, d=2",0.012073533356519617,0.0,0.012073533356519617,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=10.0, d=2, 3 orders",0.23477851393586563,0.0,0.23477851393586563,0.23477851393586563,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=10.0, d=2, 3 orders",0.41521051986325846,0.0,0.41521051986325846,0.41521051986325846,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=10.0, d=2, q=7.5, max-term share=0.792",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=10.0, d=5",0.8237733304738705,0.0,0.8237733304738705,0.8237733304738705,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=10.0, d=5",0.006970275838122708,0.0,0.006970275838122708,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=10.0, d=5, 5 orders",0.5604224010274258,0.0,0.5604224010274258,0.5604224010274258,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=10.0, d=5, 5 orders",1.0651432009990955,0.0,1.0651432009990955,1.0651432009990955,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=10.0, d=2, q=7.5, max-term share=0.183",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=10.0, d=5",0.6045762979144944,0.0,0.6045762979144944,0.6045762979144944,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=10.0, d=5",0.003623869694576287,0.0,0.003623869694576287,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=10.0, d=5, 5 orders",0.8467481954849623,0.0,0.8467481954849623,0.8467481954849623,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=10.0, d=5, 5 orders",0.4891202519908948,0.0,0.4891202519908948,0.4891202519908948,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=10.0, d=5, q=7.5, max-term share=0.664",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=10.0, d=10",1.1969220943737438,0.0,1.1969220943737438,1.1969220943737438,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=10.0, d=10",0.0053962578396506145,0.0,0.0053962578396506145,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=10.0, d=10, 6 orders",1.7830830957730839,0.0,1.7830830957730839,1.7830830957730839,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=10.0, d=10, 6 orders",2.53006182396662,0.0,2.53006182396662,2.53006182396662,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=10.0, d=5, q=7.5, max-term share=0.426",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=10.0, d=10",0.7085209947489227,0.0,0.7085209947489227,0.7085209947489227,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=10.0, d=10",0.001409137853563669,0.0,0.001409137853563669,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=10.0, d=10, 6 orders",1.4952228136333825,0.0,1.4952228136333825,1.4952228136333825,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=10.0, d=10, 6 orders",1.1093445141140774,0.0,1.1093445141140774,1.1093445141140774,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.0, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=10.0, d=10, q=7.5, max-term share=0.565",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=-2.0, d=1",0.687795391086617,0.0,0.687795391086617,0.687795391086617,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=-2.0, d=1",0.02084665038136535,0.0,0.02084665038136535,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=-2.0, d=1, 3 orders",0.8713332643242911,0.0,0.8713332643242911,0.8713332643242911,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=-2.0, d=1, 3 orders",0.6237217703982574,0.0,0.6237217703982574,0.6237217703982574,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.0, k=10.0, d=10, q=7.5, max-term share=0.623",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.0, k=-2.0, d=1",1.1144002871500143,0.0,1.1144002871500143,1.1144002871500143,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=-2.0, d=1",0.017117704707015235,0.0,0.017117704707015235,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=-2.0, d=1, 3 orders",0.9744055571056943,0.0,0.9744055571056943,0.9744055571056943,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=-2.0, d=1, 3 orders",0.8327152991906372,0.0,0.8327152991906372,0.8327152991906372,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.0, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=-2.0, d=2",0.7652711937607408,0.0,0.7652711937607408,0.7652711937607408,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=-2.0, d=2",0.013905063846259669,0.0,0.013905063846259669,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=-2.0, d=2, 3 orders",0.43676032317604097,0.0,0.43676032317604097,0.43676032317604097,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=-2.0, d=2, 3 orders",0.9996310103678626,0.0,0.9996310103678626,0.9996310103678626,4.5,True
+paths_AB_ks_scaled,"alpha=1.0, k=-2.0, d=2",1.491995308303616,0.0,1.491995308303616,1.491995308303616,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=-2.0, d=2",0.007941423463024178,0.0,0.007941423463024178,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=-2.0, d=2, 3 orders",1.3960638192796855,0.0,1.3960638192796855,1.3960638192796855,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=-2.0, d=2, 3 orders",1.700178602104783,0.0,1.700178602104783,1.700178602104783,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.0, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=-2.0, d=5",0.7225804453484689,0.0,0.7225804453484689,0.7225804453484689,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=-2.0, d=5",0.006311572757470518,0.0,0.006311572757470518,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=-2.0, d=5, 4 orders",1.1981261146692253,0.0,1.1981261146692253,1.1981261146692253,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=-2.0, d=5, 4 orders",1.5510435427679858,0.0,1.5510435427679858,1.5510435427679858,4.5,True
+paths_AB_ks_scaled,"alpha=1.0, k=-2.0, d=5",0.8428712831743833,0.0,0.8428712831743833,0.8428712831743833,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=-2.0, d=5",0.009170734320950613,0.0,0.009170734320950613,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=-2.0, d=5, 4 orders",1.0937022271664263,0.0,1.0937022271664263,1.0937022271664263,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=-2.0, d=5, 4 orders",1.626326830902264,0.0,1.626326830902264,1.626326830902264,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.0, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=-2.0, d=10",0.532843785738387,0.0,0.532843785738387,0.532843785738387,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=-2.0, d=10",0.01451146514940227,0.0,0.01451146514940227,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=-2.0, d=10, 4 orders",0.8113719847919983,0.0,0.8113719847919983,0.8113719847919983,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=-2.0, d=10, 4 orders",1.3905094325233653,0.0,1.3905094325233653,1.3905094325233653,4.5,True
+paths_AB_ks_scaled,"alpha=1.0, k=-2.0, d=10",0.5176021638285602,0.0,0.5176021638285602,0.5176021638285602,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=-2.0, d=10",0.0027209436996494807,0.0,0.0027209436996494807,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=-2.0, d=10, 4 orders",0.7206357644844443,0.0,0.7206357644844443,0.7206357644844443,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=-2.0, d=10, 4 orders",0.7478089670729721,0.0,0.7478089670729721,0.7478089670729721,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.0, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=-5.0, d=1",0.9834683523123842,0.0,0.9834683523123842,0.9834683523123842,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=-5.0, d=1",0.016099824633059256,0.0,0.016099824633059256,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=-5.0, d=1, 3 orders",1.7883747485444665,0.0,1.7883747485444665,1.7883747485444665,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=-5.0, d=1, 3 orders",0.33761326311357803,0.0,0.33761326311357803,0.33761326311357803,4.5,True
+paths_AB_ks_scaled,"alpha=1.0, k=-5.0, d=1",0.9602510088513302,0.0,0.9602510088513302,0.9602510088513302,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=-5.0, d=1",0.01773865188056245,0.0,0.01773865188056245,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=-5.0, d=1, 3 orders",0.20645908648318792,0.0,0.20645908648318792,0.20645908648318792,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=-5.0, d=1, 3 orders",1.8838269474478195,0.0,1.8838269474478195,1.8838269474478195,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.0, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=-5.0, d=2",0.8553961070755508,0.0,0.8553961070755508,0.8553961070755508,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=-5.0, d=2",0.013823243558606979,0.0,0.013823243558606979,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=-5.0, d=2, 3 orders",1.2739943123709556,0.0,1.2739943123709556,1.2739943123709556,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=-5.0, d=2, 3 orders",1.094514727185875,0.0,1.094514727185875,1.094514727185875,4.5,True
+paths_AB_ks_scaled,"alpha=1.0, k=-5.0, d=2",0.7148849557795883,0.0,0.7148849557795883,0.7148849557795883,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=-5.0, d=2",0.003091567999597644,0.0,0.003091567999597644,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=-5.0, d=2, 3 orders",0.41759544645072433,0.0,0.41759544645072433,0.41759544645072433,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=-5.0, d=2, 3 orders",1.1636059554814815,0.0,1.1636059554814815,1.1636059554814815,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.0, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=-5.0, d=5",0.6182252825628958,0.0,0.6182252825628958,0.6182252825628958,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=-5.0, d=5",0.004955585050606004,0.0,0.004955585050606004,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=-5.0, d=5, 5 orders",1.6738358335511814,0.0,1.6738358335511814,1.6738358335511814,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=-5.0, d=5, 5 orders",0.4282281466960003,0.0,0.4282281466960003,0.4282281466960003,4.5,True
+paths_AB_ks_scaled,"alpha=1.0, k=-5.0, d=5",0.9956063479106341,0.0,0.9956063479106341,0.9956063479106341,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=-5.0, d=5",0.0039844274719662565,0.0,0.0039844274719662565,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=-5.0, d=5, 5 orders",1.8847944524509077,0.0,1.8847944524509077,1.8847944524509077,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=-5.0, d=5, 5 orders",1.0925211404014163,0.0,1.0925211404014163,1.0925211404014163,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.0, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.0, k=-5.0, d=10",0.9471021592204202,0.0,0.9471021592204202,0.9471021592204202,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.0, k=-5.0, d=10",0.005682243778555002,0.0,0.005682243778555002,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.0, k=-5.0, d=10, 5 orders",0.6329566775521515,0.0,0.6329566775521515,0.6329566775521515,4.5,True
-moment_zscore_pathB,"alpha=1.0, k=-5.0, d=10, 5 orders",0.7465337489118612,0.0,0.7465337489118612,0.7465337489118612,4.5,True
+paths_AB_ks_scaled,"alpha=1.0, k=-5.0, d=10",1.013991124221542,0.0,1.013991124221542,1.013991124221542,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.0, k=-5.0, d=10",0.0032781124383852722,0.0,0.0032781124383852722,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.0, k=-5.0, d=10, 5 orders",1.3959045637019534,0.0,1.3959045637019534,1.3959045637019534,4.5,True
+moment_zscore_pathB,"alpha=1.0, k=-5.0, d=10, 5 orders",1.5992788627930536,0.0,1.5992788627930536,1.5992788627930536,4.5,True
 moment_finite_inside_domain,"alpha=1.0, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.0, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.0, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.0, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=3.0, d=1",0.7352295559891551,0.0,0.7352295559891551,0.7352295559891551,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=3.0, d=1",0.013302452905912698,0.0,0.013302452905912698,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=3.0, d=1, 1 orders",1.220132449173854,0.0,1.220132449173854,1.220132449173854,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=3.0, d=1, 1 orders",0.6714944913519558,0.0,0.6714944913519558,0.6714944913519558,4.5,True
+paths_AB_ks_scaled,"alpha=1.5, k=3.0, d=1",1.0500535700619937,0.0,1.0500535700619937,1.0500535700619937,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=3.0, d=1",0.006444680663543201,0.0,0.006444680663543201,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=3.0, d=1, 1 orders",1.1820075976876425,0.0,1.1820075976876425,1.1820075976876425,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=3.0, d=1, 1 orders",0.10324131715763553,0.0,0.10324131715763553,0.10324131715763553,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=3.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=3.0, d=1, q=2.62, max-term share=0.134",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=3.0, d=2",0.7431352501395664,0.0,0.7431352501395664,0.7431352501395664,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=3.0, d=2",0.026458518296135214,0.0,0.026458518296135214,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=3.0, d=2, 1 orders",1.3426894516577832,0.0,1.3426894516577832,1.3426894516577832,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=3.0, d=2, 1 orders",0.3312354349819109,0.0,0.3312354349819109,0.3312354349819109,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=3.0, d=1, q=2.62, max-term share=0.826",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=3.0, d=2",0.8350931085813039,0.0,0.8350931085813039,0.8350931085813039,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=3.0, d=2",0.0033603345331082446,0.0,0.0033603345331082446,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=3.0, d=2, 1 orders",0.47687138911892885,0.0,0.47687138911892885,0.47687138911892885,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=3.0, d=2, 1 orders",0.4218563668138661,0.0,0.4218563668138661,0.4218563668138661,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=3.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=3.0, d=2, q=2.62, max-term share=0.3",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=3.0, d=5",0.6039950330921502,0.0,0.6039950330921502,0.6039950330921502,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=3.0, d=5",0.007608938737776905,0.0,0.007608938737776905,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=3.0, d=5, 3 orders",0.9290910212013492,0.0,0.9290910212013492,0.9290910212013492,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=3.0, d=5, 3 orders",0.3684679491052195,0.0,0.3684679491052195,0.3684679491052195,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=3.0, d=2, q=2.62, max-term share=0.329",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=3.0, d=5",0.6279108216936542,0.0,0.6279108216936542,0.6279108216936542,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=3.0, d=5",0.0029996682572164257,0.0,0.0029996682572164257,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=3.0, d=5, 3 orders",1.171070954525845,0.0,1.171070954525845,1.171070954525845,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=3.0, d=5, 3 orders",0.837136688306615,0.0,0.837136688306615,0.837136688306615,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=3.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=3.0, d=5, q=2.62, max-term share=0.179",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=3.0, d=10",0.8348413022844445,0.0,0.8348413022844445,0.8348413022844445,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=3.0, d=10",0.007623999873501486,0.0,0.007623999873501486,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=3.0, d=10, 4 orders",0.8357503858078725,0.0,0.8357503858078725,0.8357503858078725,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=3.0, d=10, 4 orders",1.4423335801171595,0.0,1.4423335801171595,1.4423335801171595,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=3.0, d=5, q=2.62, max-term share=0.903",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=3.0, d=10",0.8025661966467295,0.0,0.8025661966467295,0.8025661966467295,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=3.0, d=10",0.0023806603024038517,0.0,0.0023806603024038517,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=3.0, d=10, 4 orders",1.221962345158297,0.0,1.221962345158297,1.221962345158297,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=3.0, d=10, 4 orders",1.362355907068742,0.0,1.362355907068742,1.362355907068742,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=3.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=3.0, d=10, q=2.62, max-term share=0.504",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=5.0, d=1",0.6735651416158539,0.0,0.6735651416158539,0.6735651416158539,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=5.0, d=1",0.01883518798791961,0.0,0.01883518798791961,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=5.0, d=1, 2 orders",0.8692959687808409,0.0,0.8692959687808409,0.8692959687808409,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=5.0, d=1, 2 orders",0.16532658861476404,0.0,0.16532658861476404,0.16532658861476404,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=3.0, d=10, q=2.62, max-term share=0.825",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=5.0, d=1",0.9510586206958959,0.0,0.9510586206958959,0.9510586206958959,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=5.0, d=1",0.02064787009916813,0.0,0.02064787009916813,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=5.0, d=1, 2 orders",0.43177469583767253,0.0,0.43177469583767253,0.43177469583767253,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=5.0, d=1, 2 orders",0.5032352588886678,0.0,0.5032352588886678,0.5032352588886678,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=5.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=5.0, d=1, q=4.12, max-term share=0.163",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=5.0, d=2",0.9992797406132243,0.0,0.9992797406132243,0.9992797406132243,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=5.0, d=2",0.013402269540205847,0.0,0.013402269540205847,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=5.0, d=2, 2 orders",0.2876504261282515,0.0,0.2876504261282515,0.2876504261282515,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=5.0, d=2, 2 orders",2.460170173864336,0.0,2.460170173864336,2.460170173864336,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=5.0, d=1, q=4.12, max-term share=0.658",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=5.0, d=2",0.6972072862499659,0.0,0.6972072862499659,0.6972072862499659,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=5.0, d=2",0.011641898045641419,0.0,0.011641898045641419,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=5.0, d=2, 2 orders",0.8794345753633563,0.0,0.8794345753633563,0.8794345753633563,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=5.0, d=2, 2 orders",0.20590992572884978,0.0,0.20590992572884978,0.20590992572884978,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=5.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=5.0, d=2, q=4.12, max-term share=0.347",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=5.0, d=5",0.7020256405573801,0.0,0.7020256405573801,0.7020256405573801,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=5.0, d=5",0.006753884158489154,0.0,0.006753884158489154,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=5.0, d=5, 4 orders",0.5636723219430955,0.0,0.5636723219430955,0.5636723219430955,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=5.0, d=5, 4 orders",0.5966763007615887,0.0,0.5966763007615887,0.5966763007615887,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=5.0, d=2, q=4.12, max-term share=0.346",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=5.0, d=5",1.2133952365161123,0.0,1.2133952365161123,1.2133952365161123,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=5.0, d=5",0.004953245023280206,0.0,0.004953245023280206,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=5.0, d=5, 4 orders",1.1758318487644381,0.0,1.1758318487644381,1.1758318487644381,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=5.0, d=5, 4 orders",0.4325904552494276,0.0,0.4325904552494276,0.4325904552494276,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=5.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=5.0, d=5, q=4.12, max-term share=0.245",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=5.0, d=10",1.0688498491369192,0.0,1.0688498491369192,1.0688498491369192,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=5.0, d=10",0.009953745720705731,0.0,0.009953745720705731,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=5.0, d=10, 5 orders",2.2530424104605524,0.0,2.2530424104605524,2.2530424104605524,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=5.0, d=10, 5 orders",0.2888012590865641,0.0,0.2888012590865641,0.2888012590865641,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=5.0, d=5, q=4.12, max-term share=0.529",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=5.0, d=10",0.6201326471005747,0.0,0.6201326471005747,0.6201326471005747,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=5.0, d=10",0.0018996997042002306,0.0,0.0018996997042002306,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=5.0, d=10, 5 orders",0.5268630537786575,0.0,0.5268630537786575,0.5268630537786575,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=5.0, d=10, 5 orders",0.3089978555059767,0.0,0.3089978555059767,0.3089978555059767,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=5.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=5.0, d=10, q=4.12, max-term share=0.276",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=10.0, d=1",0.6972822240671317,0.0,0.6972822240671317,0.6972822240671317,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=10.0, d=1",0.03154541606294181,0.0,0.03154541606294181,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=10.0, d=1, 3 orders",1.0646103324102245,0.0,1.0646103324102245,1.0646103324102245,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=10.0, d=1, 3 orders",0.9483571187275288,0.0,0.9483571187275288,0.9483571187275288,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=5.0, d=10, q=4.12, max-term share=0.381",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=10.0, d=1",1.1250068888677642,0.0,1.1250068888677642,1.1250068888677642,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=10.0, d=1",0.007178640742892317,0.0,0.007178640742892317,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=10.0, d=1, 3 orders",1.1637071113053137,0.0,1.1637071113053137,1.1637071113053137,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=10.0, d=1, 3 orders",1.2589734565518247,0.0,1.2589734565518247,1.2589734565518247,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=10.0, d=1",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=10.0, d=1, q=7.88, max-term share=0.506",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=10.0, d=2",0.5644665623400673,0.0,0.5644665623400673,0.5644665623400673,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=10.0, d=2",0.01629524548891359,0.0,0.01629524548891359,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=10.0, d=2, 3 orders",0.553830878468426,0.0,0.553830878468426,0.553830878468426,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=10.0, d=2, 3 orders",1.9342365146701341,0.0,1.9342365146701341,1.9342365146701341,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=10.0, d=1, q=7.88, max-term share=0.385",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=10.0, d=2",0.7544829355260746,0.0,0.7544829355260746,0.7544829355260746,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=10.0, d=2",0.004872748793069315,0.0,0.004872748793069315,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=10.0, d=2, 3 orders",1.5872390860361991,0.0,1.5872390860361991,1.5872390860361991,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=10.0, d=2, 3 orders",0.15049701031542595,0.0,0.15049701031542595,0.15049701031542595,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=10.0, d=2",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=10.0, d=2, q=7.88, max-term share=0.198",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=10.0, d=5",0.8759509118666571,0.0,0.8759509118666571,0.8759509118666571,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=10.0, d=5",0.00860333970719196,0.0,0.00860333970719196,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=10.0, d=5, 5 orders",1.3274659544756158,0.0,1.3274659544756158,1.3274659544756158,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=10.0, d=5, 5 orders",0.8929619598330125,0.0,0.8929619598330125,0.8929619598330125,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=10.0, d=2, q=7.88, max-term share=0.0885",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=10.0, d=5",1.0599530649985762,0.0,1.0599530649985762,1.0599530649985762,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=10.0, d=5",0.002927297708650911,0.0,0.002927297708650911,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=10.0, d=5, 5 orders",0.5100151968266674,0.0,0.5100151968266674,0.5100151968266674,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=10.0, d=5, 5 orders",0.5597974679691209,0.0,0.5597974679691209,0.5597974679691209,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=10.0, d=5",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=10.0, d=5, q=7.88, max-term share=0.286",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=10.0, d=10",0.7605277772704923,0.0,0.7605277772704923,0.7605277772704923,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=10.0, d=10",0.00319784153602648,0.0,0.00319784153602648,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=10.0, d=10, 6 orders",0.6607062687180004,0.0,0.6607062687180004,0.6607062687180004,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=10.0, d=10, 6 orders",1.6068089238742311,0.0,1.6068089238742311,1.6068089238742311,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=10.0, d=5, q=7.88, max-term share=0.15",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=10.0, d=10",0.6950859659063452,0.0,0.6950859659063452,0.6950859659063452,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=10.0, d=10",0.001537850048934697,0.0,0.001537850048934697,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=10.0, d=10, 6 orders",1.8762966151074343,0.0,1.8762966151074343,1.8762966151074343,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=10.0, d=10, 6 orders",0.8229924934551311,0.0,0.8229924934551311,0.8229924934551311,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_upper_boundary,"alpha=1.5, k=10.0, d=10",1.0,1.0,0.0,,0.0,True
-divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=10.0, d=10, q=7.88, max-term share=0.127",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=-2.0, d=1",0.5945082001116531,0.0,0.5945082001116531,0.5945082001116531,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=-2.0, d=1",0.013728215204616312,0.0,0.013728215204616312,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=-2.0, d=1, 3 orders",1.9996281660088087,0.0,1.9996281660088087,1.9996281660088087,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=-2.0, d=1, 3 orders",0.9408917879993902,0.0,0.9408917879993902,0.9408917879993902,4.5,True
+divergence_flagged_beyond_upper_boundary,"alpha=1.5, k=10.0, d=10, q=7.88, max-term share=0.458",1.0,1.0,0.0,,0.0,True
+paths_AB_ks_scaled,"alpha=1.5, k=-2.0, d=1",1.322289680818871,0.0,1.322289680818871,1.322289680818871,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=-2.0, d=1",0.02670101852504736,0.0,0.02670101852504736,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=-2.0, d=1, 3 orders",1.2273189952733699,0.0,1.2273189952733699,1.2273189952733699,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=-2.0, d=1, 3 orders",1.3195132981607722,0.0,1.3195132981607722,1.3195132981607722,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.5, k=-2.0, d=1",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=-2.0, d=2",0.7526220831200722,0.0,0.7526220831200722,0.7526220831200722,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=-2.0, d=2",0.015959416694996342,0.0,0.015959416694996342,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=-2.0, d=2, 3 orders",0.323244863288392,0.0,0.323244863288392,0.323244863288392,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=-2.0, d=2, 3 orders",0.8940673985025718,0.0,0.8940673985025718,0.8940673985025718,4.5,True
+paths_AB_ks_scaled,"alpha=1.5, k=-2.0, d=2",0.7778174593051952,0.0,0.7778174593051952,0.7778174593051952,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=-2.0, d=2",0.006420539887457277,0.0,0.006420539887457277,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=-2.0, d=2, 3 orders",0.8642155608441262,0.0,0.8642155608441262,0.8642155608441262,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=-2.0, d=2, 3 orders",1.4490497605664252,0.0,1.4490497605664252,1.4490497605664252,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.5, k=-2.0, d=2",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=-2.0, d=5",0.6593348921451082,0.0,0.6593348921451082,0.6593348921451082,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=-2.0, d=5",0.005690084347123925,0.0,0.005690084347123925,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=-2.0, d=5, 4 orders",1.4796944744409934,0.0,1.4796944744409934,1.4796944744409934,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=-2.0, d=5, 4 orders",1.4012989970962042,0.0,1.4012989970962042,1.4012989970962042,4.5,True
+paths_AB_ks_scaled,"alpha=1.5, k=-2.0, d=5",0.7325626253092501,0.0,0.7325626253092501,0.7325626253092501,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=-2.0, d=5",0.0038272423472198724,0.0,0.0038272423472198724,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=-2.0, d=5, 4 orders",1.481100899486316,0.0,1.481100899486316,1.481100899486316,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=-2.0, d=5, 4 orders",0.7960898886562444,0.0,0.7960898886562444,0.7960898886562444,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.5, k=-2.0, d=5",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=-2.0, d=10",1.079917820947502,0.0,1.079917820947502,1.079917820947502,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=-2.0, d=10",0.012864680561698316,0.0,0.012864680561698316,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=-2.0, d=10, 4 orders",1.4203590228265672,0.0,1.4203590228265672,1.4203590228265672,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=-2.0, d=10, 4 orders",0.537336230710647,0.0,0.537336230710647,0.537336230710647,4.5,True
+paths_AB_ks_scaled,"alpha=1.5, k=-2.0, d=10",0.5345727265770935,0.0,0.5345727265770935,0.5345727265770935,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=-2.0, d=10",0.005319840431876832,0.0,0.005319840431876832,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=-2.0, d=10, 4 orders",0.5914739855826493,0.0,0.5914739855826493,0.5914739855826493,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=-2.0, d=10, 4 orders",0.9726826633265624,0.0,0.9726826633265624,0.9726826633265624,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.5, k=-2.0, d=10",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=-5.0, d=1",0.5154512586074523,0.0,0.5154512586074523,0.5154512586074523,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=-5.0, d=1",0.02309122890540305,0.0,0.02309122890540305,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=-5.0, d=1, 3 orders",0.9613950651185317,0.0,0.9613950651185317,0.9613950651185317,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=-5.0, d=1, 3 orders",1.4337847732464606,0.0,1.4337847732464606,1.4337847732464606,4.5,True
+paths_AB_ks_scaled,"alpha=1.5, k=-5.0, d=1",0.4695189027078661,0.0,0.4695189027078661,0.4695189027078661,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=-5.0, d=1",0.013552324517515757,0.0,0.013552324517515757,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=-5.0, d=1, 3 orders",0.29479472415614366,0.0,0.29479472415614366,0.29479472415614366,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=-5.0, d=1, 3 orders",0.8155741001342803,0.0,0.8155741001342803,0.8155741001342803,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.5, k=-5.0, d=1",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=-5.0, d=2",0.8569772459056277,0.0,0.8569772459056277,0.8569772459056277,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=-5.0, d=2",0.014761933828308038,0.0,0.014761933828308038,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=-5.0, d=2, 3 orders",1.3256382292290108,0.0,1.3256382292290108,1.3256382292290108,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=-5.0, d=2, 3 orders",1.5358937509628834,0.0,1.5358937509628834,1.5358937509628834,4.5,True
+paths_AB_ks_scaled,"alpha=1.5, k=-5.0, d=2",0.6781154031579296,0.0,0.6781154031579296,0.6781154031579296,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=-5.0, d=2",0.013917071233929157,0.0,0.013917071233929157,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=-5.0, d=2, 3 orders",0.9182200191918527,0.0,0.9182200191918527,0.9182200191918527,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=-5.0, d=2, 3 orders",0.7626390019340691,0.0,0.7626390019340691,0.7626390019340691,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.5, k=-5.0, d=2",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=-5.0, d=5",0.853814968245465,0.0,0.853814968245465,0.853814968245465,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=-5.0, d=5",0.006643767496641972,0.0,0.006643767496641972,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=-5.0, d=5, 5 orders",1.1984548428943531,0.0,1.1984548428943531,1.1984548428943531,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=-5.0, d=5, 5 orders",0.38740788423078504,0.0,0.38740788423078504,0.38740788423078504,4.5,True
+paths_AB_ks_scaled,"alpha=1.5, k=-5.0, d=5",0.7693321779309678,0.0,0.7693321779309678,0.7693321779309678,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=-5.0, d=5",0.005861348106384279,0.0,0.005861348106384279,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=-5.0, d=5, 5 orders",0.871341855465555,0.0,0.871341855465555,0.871341855465555,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=-5.0, d=5, 5 orders",1.8044782850067567,0.0,1.8044782850067567,1.8044782850067567,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.5, k=-5.0, d=5",1.0,1.0,0.0,,0.0,True
-paths_AB_ks_scaled,"alpha=1.5, k=-5.0, d=10",0.8917623001674971,0.0,0.8917623001674971,0.8917623001674971,1.95,True
-paths_AB_qq_max_log_dev,"alpha=1.5, k=-5.0, d=10",0.005219615244736353,0.0,0.005219615244736353,,0.1131370849898476,True
-moment_zscore_pathA,"alpha=1.5, k=-5.0, d=10, 5 orders",0.2083366157653898,0.0,0.2083366157653898,0.2083366157653898,4.5,True
-moment_zscore_pathB,"alpha=1.5, k=-5.0, d=10, 5 orders",0.9345825911362542,0.0,0.9345825911362542,0.9345825911362542,4.5,True
+paths_AB_ks_scaled,"alpha=1.5, k=-5.0, d=10",0.801151983084355,0.0,0.801151983084355,0.801151983084355,1.95,True
+paths_AB_qq_max_log_dev,"alpha=1.5, k=-5.0, d=10",0.003047545904740767,0.0,0.003047545904740767,,0.05059644256269407,True
+moment_zscore_pathA,"alpha=1.5, k=-5.0, d=10, 5 orders",1.372484116891719,0.0,1.372484116891719,1.372484116891719,4.5,True
+moment_zscore_pathB,"alpha=1.5, k=-5.0, d=10, 5 orders",0.7912839969674876,0.0,0.7912839969674876,0.7912839969674876,4.5,True
 moment_finite_inside_domain,"alpha=1.5, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_below_lower_boundary,"alpha=1.5, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 moment_nan_at_lower_boundary,"alpha=1.5, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 all_positive_moments_finite_characteristic,"alpha=1.5, k=-5.0, d=10",1.0,1.0,0.0,,0.0,True
 density_normalisation,"alpha=0.5, k=3.0, d=1",0.9999999980889752,1.0,1.911024782863535e-09,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=3.0, d=1",0.0017318245146824562,0.0,0.0017318245146824562,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=3.0, d=1",0.39924787869255346,0.0,0.39924787869255346,0.39924787869255346,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=3.0, d=1",0.0005640172335165117,0.0,0.0005640172335165117,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=3.0, d=1",0.2191445553394262,0.0,0.2191445553394262,0.2191445553394262,4.5,True
 density_normalisation,"alpha=0.5, k=3.0, d=2",0.9999999998667406,1.0,1.3325940351194276e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=3.0, d=2",0.001412348460293783,0.0,0.001412348460293783,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=3.0, d=2",0.43561332169550593,0.0,0.43561332169550593,0.43561332169550593,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=3.0, d=2",0.0004632128994077611,0.0,0.0004632128994077611,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=3.0, d=2",0.20047317589642213,0.0,0.20047317589642213,0.20047317589642213,4.5,True
 density_normalisation,"alpha=0.5, k=3.0, d=5",0.9999999998872557,1.0,1.1274425837370927e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=3.0, d=5",0.0010760637455363778,0.0,0.0010760637455363778,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=3.0, d=5",0.47648999771370043,0.0,0.47648999771370043,0.47648999771370043,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=3.0, d=5",0.00037871821421764373,0.0,0.00037871821421764373,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=3.0, d=5",0.32119679385025324,0.0,0.32119679385025324,0.32119679385025324,4.5,True
 density_normalisation,"alpha=0.5, k=3.0, d=10",0.999999999894619,1.0,1.0538103722979031e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=3.0, d=10",0.0013343907347083128,0.0,0.0013343907347083128,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=3.0, d=10",0.49007795228983786,0.0,0.49007795228983786,0.49007795228983786,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=3.0, d=10",0.000666795745271398,0.0,0.000666795745271398,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=3.0, d=10",0.45712813302872274,0.0,0.45712813302872274,0.45712813302872274,4.5,True
 density_normalisation,"alpha=0.5, k=5.0, d=1",0.9999999980404807,1.0,1.959519324579162e-09,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=5.0, d=1",0.0007882151232346257,0.0,0.0007882151232346257,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=5.0, d=1",0.4146875477855367,0.0,0.4146875477855367,0.4146875477855367,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=5.0, d=1",0.000481223652550572,0.0,0.000481223652550572,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=5.0, d=1",0.8374806754323509,0.0,0.8374806754323509,0.8374806754323509,4.5,True
 density_normalisation,"alpha=0.5, k=5.0, d=2",0.9999999999950342,1.0,4.9658055445434e-12,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=5.0, d=2",0.001327903930151697,0.0,0.001327903930151697,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=5.0, d=2",0.5151268113673847,0.0,0.5151268113673847,0.5151268113673847,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=5.0, d=2",0.0004783326027305579,0.0,0.0004783326027305579,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=5.0, d=2",1.1859554530579144,0.0,1.1859554530579144,1.1859554530579144,4.5,True
 density_normalisation,"alpha=0.5, k=5.0, d=5",0.9999999999995552,1.0,4.447553436648377e-13,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=5.0, d=5",0.0014535404892592751,0.0,0.0014535404892592751,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=5.0, d=5",0.7939575422397035,0.0,0.7939575422397035,0.7939575422397035,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=5.0, d=5",0.0005513284605451751,0.0,0.0005513284605451751,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=5.0, d=5",1.5679418889745558,0.0,1.5679418889745558,1.5679418889745558,4.5,True
 density_normalisation,"alpha=0.5, k=5.0, d=10",0.9999999999995547,1.0,4.453104551771503e-13,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=5.0, d=10",0.0009918899420955363,0.0,0.0009918899420955363,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=5.0, d=10",0.9307849087424146,0.0,0.9307849087424146,0.9307849087424146,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=5.0, d=10",0.000908814550004855,0.0,0.000908814550004855,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=5.0, d=10",1.7977749125026754,0.0,1.7977749125026754,1.7977749125026754,4.5,True
 density_normalisation,"alpha=0.5, k=10.0, d=1",0.9999999978864038,1.0,2.1135961869589437e-09,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=10.0, d=1",0.0010093557843599,0.0,0.0010093557843599,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=10.0, d=1",1.3720458806955778,0.0,1.3720458806955778,1.3720458806955778,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=10.0, d=1",0.000571868476499815,0.0,0.000571868476499815,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=10.0, d=1",0.3335745484683398,0.0,0.3335745484683398,0.3335745484683398,4.5,True
 density_normalisation,"alpha=0.5, k=10.0, d=2",0.9999999999954214,1.0,4.5785597535541456e-12,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=10.0, d=2",0.0017204207005921957,0.0,0.0017204207005921957,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=10.0, d=2",1.3030981445507248,0.0,1.3030981445507248,1.3030981445507248,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=10.0, d=2",0.0007445262191057012,0.0,0.0007445262191057012,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=10.0, d=2",0.5706942629028009,0.0,0.5706942629028009,0.5706942629028009,4.5,True
 density_normalisation,"alpha=0.5, k=10.0, d=5",0.9999999999999611,1.0,3.885780586188048e-14,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=10.0, d=5",0.0015214899289168748,0.0,0.0015214899289168748,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=10.0, d=5",1.2350455499134068,0.0,1.2350455499134068,1.2350455499134068,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=10.0, d=5",0.0006872606858568941,0.0,0.0006872606858568941,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=10.0, d=5",0.874045122361053,0.0,0.874045122361053,0.874045122361053,4.5,True
 density_normalisation,"alpha=0.5, k=10.0, d=10",0.9999999999999601,1.0,3.985700658404312e-14,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=10.0, d=10",0.0017418049525168566,0.0,0.0017418049525168566,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=10.0, d=10",1.388854266215244,0.0,1.388854266215244,1.388854266215244,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=10.0, d=10",0.0007613862392902848,0.0,0.0007613862392902848,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=10.0, d=10",1.1032066485875918,0.0,1.1032066485875918,1.1032066485875918,4.5,True
 density_normalisation,"alpha=0.5, k=-2.0, d=1",0.9999999997062825,1.0,2.9371749477036246e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=-2.0, d=1",0.00218947508112155,0.0,0.00218947508112155,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=-2.0, d=1",0.14705520420809307,0.0,0.14705520420809307,0.14705520420809307,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=-2.0, d=1",0.0008014179475351879,0.0,0.0008014179475351879,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=-2.0, d=1",0.5659313262364144,0.0,0.5659313262364144,0.5659313262364144,4.5,True
 density_normalisation,"alpha=0.5, k=-2.0, d=2",0.999999999931133,1.0,6.8867023195196e-11,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=-2.0, d=2",0.001270122839750587,0.0,0.001270122839750587,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=-2.0, d=2",0.2234700951208664,0.0,0.2234700951208664,0.2234700951208664,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=-2.0, d=2",0.0012221639330284306,0.0,0.0012221639330284306,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=-2.0, d=2",0.8017539141161639,0.0,0.8017539141161639,0.8017539141161639,4.5,True
 density_normalisation,"alpha=0.5, k=-2.0, d=5",0.9999999999375057,1.0,6.24943430338476e-11,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=-2.0, d=5",0.000867125732593732,0.0,0.000867125732593732,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=-2.0, d=5",0.5713850793482933,0.0,0.5713850793482933,0.5713850793482933,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=-2.0, d=5",0.0011555963035536632,0.0,0.0011555963035536632,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=-2.0, d=5",1.011927186961956,0.0,1.011927186961956,1.011927186961956,4.5,True
 density_normalisation,"alpha=0.5, k=-2.0, d=10",0.9999999999391972,1.0,6.080280723352871e-11,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=-2.0, d=10",0.0012340046287188378,0.0,0.0012340046287188378,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=-2.0, d=10",0.8931858955833637,0.0,0.8931858955833637,0.8931858955833637,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=-2.0, d=10",0.0014357882449437254,0.0,0.0014357882449437254,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=-2.0, d=10",1.040382099842047,0.0,1.040382099842047,1.040382099842047,4.5,True
 density_normalisation,"alpha=0.5, k=-5.0, d=1",0.9999999998350014,1.0,1.649985703622292e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=-5.0, d=1",0.0014574360420077648,0.0,0.0014574360420077648,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=-5.0, d=1",0.029649387952224545,0.0,0.029649387952224545,0.029649387952224545,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=-5.0, d=1",0.0007232376934870333,0.0,0.0007232376934870333,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=-5.0, d=1",0.047482825481392585,0.0,0.047482825481392585,0.047482825481392585,4.5,True
 density_normalisation,"alpha=0.5, k=-5.0, d=2",0.9999999999998124,1.0,1.8762769116165146e-13,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=-5.0, d=2",0.0013789776860663183,0.0,0.0013789776860663183,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=-5.0, d=2",0.0859806428059144,0.0,0.0859806428059144,0.0859806428059144,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=-5.0, d=2",0.0004601633925404025,0.0,0.0004601633925404025,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=-5.0, d=2",0.17460912817337584,0.0,0.17460912817337584,0.17460912817337584,4.5,True
 density_normalisation,"alpha=0.5, k=-5.0, d=5",0.9999999999998475,1.0,1.525446435834965e-13,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=-5.0, d=5",0.001476954431847588,0.0,0.001476954431847588,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=-5.0, d=5",0.3220386453247135,0.0,0.3220386453247135,0.3220386453247135,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=-5.0, d=5",0.0005662064255249621,0.0,0.0005662064255249621,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=-5.0, d=5",0.8164761282778975,0.0,0.8164761282778975,0.8164761282778975,4.5,True
 density_normalisation,"alpha=0.5, k=-5.0, d=10",0.9999999999998487,1.0,1.5132339825640884e-13,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=0.5, k=-5.0, d=10",0.0014400644890258385,0.0,0.0014400644890258385,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=0.5, k=-5.0, d=10",0.7152728889279069,0.0,0.7152728889279069,0.7152728889279069,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=0.5, k=-5.0, d=10",0.0005525938099496808,0.0,0.0005525938099496808,,0.00695,True
+density_mc_expectation_zscore,"alpha=0.5, k=-5.0, d=10",1.0394502913759214,0.0,1.0394502913759214,1.0394502913759214,4.5,True
 density_normalisation,"alpha=1.0, k=3.0, d=1",0.9999999786592743,1.0,2.1340725742113875e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=3.0, d=1",0.0015337427534793946,0.0,0.0015337427534793946,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=3.0, d=1",0.5553950160692137,0.0,0.5553950160692137,0.5553950160692137,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=3.0, d=1",0.0005032794529210571,0.0,0.0005032794529210571,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=3.0, d=1",0.10169157106518753,0.0,0.10169157106518753,0.10169157106518753,4.5,True
 density_normalisation,"alpha=1.0, k=3.0, d=2",0.999999979179499,1.0,2.0820500989948698e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=3.0, d=2",0.0013308276854333556,0.0,0.0013308276854333556,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=3.0, d=2",0.5948179708061527,0.0,0.5948179708061527,0.5948179708061527,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=3.0, d=2",0.0005704023148560555,0.0,0.0005704023148560555,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=3.0, d=2",0.12475466208712525,0.0,0.12475466208712525,0.12475466208712525,4.5,True
 density_normalisation,"alpha=1.0, k=3.0, d=5",0.9999999791797823,1.0,2.0820217661032814e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=3.0, d=5",0.00206719712924186,0.0,0.00206719712924186,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=3.0, d=5",0.8375315441449697,0.0,0.8375315441449697,0.8375315441449697,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=3.0, d=5",0.0006472335382389505,0.0,0.0006472335382389505,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=3.0, d=5",0.30142890790527815,0.0,0.30142890790527815,0.30142890790527815,4.5,True
 density_normalisation,"alpha=1.0, k=3.0, d=10",0.9999999791797809,1.0,2.0820219104322746e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=3.0, d=10",0.0009155100200129995,0.0,0.0009155100200129995,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=3.0, d=10",1.0131547719585514,0.0,1.0131547719585514,1.0131547719585514,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=3.0, d=10",0.0005203347800767366,0.0,0.0005203347800767366,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=3.0, d=10",0.548763028138751,0.0,0.548763028138751,0.548763028138751,4.5,True
 density_normalisation,"alpha=1.0, k=5.0, d=1",0.9999999981526596,1.0,1.8473403917695919e-09,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=5.0, d=1",0.00114816428358544,0.0,0.00114816428358544,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=5.0, d=1",0.07993755780823725,0.0,0.07993755780823725,0.07993755780823725,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=5.0, d=1",0.0012155498422588007,0.0,0.0012155498422588007,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=5.0, d=1",0.09569083622852638,0.0,0.09569083622852638,0.09569083622852638,4.5,True
 density_normalisation,"alpha=1.0, k=5.0, d=2",0.9999999986899194,1.0,1.3100805995591713e-09,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=5.0, d=2",0.0014663433168373707,0.0,0.0014663433168373707,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=5.0, d=2",0.1133397566542556,0.0,0.1133397566542556,0.1133397566542556,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=5.0, d=2",0.0004613200532966877,0.0,0.0004613200532966877,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=5.0, d=2",0.11421051117938913,0.0,0.11421051117938913,0.11421051117938913,4.5,True
 density_normalisation,"alpha=1.0, k=5.0, d=5",0.9999999986902021,1.0,1.3097979367771018e-09,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=5.0, d=5",0.0007821489419524985,0.0,0.0007821489419524985,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=5.0, d=5",0.17677389731280438,0.0,0.17677389731280438,0.17677389731280438,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=5.0, d=5",0.0004120136587926204,0.0,0.0004120136587926204,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=5.0, d=5",0.20552946857430965,0.0,0.20552946857430965,0.20552946857430965,4.5,True
 density_normalisation,"alpha=1.0, k=5.0, d=10",0.9999999986902025,1.0,1.309797492687892e-09,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=5.0, d=10",0.0022692681785460578,0.0,0.0022692681785460578,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=5.0, d=10",0.29198449836364815,0.0,0.29198449836364815,0.29198449836364815,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=5.0, d=10",0.0006389918008696815,0.0,0.0006389918008696815,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=5.0, d=10",0.302564894399964,0.0,0.302564894399964,0.302564894399964,4.5,True
 density_normalisation,"alpha=1.0, k=10.0, d=1",0.9999999994404154,1.0,5.59584600878793e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=10.0, d=1",0.002219367308823772,0.0,0.002219367308823772,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=10.0, d=1",0.15688053499010612,0.0,0.15688053499010612,0.15688053499010612,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=10.0, d=1",0.0007875944374764465,0.0,0.0007875944374764465,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=10.0, d=1",0.21405482578018584,0.0,0.21405482578018584,0.21405482578018584,4.5,True
 density_normalisation,"alpha=1.0, k=10.0, d=2",0.9999999999911026,1.0,8.897438341648467e-12,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=10.0, d=2",0.0008154528993479793,0.0,0.0008154528993479793,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=10.0, d=2",0.14361174842810306,0.0,0.14361174842810306,0.14361174842810306,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=10.0, d=2",0.0009992108924167797,0.0,0.0009992108924167797,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=10.0, d=2",0.38767798976330675,0.0,0.38767798976330675,0.38767798976330675,4.5,True
 density_normalisation,"alpha=1.0, k=10.0, d=5",0.9999999999913863,1.0,8.613665336554277e-12,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=10.0, d=5",0.0018728318205941674,0.0,0.0018728318205941674,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=10.0, d=5",0.2664040568392467,0.0,0.2664040568392467,0.2664040568392467,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=10.0, d=5",0.0008205827875321647,0.0,0.0008205827875321647,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=10.0, d=5",0.7461528051671898,0.0,0.7461528051671898,0.7461528051671898,4.5,True
 density_normalisation,"alpha=1.0, k=10.0, d=10",0.9999999999913862,1.0,8.61377635885674e-12,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=10.0, d=10",0.0018919906538683584,0.0,0.0018919906538683584,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=10.0, d=10",0.35172337110291496,0.0,0.35172337110291496,0.35172337110291496,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=10.0, d=10",0.0006635315148114662,0.0,0.0006635315148114662,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=10.0, d=10",0.8985920651814633,0.0,0.8985920651814633,0.8985920651814633,4.5,True
 density_normalisation,"alpha=1.0, k=-2.0, d=1",0.9999999785394014,1.0,2.14605986315064e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=-2.0, d=1",0.0019486081616908457,0.0,0.0019486081616908457,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=-2.0, d=1",0.6041754809128195,0.0,0.6041754809128195,0.6041754809128195,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=-2.0, d=1",0.0005259104373496193,0.0,0.0005259104373496193,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=-2.0, d=1",0.1644882372819166,0.0,0.1644882372819166,0.1644882372819166,4.5,True
 density_normalisation,"alpha=1.0, k=-2.0, d=2",0.9999999791791812,1.0,2.0820818846800648e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=-2.0, d=2",0.002759063638921977,0.0,0.002759063638921977,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=-2.0, d=2",0.7564426678181715,0.0,0.7564426678181715,0.7564426678181715,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=-2.0, d=2",0.00037287089475956936,0.0,0.00037287089475956936,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=-2.0, d=2",0.2439885261490929,0.0,0.2439885261490929,0.2439885261490929,4.5,True
 density_normalisation,"alpha=1.0, k=-2.0, d=5",0.9999999791797816,1.0,2.082021843818893e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=-2.0, d=5",0.0030139494878199113,0.0,0.0030139494878199113,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=-2.0, d=5",0.9972859414047476,0.0,0.9972859414047476,0.9972859414047476,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=-2.0, d=5",0.0009352636435578932,0.0,0.0009352636435578932,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=-2.0, d=5",0.34816927369203843,0.0,0.34816927369203843,0.34816927369203843,4.5,True
 density_normalisation,"alpha=1.0, k=-2.0, d=10",0.9999999791797816,1.0,2.082021843818893e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=-2.0, d=10",0.0020085439786481363,0.0,0.0020085439786481363,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=-2.0, d=10",1.1746189341853595,0.0,1.1746189341853595,1.1746189341853595,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=-2.0, d=10",0.000676923779763583,0.0,0.000676923779763583,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=-2.0, d=10",0.49844485205059663,0.0,0.49844485205059663,0.49844485205059663,4.5,True
 density_normalisation,"alpha=1.0, k=-5.0, d=1",0.9999999990100438,1.0,9.899562281034946e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=-5.0, d=1",0.002673561565320004,0.0,0.002673561565320004,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=-5.0, d=1",0.432390739534808,0.0,0.432390739534808,0.432390739534808,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=-5.0, d=1",0.0005570237282301327,0.0,0.0005570237282301327,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=-5.0, d=1",0.05532460928062695,0.0,0.05532460928062695,0.05532460928062695,4.5,True
 density_normalisation,"alpha=1.0, k=-5.0, d=2",0.9999999996035184,1.0,3.964816253088088e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=-5.0, d=2",0.0017331919775280813,0.0,0.0017331919775280813,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=-5.0, d=2",0.7018038601015043,0.0,0.7018038601015043,0.7018038601015043,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=-5.0, d=2",0.0007369397017848445,0.0,0.0007369397017848445,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=-5.0, d=2",0.08838031777491318,0.0,0.08838031777491318,0.08838031777491318,4.5,True
 density_normalisation,"alpha=1.0, k=-5.0, d=5",0.9999999996038726,1.0,3.9612735314165093e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=-5.0, d=5",0.0014700863966528033,0.0,0.0014700863966528033,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=-5.0, d=5",0.8871886703598519,0.0,0.8871886703598519,0.8871886703598519,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=-5.0, d=5",0.0003466776621876,0.0,0.0003466776621876,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=-5.0, d=5",0.1986840481527005,0.0,0.1986840481527005,0.1986840481527005,4.5,True
 density_normalisation,"alpha=1.0, k=-5.0, d=10",0.9999999996038731,1.0,3.961269090524411e-10,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.0, k=-5.0, d=10",0.001696498919187328,0.0,0.001696498919187328,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.0, k=-5.0, d=10",0.8615799798662368,0.0,0.8615799798662368,0.8615799798662368,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.0, k=-5.0, d=10",0.0005568357153908909,0.0,0.0005568357153908909,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.0, k=-5.0, d=10",0.5267130924274726,0.0,0.5267130924274726,0.5267130924274726,4.5,True
 density_normalisation,"alpha=1.5, k=3.0, d=1",0.9999998465202322,1.0,1.534797677837929e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=3.0, d=1",0.0011479456956343115,0.0,0.0011479456956343115,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=3.0, d=1",0.28750505397133075,0.0,0.28750505397133075,0.28750505397133075,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=3.0, d=1",0.0005519992266237728,0.0,0.0005519992266237728,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=3.0, d=1",0.04875360044312942,0.0,0.04875360044312942,0.04875360044312942,4.5,True
 density_normalisation,"alpha=1.5, k=3.0, d=2",0.9999998469402689,1.0,1.5305973111168214e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=3.0, d=2",0.002097542084049553,0.0,0.002097542084049553,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=3.0, d=2",0.48208946436031547,0.0,0.48208946436031547,0.48208946436031547,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=3.0, d=2",0.0009581739018909019,0.0,0.0009581739018909019,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=3.0, d=2",0.06757813749226552,0.0,0.06757813749226552,0.06757813749226552,4.5,True
 density_normalisation,"alpha=1.5, k=3.0, d=5",0.9999998469404354,1.0,1.5305956457822845e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=3.0, d=5",0.001977407093238015,0.0,0.001977407093238015,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=3.0, d=5",0.7625514005440481,0.0,0.7625514005440481,0.7625514005440481,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=3.0, d=5",0.0004995292873030133,0.0,0.0004995292873030133,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=3.0, d=5",0.11009100081441588,0.0,0.11009100081441588,0.11009100081441588,4.5,True
 density_normalisation,"alpha=1.5, k=3.0, d=10",0.9999998469404336,1.0,1.5305956635458529e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=3.0, d=10",0.0018415140984184841,0.0,0.0018415140984184841,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=3.0, d=10",0.916667064537735,0.0,0.916667064537735,0.916667064537735,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=3.0, d=10",0.00048203812174707483,0.0,0.00048203812174707483,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=3.0, d=10",0.1473556592256398,0.0,0.1473556592256398,0.1473556592256398,4.5,True
 density_normalisation,"alpha=1.5, k=5.0, d=1",0.999999674562071,1.0,3.25437929049599e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=5.0, d=1",0.001859845131670812,0.0,0.001859845131670812,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=5.0, d=1",0.07603300045834559,0.0,0.07603300045834559,0.07603300045834559,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=5.0, d=1",0.0006980005651652244,0.0,0.0006980005651652244,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=5.0, d=1",0.0618609935803803,0.0,0.0618609935803803,0.0618609935803803,4.5,True
 density_normalisation,"alpha=1.5, k=5.0, d=2",0.9999996749861044,1.0,3.250138955745996e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=5.0, d=2",0.0008369408796721767,0.0,0.0008369408796721767,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=5.0, d=2",0.11851980635714572,0.0,0.11851980635714572,0.11851980635714572,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=5.0, d=2",0.0005000482676623674,0.0,0.0005000482676623674,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=5.0, d=2",0.09719107511676688,0.0,0.09719107511676688,0.09719107511676688,4.5,True
 density_normalisation,"alpha=1.5, k=5.0, d=5",0.9999996749862696,1.0,3.250137303734135e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=5.0, d=5",0.0015251115107705049,0.0,0.0015251115107705049,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=5.0, d=5",0.29846291641424827,0.0,0.29846291641424827,0.29846291641424827,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=5.0, d=5",0.0007697450010696882,0.0,0.0007697450010696882,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=5.0, d=5",0.18118576520257249,0.0,0.18118576520257249,0.18118576520257249,4.5,True
 density_normalisation,"alpha=1.5, k=5.0, d=10",0.9999996749862682,1.0,3.2501373181670346e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=5.0, d=10",0.0017749736128377103,0.0,0.0017749736128377103,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=5.0, d=10",0.5294746107204698,0.0,0.5294746107204698,0.5294746107204698,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=5.0, d=10",0.0005989946938925184,0.0,0.0005989946938925184,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=5.0, d=10",0.2846040299046635,0.0,0.2846040299046635,0.2846040299046635,4.5,True
 density_normalisation,"alpha=1.5, k=10.0, d=1",0.9999999865127012,1.0,1.3487298833325667e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=10.0, d=1",0.002645197369392116,0.0,0.002645197369392116,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=10.0, d=1",0.048802435162324506,0.0,0.048802435162324506,0.048802435162324506,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=10.0, d=1",0.000573401133276974,0.0,0.000573401133276974,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=10.0, d=1",0.04094921812071914,0.0,0.04094921812071914,0.04094921812071914,4.5,True
 density_normalisation,"alpha=1.5, k=10.0, d=2",0.9999999869400266,1.0,1.3059973436035932e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=10.0, d=2",0.001356752458752608,0.0,0.001356752458752608,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=10.0, d=2",0.10055062933375021,0.0,0.10055062933375021,0.10055062933375021,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=10.0, d=2",0.0005003557074692022,0.0,0.0005003557074692022,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=10.0, d=2",0.0674709352994684,0.0,0.0674709352994684,0.0674709352994684,4.5,True
 density_normalisation,"alpha=1.5, k=10.0, d=5",0.99999998694019,1.0,1.3059810011206707e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=10.0, d=5",0.0017918865376121418,0.0,0.0017918865376121418,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=10.0, d=5",0.2827725862551946,0.0,0.2827725862551946,0.2827725862551946,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=10.0, d=5",0.0006551325455447787,0.0,0.0006551325455447787,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=10.0, d=5",0.13205873551135888,0.0,0.13205873551135888,0.13205873551135888,4.5,True
 density_normalisation,"alpha=1.5, k=10.0, d=10",0.9999999869401895,1.0,1.3059810455295917e-08,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=10.0, d=10",0.000961360894748714,0.0,0.000961360894748714,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=10.0, d=10",0.5233944467554886,0.0,0.5233944467554886,0.5233944467554886,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=10.0, d=10",0.0006782431552080359,0.0,0.0006782431552080359,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=10.0, d=10",0.2880531536598814,0.0,0.2880531536598814,0.2880531536598814,4.5,True
 density_normalisation,"alpha=1.5, k=-2.0, d=1",0.9999998461725154,1.0,1.538274846391019e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=-2.0, d=1",0.0013328422803940143,0.0,0.0013328422803940143,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=-2.0, d=1",0.6630939000581589,0.0,0.6630939000581589,0.6630939000581589,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=-2.0, d=1",0.0006748860035653004,0.0,0.0006748860035653004,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=-2.0, d=1",0.24619906971376992,0.0,0.24619906971376992,0.24619906971376992,4.5,True
 density_normalisation,"alpha=1.5, k=-2.0, d=2",0.9999998469398371,1.0,1.5306016287741642e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=-2.0, d=2",0.0018252595039182085,0.0,0.0018252595039182085,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=-2.0, d=2",0.9092506829168339,0.0,0.9092506829168339,0.9092506829168339,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=-2.0, d=2",0.0010431231996145818,0.0,0.0010431231996145818,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=-2.0, d=2",0.24602587279903493,0.0,0.24602587279903493,0.24602587279903493,4.5,True
 density_normalisation,"alpha=1.5, k=-2.0, d=5",0.999999846940434,1.0,1.5305956602151838e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=-2.0, d=5",0.001345337050499884,0.0,0.001345337050499884,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=-2.0, d=5",1.189259890626985,0.0,1.189259890626985,1.189259890626985,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=-2.0, d=5",0.000646086998134926,0.0,0.000646086998134926,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=-2.0, d=5",0.2801501601751354,0.0,0.2801501601751354,0.2801501601751354,4.5,True
 density_normalisation,"alpha=1.5, k=-2.0, d=10",0.999999846940435,1.0,1.5305956502231766e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=-2.0, d=10",0.0023504568298913786,0.0,0.0023504568298913786,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=-2.0, d=10",1.1004169278094802,0.0,1.1004169278094802,1.1004169278094802,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=-2.0, d=10",0.001016115339777135,0.0,0.001016115339777135,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=-2.0, d=10",0.563891802079967,0.0,0.563891802079967,0.563891802079967,4.5,True
 density_normalisation,"alpha=1.5, k=-5.0, d=1",0.9999998362429567,1.0,1.6375704325888307e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=-5.0, d=1",0.0014483215174686537,0.0,0.0014483215174686537,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=-5.0, d=1",0.2379779601475388,0.0,0.2379779601475388,0.2379779601475388,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=-5.0, d=1",0.0005874635555629393,0.0,0.0005874635555629393,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=-5.0, d=1",0.10197353856401667,0.0,0.10197353856401667,0.10197353856401667,4.5,True
 density_normalisation,"alpha=1.5, k=-5.0, d=2",0.9999998369948538,1.0,1.6300514615874562e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=-5.0, d=2",0.0018666706873268213,0.0,0.0018666706873268213,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=-5.0, d=2",0.3967041427074801,0.0,0.3967041427074801,0.3967041427074801,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=-5.0, d=2",0.0014454015126065256,0.0,0.0014454015126065256,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=-5.0, d=2",0.10699546054001607,0.0,0.10699546054001607,0.10699546054001607,4.5,True
 density_normalisation,"alpha=1.5, k=-5.0, d=5",0.999999836995377,1.0,1.6300462302165641e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=-5.0, d=5",0.0008687175938811298,0.0,0.0008687175938811298,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=-5.0, d=5",0.7254070906340557,0.0,0.7254070906340557,0.7254070906340557,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=-5.0, d=5",0.000562641904585881,0.0,0.000562641904585881,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=-5.0, d=5",0.17995715578416432,0.0,0.17995715578416432,0.17995715578416432,4.5,True
 density_normalisation,"alpha=1.5, k=-5.0, d=10",0.9999998369953771,1.0,1.630046229106341e-07,,0.02,True
-density_cdf_vs_sample_quantiles,"alpha=1.5, k=-5.0, d=10",0.001186323816590451,0.0,0.001186323816590451,,0.00936033255612459,True
-density_mc_expectation_zscore,"alpha=1.5, k=-5.0, d=10",0.9381329334641045,0.0,0.9381329334641045,0.9381329334641045,4.5,True
+density_cdf_vs_sample_quantiles,"alpha=1.5, k=-5.0, d=10",0.0005338747248293529,0.0,0.0005338747248293529,,0.00695,True
+density_mc_expectation_zscore,"alpha=1.5, k=-5.0, d=10",0.2517759901243039,0.0,0.2517759901243039,0.2517759901243039,4.5,True
 classical_F_density_max_abs_err,"k=3.0, d=1",1.815756656142753e-09,0.0,1.815756656142753e-09,,0.005,True
-classical_F_ks_scaled,"k=3.0, d=1",1.4563609347597843,0.0,1.4563609347597843,1.4563609347597843,1.95,True
+classical_F_ks_scaled,"k=3.0, d=1",0.6569692482549794,0.0,0.6569692482549794,0.6569692482549794,1.95,True
 classical_F_moment_domain_nan,"k=3.0, d=1, q=-2.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=3.0, d=1, q=-1.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=3.0, d=1, q=-0.5",1.0,1.0,0.0,,0.0,True
@@ -701,7 +701,7 @@ classical_F_moment_vs_closed_form,"k=3.0, d=1, q=1.0",2.9999999999999996,3.0,4.4
 classical_F_moment_vs_scipy,"k=3.0, d=1, q=1.0",2.9999999999999996,3.0,4.440892098500626e-16,,3.0000000000000004e-09,True
 classical_F_moment_domain_nan,"k=3.0, d=1, q=2.0",1.0,1.0,0.0,,0.0,True
 classical_F_density_max_abs_err,"k=3.0, d=2",2.366966733724496e-09,0.0,2.366966733724496e-09,,0.005,True
-classical_F_ks_scaled,"k=3.0, d=2",1.0182272702442834,0.0,1.0182272702442834,1.0182272702442834,1.95,True
+classical_F_ks_scaled,"k=3.0, d=2",1.2302343990524545,0.0,1.2302343990524545,1.2302343990524545,1.95,True
 classical_F_moment_domain_nan,"k=3.0, d=2, q=-2.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=3.0, d=2, q=-1.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_vs_closed_form,"k=3.0, d=2, q=-0.5",1.6329931618554518,1.6329931618554518,0.0,,1.632993161855452e-09,True
@@ -710,7 +710,7 @@ classical_F_moment_vs_closed_form,"k=3.0, d=2, q=1.0",2.9999999999999996,2.99999
 classical_F_moment_vs_scipy,"k=3.0, d=2, q=1.0",2.9999999999999996,3.0,4.440892098500626e-16,,2.9999999999999996e-09,True
 classical_F_moment_domain_nan,"k=3.0, d=2, q=2.0",1.0,1.0,0.0,,0.0,True
 classical_F_density_max_abs_err,"k=3.0, d=5",2.974386792420347e-09,0.0,2.974386792420347e-09,,0.005,True
-classical_F_ks_scaled,"k=3.0, d=5",0.8734969401338466,0.0,0.8734969401338466,0.8734969401338466,1.95,True
+classical_F_ks_scaled,"k=3.0, d=5",1.0852567247220946,0.0,1.0852567247220946,1.0852567247220946,1.95,True
 classical_F_moment_vs_closed_form,"k=3.0, d=5, q=-2.0",13.888888888888891,13.888888888888888,3.552713678800501e-15,,1.3888888888888889e-08,True
 classical_F_moment_vs_closed_form,"k=3.0, d=5, q=-1.0",1.6666666666666665,1.6666666666666667,2.220446049250313e-16,,1.666666666666667e-09,True
 classical_F_moment_vs_closed_form,"k=3.0, d=5, q=-0.5",1.0958301227759997,1.0958301227759994,2.220446049250313e-16,,1.0958301227759996e-09,True
@@ -719,7 +719,7 @@ classical_F_moment_vs_closed_form,"k=3.0, d=5, q=1.0",2.9999999999999996,2.99999
 classical_F_moment_vs_scipy,"k=3.0, d=5, q=1.0",2.9999999999999996,3.0,4.440892098500626e-16,,2.9999999999999996e-09,True
 classical_F_moment_domain_nan,"k=3.0, d=5, q=2.0",1.0,1.0,0.0,,0.0,True
 classical_F_density_max_abs_err,"k=3.0, d=10",3.438330896041175e-09,0.0,3.438330896041175e-09,,0.005,True
-classical_F_ks_scaled,"k=3.0, d=10",1.0852455219616606,0.0,1.0852455219616606,1.0852455219616606,1.95,True
+classical_F_ks_scaled,"k=3.0, d=10",0.763213792182707,0.0,0.763213792182707,0.763213792182707,1.95,True
 classical_F_moment_vs_closed_form,"k=3.0, d=10, q=-2.0",3.4722222222222237,3.4722222222222228,8.881784197001252e-16,,3.472222222222223e-09,True
 classical_F_moment_vs_closed_form,"k=3.0, d=10, q=-1.0",1.2499999999999996,1.2499999999999998,2.220446049250313e-16,,1.2499999999999998e-09,True
 classical_F_moment_vs_closed_form,"k=3.0, d=10, q=-0.5",0.9984525787854592,0.9984525787854591,1.1102230246251565e-16,,9.98452578785459e-10,True
@@ -728,7 +728,7 @@ classical_F_moment_vs_closed_form,"k=3.0, d=10, q=1.0",2.9999999999999982,2.9999
 classical_F_moment_vs_scipy,"k=3.0, d=10, q=1.0",2.9999999999999982,3.0,1.7763568394002505e-15,,2.999999999999998e-09,True
 classical_F_moment_domain_nan,"k=3.0, d=10, q=2.0",1.0,1.0,0.0,,0.0,True
 classical_F_density_max_abs_err,"k=5.0, d=1",1.9378276761017332e-11,0.0,1.9378276761017332e-11,,0.005,True
-classical_F_ks_scaled,"k=5.0, d=1",0.7687838976011888,0.0,0.7687838976011888,0.7687838976011888,1.95,True
+classical_F_ks_scaled,"k=5.0, d=1",0.9660649284009559,0.0,0.9660649284009559,0.9660649284009559,1.95,True
 classical_F_moment_domain_nan,"k=5.0, d=1, q=-2.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=5.0, d=1, q=-1.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=5.0, d=1, q=-0.5",1.0,1.0,0.0,,0.0,True
@@ -738,7 +738,7 @@ classical_F_moment_vs_scipy,"k=5.0, d=1, q=1.0",1.6666666666666663,1.66666666666
 classical_F_moment_vs_closed_form,"k=5.0, d=1, q=2.0",24.999999999999982,25.0,1.7763568394002505e-14,,2.5000000000000002e-08,True
 classical_F_moment_vs_scipy,"k=5.0, d=1, q=2.0",24.999999999999982,25.0,1.7763568394002505e-14,,2.5000000000000002e-08,True
 classical_F_density_max_abs_err,"k=5.0, d=2",8.812506280264643e-12,0.0,8.812506280264643e-12,,0.005,True
-classical_F_ks_scaled,"k=5.0, d=2",0.507263222176214,0.0,0.507263222176214,0.507263222176214,1.95,True
+classical_F_ks_scaled,"k=5.0, d=2",0.6874304430510569,0.0,0.6874304430510569,0.6874304430510569,1.95,True
 classical_F_moment_domain_nan,"k=5.0, d=2, q=-2.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=5.0, d=2, q=-1.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_vs_closed_form,"k=5.0, d=2, q=-0.5",1.6865480854231347,1.6865480854231356,8.881784197001252e-16,,1.6865480854231357e-09,True
@@ -748,7 +748,7 @@ classical_F_moment_vs_scipy,"k=5.0, d=2, q=1.0",1.6666666666666663,1.66666666666
 classical_F_moment_vs_closed_form,"k=5.0, d=2, q=2.0",16.66666666666666,16.666666666666664,3.552713678800501e-15,,1.6666666666666664e-08,True
 classical_F_moment_vs_scipy,"k=5.0, d=2, q=2.0",16.66666666666666,16.666666666666668,7.105427357601002e-15,,1.6666666666666664e-08,True
 classical_F_density_max_abs_err,"k=5.0, d=5",1.1951953315936237e-11,0.0,1.1951953315936237e-11,,0.005,True
-classical_F_ks_scaled,"k=5.0, d=5",1.4306373276820428,0.0,1.4306373276820428,1.4306373276820428,1.95,True
+classical_F_ks_scaled,"k=5.0, d=5",0.6705093452543665,0.0,0.6705093452543665,0.6705093452543665,1.95,True
 classical_F_moment_vs_closed_form,"k=5.0, d=5, q=-2.0",11.666666666666677,11.666666666666668,8.881784197001252e-15,,1.1666666666666669e-08,True
 classical_F_moment_vs_closed_form,"k=5.0, d=5, q=-1.0",1.6666666666666679,1.6666666666666667,1.1102230246251565e-15,,1.666666666666667e-09,True
 classical_F_moment_vs_closed_form,"k=5.0, d=5, q=-0.5",1.131768484209033,1.1317684842090334,4.440892098500626e-16,,1.1317684842090334e-09,True
@@ -758,7 +758,7 @@ classical_F_moment_vs_scipy,"k=5.0, d=5, q=1.0",1.6666666666666665,1.66666666666
 classical_F_moment_vs_closed_form,"k=5.0, d=5, q=2.0",11.666666666666668,11.666666666666668,0.0,,1.1666666666666669e-08,True
 classical_F_moment_vs_scipy,"k=5.0, d=5, q=2.0",11.666666666666668,11.666666666666668,0.0,,1.1666666666666669e-08,True
 classical_F_density_max_abs_err,"k=5.0, d=10",1.4366135017707116e-11,0.0,1.4366135017707116e-11,,0.005,True
-classical_F_ks_scaled,"k=5.0, d=10",0.8112927524621109,0.0,0.8112927524621109,0.8112927524621109,1.95,True
+classical_F_ks_scaled,"k=5.0, d=10",0.8186766264441925,0.0,0.8186766264441925,0.8186766264441925,1.95,True
 classical_F_moment_vs_closed_form,"k=5.0, d=10, q=-2.0",2.91666666666667,2.916666666666667,3.1086244689504383e-15,,2.916666666666667e-09,True
 classical_F_moment_vs_closed_form,"k=5.0, d=10, q=-1.0",1.2500000000000004,1.2499999999999998,6.661338147750939e-16,,1.2499999999999998e-09,True
 classical_F_moment_vs_closed_form,"k=5.0, d=10, q=-0.5",1.0311973892303814,1.031197389230382,6.661338147750939e-16,,1.0311973892303821e-09,True
@@ -768,7 +768,7 @@ classical_F_moment_vs_scipy,"k=5.0, d=10, q=1.0",1.6666666666666656,1.6666666666
 classical_F_moment_vs_closed_form,"k=5.0, d=10, q=2.0",9.999999999999998,10.000000000000004,5.329070518200751e-15,,1.0000000000000004e-08,True
 classical_F_moment_vs_scipy,"k=5.0, d=10, q=2.0",9.999999999999998,10.0,1.7763568394002505e-15,,1.0000000000000004e-08,True
 classical_F_density_max_abs_err,"k=10.0, d=1",1.0471623568264476e-12,0.0,1.0471623568264476e-12,,0.005,True
-classical_F_ks_scaled,"k=10.0, d=1",0.6022254662760012,0.0,0.6022254662760012,0.6022254662760012,1.95,True
+classical_F_ks_scaled,"k=10.0, d=1",0.7174061046200109,0.0,0.7174061046200109,0.7174061046200109,1.95,True
 classical_F_moment_domain_nan,"k=10.0, d=1, q=-2.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=10.0, d=1, q=-1.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=10.0, d=1, q=-0.5",1.0,1.0,0.0,,0.0,True
@@ -778,7 +778,7 @@ classical_F_moment_vs_scipy,"k=10.0, d=1, q=1.0",1.250000000000001,1.25,1.110223
 classical_F_moment_vs_closed_form,"k=10.0, d=1, q=2.0",6.250000000000004,6.25,4.440892098500626e-15,,6.2500000000000005e-09,True
 classical_F_moment_vs_scipy,"k=10.0, d=1, q=2.0",6.250000000000004,6.25,4.440892098500626e-15,,6.2500000000000005e-09,True
 classical_F_density_max_abs_err,"k=10.0, d=2",1.7574830479816228e-13,0.0,1.7574830479816228e-13,,0.005,True
-classical_F_ks_scaled,"k=10.0, d=2",1.099123462169244,0.0,1.099123462169244,1.099123462169244,1.95,True
+classical_F_ks_scaled,"k=10.0, d=2",0.8354744564302297,0.0,0.8354744564302297,0.8354744564302297,1.95,True
 classical_F_moment_domain_nan,"k=10.0, d=2, q=-2.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_domain_nan,"k=10.0, d=2, q=-1.0",1.0,1.0,0.0,,0.0,True
 classical_F_moment_vs_closed_form,"k=10.0, d=2, q=-0.5",1.7287630002170566,1.7287630002170529,3.774758283725532e-15,,1.7287630002170529e-09,True
@@ -788,7 +788,7 @@ classical_F_moment_vs_scipy,"k=10.0, d=2, q=1.0",1.250000000000001,1.25,1.110223
 classical_F_moment_vs_closed_form,"k=10.0, d=2, q=2.0",4.16666666666667,4.166666666666666,3.552713678800501e-15,,4.166666666666666e-09,True
 classical_F_moment_vs_scipy,"k=10.0, d=2, q=2.0",4.16666666666667,4.166666666666666,3.552713678800501e-15,,4.166666666666666e-09,True
 classical_F_density_max_abs_err,"k=10.0, d=5",1.1546319456101628e-13,0.0,1.1546319456101628e-13,,0.005,True
-classical_F_ks_scaled,"k=10.0, d=5",0.6197738576468951,0.0,0.6197738576468951,0.6197738576468951,1.95,True
+classical_F_ks_scaled,"k=10.0, d=5",0.6633134430277798,0.0,0.6633134430277798,0.6633134430277798,1.95,True
 classical_F_moment_vs_closed_form,"k=10.0, d=5, q=-2.0",9.999999999999998,10.000000000000009,1.0658141036401503e-14,,1.000000000000001e-08,True
 classical_F_moment_vs_closed_form,"k=10.0, d=5, q=-1.0",1.6666666666666723,1.6666666666666656,6.661338147750939e-15,,1.6666666666666657e-09,True
 classical_F_moment_vs_closed_form,"k=10.0, d=5, q=-0.5",1.1600970628841816,1.1600970628841796,1.9984014443252818e-15,,1.1600970628841797e-09,True
@@ -798,7 +798,7 @@ classical_F_moment_vs_scipy,"k=10.0, d=5, q=1.0",1.250000000000001,1.25,1.110223
 classical_F_moment_vs_closed_form,"k=10.0, d=5, q=2.0",2.9166666666666696,2.916666666666667,2.6645352591003757e-15,,2.916666666666667e-09,True
 classical_F_moment_vs_scipy,"k=10.0, d=5, q=2.0",2.9166666666666696,2.916666666666667,2.6645352591003757e-15,,2.916666666666667e-09,True
 classical_F_density_max_abs_err,"k=10.0, d=10",1.2589929099249275e-13,0.0,1.2589929099249275e-13,,0.005,True
-classical_F_ks_scaled,"k=10.0, d=10",0.990364238112184,0.0,0.990364238112184,0.990364238112184,1.95,True
+classical_F_ks_scaled,"k=10.0, d=10",1.0171181695507459,0.0,1.0171181695507459,1.0171181695507459,1.95,True
 classical_F_moment_vs_closed_form,"k=10.0, d=10, q=-2.0",2.5,2.5000000000000013,1.3322676295501878e-15,,2.5000000000000013e-09,True
 classical_F_moment_vs_closed_form,"k=10.0, d=10, q=-1.0",1.2500000000000038,1.25,3.774758283725532e-15,,1.25e-09,True
 classical_F_moment_vs_closed_form,"k=10.0, d=10, q=-0.5",1.0570086366524516,1.0570086366524492,2.4424906541753444e-15,,1.0570086366524493e-09,True
@@ -807,85 +807,85 @@ classical_F_moment_vs_closed_form,"k=10.0, d=10, q=1.0",1.2500000000000004,1.25,
 classical_F_moment_vs_scipy,"k=10.0, d=10, q=1.0",1.2500000000000004,1.25,4.440892098500626e-16,,1.25e-09,True
 classical_F_moment_vs_closed_form,"k=10.0, d=10, q=2.0",2.500000000000002,2.5000000000000013,8.881784197001252e-16,,2.5000000000000013e-09,True
 classical_F_moment_vs_scipy,"k=10.0, d=10, q=2.0",2.500000000000002,2.5,2.220446049250313e-15,,2.5000000000000013e-09,True
-X2_vs_F1_ks_scaled,"alpha=0.5, k=3.0",0.6261309767133509,0.0,0.6261309767133509,0.6261309767133509,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=3.0",0.012521937455405308,0.0,0.012521937455405308,,0.1131370849898476,True
+X2_vs_F1_ks_scaled,"alpha=0.5, k=3.0",0.7813529932110725,0.0,0.7813529932110725,0.7813529932110725,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=3.0",0.011638644606227766,0.0,0.011638644606227766,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=0.5, k=3.0",2.249999999999999,2.249999999999999,0.0,,2.2499999999999992e-10,True
 EX2_via_abs_moment,"alpha=0.5, k=3.0",2.2499999999999987,2.249999999999999,4.440892098500626e-16,,2.2499999999999992e-10,True
-X2_vs_F1_ks_scaled,"alpha=0.5, k=5.0",0.7905694150421132,0.0,0.7905694150421132,0.7905694150421132,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=5.0",0.027577868773548175,0.0,0.027577868773548175,,0.1131370849898476,True
+X2_vs_F1_ks_scaled,"alpha=0.5, k=5.0",0.9022682527940342,0.0,0.9022682527940342,0.9022682527940342,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=5.0",0.009592266751544898,0.0,0.009592266751544898,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=0.5, k=5.0",0.29761904761904723,0.29761904761904723,0.0,,2.9761904761904724e-11,True
 EX2_via_abs_moment,"alpha=0.5, k=5.0",0.29761904761904723,0.29761904761904723,0.0,,2.9761904761904724e-11,True
-X2_vs_F1_ks_scaled,"alpha=0.5, k=10.0",0.5739533953205644,0.0,0.5739533953205644,0.5739533953205644,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=10.0",0.015422380674927183,0.0,0.015422380674927183,,0.1131370849898476,True
+X2_vs_F1_ks_scaled,"alpha=0.5, k=10.0",1.115814500712389,0.0,1.115814500712389,1.115814500712389,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=10.0",0.026621888427900586,0.0,0.026621888427900586,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=0.5, k=10.0",0.1225490196078442,0.1225490196078442,0.0,,1.2254901960784421e-11,True
 EX2_via_abs_moment,"alpha=0.5, k=10.0",0.1225490196078442,0.1225490196078442,0.0,,1.2254901960784421e-11,True
-mean_zscore_X2,"alpha=0.5, k=10.0",-0.8675780135320209,0.0,0.8675780135320209,-0.8675780135320209,4.5,True
-mean_zscore_F1,"alpha=0.5, k=10.0",0.822333045497346,0.0,0.822333045497346,0.822333045497346,4.5,True
-X2_vs_F1_ks_scaled,"alpha=0.5, k=-2.0",0.8221921916437583,0.0,0.8221921916437583,0.8221921916437583,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=-2.0",0.025944114539311336,0.0,0.025944114539311336,,0.1131370849898476,True
+mean_zscore_X2,"alpha=0.5, k=10.0",-0.235545897870811,0.0,0.235545897870811,-0.235545897870811,4.5,True
+mean_zscore_F1,"alpha=0.5, k=10.0",-1.2750139594019927,0.0,1.2750139594019927,-1.2750139594019927,4.5,True
+X2_vs_F1_ks_scaled,"alpha=0.5, k=-2.0",1.2565287501685152,0.0,1.2565287501685152,1.2565287501685152,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=-2.0",0.010675966561431771,0.0,0.010675966561431771,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=0.5, k=-2.0",52.5,52.5,0.0,,5.25e-09,True
 EX2_via_abs_moment,"alpha=0.5, k=-2.0",52.5,52.5,0.0,,5.25e-09,True
-mean_zscore_X2,"alpha=0.5, k=-2.0",-0.3616637289060318,0.0,0.3616637289060318,-0.3616637289060318,4.5,True
-mean_zscore_F1,"alpha=0.5, k=-2.0",-1.7757836157070679,0.0,1.7757836157070679,-1.7757836157070679,4.5,True
-X2_vs_F1_ks_scaled,"alpha=0.5, k=-5.0",1.02932137838481,0.0,1.02932137838481,1.02932137838481,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=-5.0",0.01720736120857458,0.0,0.01720736120857458,,0.1131370849898476,True
+mean_zscore_X2,"alpha=0.5, k=-2.0",0.24358753007153863,0.0,0.24358753007153863,0.24358753007153863,4.5,True
+mean_zscore_F1,"alpha=0.5, k=-2.0",2.0286208588878565,0.0,2.0286208588878565,2.0286208588878565,4.5,True
+X2_vs_F1_ks_scaled,"alpha=0.5, k=-5.0",0.6943788591252168,0.0,0.6943788591252168,0.6943788591252168,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=0.5, k=-5.0",0.014819543466189522,0.0,0.014819543466189522,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=0.5, k=-5.0",27.456000000000092,27.456000000000092,0.0,,2.7456000000000092e-09,True
 EX2_via_abs_moment,"alpha=0.5, k=-5.0",27.456000000000092,27.456000000000092,0.0,,2.7456000000000092e-09,True
-mean_zscore_X2,"alpha=0.5, k=-5.0",0.9554768513680822,0.0,0.9554768513680822,0.9554768513680822,4.5,True
-mean_zscore_F1,"alpha=0.5, k=-5.0",-1.2420838481877885,0.0,1.2420838481877885,-1.2420838481877885,4.5,True
-X2_vs_F1_ks_scaled,"alpha=1.0, k=3.0",0.4775039266854289,0.0,0.4775039266854289,0.4775039266854289,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=3.0",0.028766060190476672,0.0,0.028766060190476672,,0.1131370849898476,True
+mean_zscore_X2,"alpha=0.5, k=-5.0",-0.49487359214145094,0.0,0.49487359214145094,-0.49487359214145094,4.5,True
+mean_zscore_F1,"alpha=0.5, k=-5.0",0.46358366179280314,0.0,0.46358366179280314,0.46358366179280314,4.5,True
+X2_vs_F1_ks_scaled,"alpha=1.0, k=3.0",0.6816509370638855,0.0,0.6816509370638855,0.6816509370638855,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=3.0",0.010697428211558169,0.0,0.010697428211558169,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.0, k=3.0",2.9999999999999996,2.9999999999999996,0.0,,2.9999999999999995e-10,True
 EX2_via_abs_moment,"alpha=1.0, k=3.0",2.9999999999999996,2.9999999999999996,0.0,,2.9999999999999995e-10,True
-X2_vs_F1_ks_scaled,"alpha=1.0, k=5.0",0.687795391086617,0.0,0.687795391086617,0.687795391086617,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=5.0",0.023484617419662346,0.0,0.023484617419662346,,0.1131370849898476,True
+X2_vs_F1_ks_scaled,"alpha=1.0, k=5.0",0.9687362902255969,0.0,0.9687362902255969,0.9687362902255969,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=5.0",0.00993993133840032,0.0,0.00993993133840032,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.0, k=5.0",1.6666666666666663,1.6666666666666663,0.0,,1.6666666666666663e-10,True
 EX2_via_abs_moment,"alpha=1.0, k=5.0",1.666666666666666,1.6666666666666663,2.220446049250313e-16,,1.6666666666666663e-10,True
-mean_zscore_X2,"alpha=1.0, k=5.0",-0.7922318657980247,0.0,0.7922318657980247,-0.7922318657980247,4.5,True
-mean_zscore_F1,"alpha=1.0, k=5.0",-0.32272147772010706,0.0,0.32272147772010706,-0.32272147772010706,4.5,True
-X2_vs_F1_ks_scaled,"alpha=1.0, k=10.0",1.0435516278555557,0.0,1.0435516278555557,1.0435516278555557,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=10.0",0.0227993923621721,0.0,0.0227993923621721,,0.1131370849898476,True
+mean_zscore_X2,"alpha=1.0, k=5.0",-0.05612734242082779,0.0,0.05612734242082779,-0.05612734242082779,4.5,True
+mean_zscore_F1,"alpha=1.0, k=5.0",0.9776443215224525,0.0,0.9776443215224525,0.9776443215224525,4.5,True
+X2_vs_F1_ks_scaled,"alpha=1.0, k=10.0",0.714884955779608,0.0,0.714884955779608,0.714884955779608,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=10.0",0.013457040615244331,0.0,0.013457040615244331,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.0, k=10.0",1.250000000000001,1.250000000000001,0.0,,1.250000000000001e-10,True
 EX2_via_abs_moment,"alpha=1.0, k=10.0",1.2500000000000009,1.250000000000001,2.220446049250313e-16,,1.250000000000001e-10,True
-mean_zscore_X2,"alpha=1.0, k=10.0",2.2145729027877272,0.0,2.2145729027877272,2.2145729027877272,4.5,True
-mean_zscore_F1,"alpha=1.0, k=10.0",0.08575725231338596,0.0,0.08575725231338596,0.08575725231338596,4.5,True
-X2_vs_F1_ks_scaled,"alpha=1.0, k=-2.0",1.2917904241787848,0.0,1.2917904241787848,1.2917904241787848,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=-2.0",0.05281595758948754,0.0,0.05281595758948754,,0.1131370849898476,True
+mean_zscore_X2,"alpha=1.0, k=10.0",0.06090723844152252,0.0,0.06090723844152252,0.06090723844152252,4.5,True
+mean_zscore_F1,"alpha=1.0, k=10.0",-0.8885457266144988,0.0,0.8885457266144988,-0.8885457266144988,4.5,True
+X2_vs_F1_ks_scaled,"alpha=1.0, k=-2.0",0.8379215357060529,0.0,0.8379215357060529,0.8379215357060529,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=-2.0",0.006686591144703269,0.0,0.006686591144703269,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.0, k=-2.0",1.5000000000000002,1.5000000000000002,0.0,,1.5000000000000002e-10,True
 EX2_via_abs_moment,"alpha=1.0, k=-2.0",1.5,1.5000000000000002,2.220446049250313e-16,,1.5000000000000002e-10,True
-mean_zscore_X2,"alpha=1.0, k=-2.0",0.7923352947521891,0.0,0.7923352947521891,0.7923352947521891,4.5,True
-mean_zscore_F1,"alpha=1.0, k=-2.0",-0.6761585285732087,0.0,0.6761585285732087,-0.6761585285732087,4.5,True
-X2_vs_F1_ks_scaled,"alpha=1.0, k=-5.0",0.5122889809472808,0.0,0.5122889809472808,0.5122889809472808,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=-5.0",0.017821706939535886,0.0,0.017821706939535886,,0.1131370849898476,True
+mean_zscore_X2,"alpha=1.0, k=-2.0",0.6191383407627701,0.0,0.6191383407627701,0.6191383407627701,4.5,True
+mean_zscore_F1,"alpha=1.0, k=-2.0",-1.039105358733749,0.0,1.039105358733749,-1.039105358733749,4.5,True
+X2_vs_F1_ks_scaled,"alpha=1.0, k=-5.0",0.8124656915833314,0.0,0.8124656915833314,0.8124656915833314,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.0, k=-5.0",0.01531441448214288,0.0,0.01531441448214288,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.0, k=-5.0",1.2000000000000002,1.2000000000000002,0.0,,1.2000000000000003e-10,True
 EX2_via_abs_moment,"alpha=1.0, k=-5.0",1.2000000000000002,1.2000000000000002,0.0,,1.2000000000000003e-10,True
-mean_zscore_X2,"alpha=1.0, k=-5.0",-0.29402698358162094,0.0,0.29402698358162094,-0.29402698358162094,4.5,True
-mean_zscore_F1,"alpha=1.0, k=-5.0",-1.1399175487282351,0.0,1.1399175487282351,-1.1399175487282351,4.5,True
-X2_vs_F1_ks_scaled,"alpha=1.5, k=3.0",0.9265473544293314,0.0,0.9265473544293314,0.9265473544293314,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=3.0",0.025023651160029026,0.0,0.025023651160029026,,0.1131370849898476,True
+mean_zscore_X2,"alpha=1.0, k=-5.0",-0.5915829142542598,0.0,0.5915829142542598,-0.5915829142542598,4.5,True
+mean_zscore_F1,"alpha=1.0, k=-5.0",0.7527747661719212,0.0,0.7527747661719212,0.7527747661719212,4.5,True
+X2_vs_F1_ks_scaled,"alpha=1.5, k=3.0",0.5430580079512621,0.0,0.5430580079512621,0.5430580079512621,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=3.0",0.010085554083066661,0.0,0.010085554083066661,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.5, k=3.0",2.4226472471461022,2.4226472471461022,0.0,,2.4226472471461024e-10,True
 EX2_via_abs_moment,"alpha=1.5, k=3.0",2.422647247146102,2.4226472471461022,4.440892098500626e-16,,2.4226472471461024e-10,True
-X2_vs_F1_ks_scaled,"alpha=1.5, k=5.0",1.0894046539280167,0.0,1.0894046539280167,1.0894046539280167,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=5.0",0.02450760686956155,0.0,0.02450760686956155,,0.1131370849898476,True
+X2_vs_F1_ks_scaled,"alpha=1.5, k=5.0",1.1391490244915095,0.0,1.1391490244915095,1.1391490244915095,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=5.0",0.037113195590239734,0.0,0.037113195590239734,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.5, k=5.0",2.029773178656517,2.029773178656517,0.0,,2.0297731786565173e-10,True
 EX2_via_abs_moment,"alpha=1.5, k=5.0",2.029773178656517,2.029773178656517,0.0,,2.0297731786565173e-10,True
-mean_zscore_X2,"alpha=1.5, k=5.0",-1.7821378257703921,0.0,1.7821378257703921,-1.7821378257703921,4.5,True
-mean_zscore_F1,"alpha=1.5, k=5.0",-0.40391471159913234,0.0,0.40391471159913234,-0.40391471159913234,4.5,True
-X2_vs_F1_ks_scaled,"alpha=1.5, k=10.0",0.9613324086911877,0.0,0.9613324086911877,0.9613324086911877,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=10.0",0.0854336904469557,0.0,0.0854336904469557,,0.1131370849898476,True
+mean_zscore_X2,"alpha=1.5, k=5.0",1.0812514245733846,0.0,1.0812514245733846,1.0812514245733846,4.5,True
+mean_zscore_F1,"alpha=1.5, k=5.0",-1.5896776158157826,0.0,1.5896776158157826,-1.5896776158157826,4.5,True
+X2_vs_F1_ks_scaled,"alpha=1.5, k=10.0",0.7516545084013256,0.0,0.7516545084013256,0.7516545084013256,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=10.0",0.006591677414389263,0.0,0.006591677414389263,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.5, k=10.0",1.8488610457472776,1.8488610457472776,0.0,,1.8488610457472777e-10,True
 EX2_via_abs_moment,"alpha=1.5, k=10.0",1.8488610457472774,1.8488610457472776,2.220446049250313e-16,,1.8488610457472777e-10,True
-mean_zscore_X2,"alpha=1.5, k=10.0",0.5515532019132142,0.0,0.5515532019132142,0.5515532019132142,4.5,True
-mean_zscore_F1,"alpha=1.5, k=10.0",-0.6396915579097213,0.0,0.6396915579097213,-0.6396915579097213,4.5,True
-X2_vs_F1_ks_scaled,"alpha=1.5, k=-2.0",1.170042734262312,0.0,1.170042734262312,1.170042734262312,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=-2.0",0.050127563513586715,0.0,0.050127563513586715,,0.1131370849898476,True
+mean_zscore_X2,"alpha=1.5, k=10.0",-0.9965122031062973,0.0,0.9965122031062973,-0.9965122031062973,4.5,True
+mean_zscore_F1,"alpha=1.5, k=10.0",-0.4591005434453728,0.0,0.4591005434453728,-0.4591005434453728,4.5,True
+X2_vs_F1_ks_scaled,"alpha=1.5, k=-2.0",0.9644936495384734,0.0,0.9644936495384734,0.9644936495384734,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=-2.0",0.008993453728121992,0.0,0.008993453728121992,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.5, k=-2.0",0.6686504790627757,0.6686504790627757,0.0,,6.686504790627758e-11,True
 EX2_via_abs_moment,"alpha=1.5, k=-2.0",0.6686504790627756,0.6686504790627757,1.1102230246251565e-16,,6.686504790627758e-11,True
-mean_zscore_X2,"alpha=1.5, k=-2.0",-0.9681054744486777,0.0,0.9681054744486777,-0.9681054744486777,4.5,True
-mean_zscore_F1,"alpha=1.5, k=-2.0",0.8692905166426027,0.0,0.8692905166426027,0.8692905166426027,4.5,True
-X2_vs_F1_ks_scaled,"alpha=1.5, k=-5.0",0.8965057166577457,0.0,0.8965057166577457,0.8965057166577457,1.95,True
-X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=-5.0",0.04240323465958529,0.0,0.04240323465958529,,0.1131370849898476,True
+mean_zscore_X2,"alpha=1.5, k=-2.0",-0.2411707802035707,0.0,0.2411707802035707,-0.2411707802035707,4.5,True
+mean_zscore_F1,"alpha=1.5, k=-2.0",1.1324172006596591,0.0,1.1324172006596591,1.1324172006596591,4.5,True
+X2_vs_F1_ks_scaled,"alpha=1.5, k=-5.0",0.8838834764831656,0.0,0.8838834764831656,0.8838834764831656,1.95,True
+X2_vs_F1_qq_max_log_dev,"alpha=1.5, k=-5.0",0.012949342967421451,0.0,0.012949342967421451,,0.05059644256269407,True
 EX2_equals_m_minus2_equals_EF,"alpha=1.5, k=-5.0",0.6193513986498453,0.6193513986498453,0.0,,6.193513986498454e-11,True
 EX2_via_abs_moment,"alpha=1.5, k=-5.0",0.6193513986498453,0.6193513986498453,0.0,,6.193513986498454e-11,True
-mean_zscore_X2,"alpha=1.5, k=-5.0",-0.6533805585689156,0.0,0.6533805585689156,-0.6533805585689156,4.5,True
-mean_zscore_F1,"alpha=1.5, k=-5.0",0.8959135115782357,0.0,0.8959135115782357,0.8959135115782357,4.5,True
+mean_zscore_X2,"alpha=1.5, k=-5.0",-0.18286486360620352,0.0,0.18286486360620352,-0.18286486360620352,4.5,True
+mean_zscore_F1,"alpha=1.5, k=-5.0",0.7265322412850883,0.0,0.7265322412850883,0.7265322412850883,4.5,True

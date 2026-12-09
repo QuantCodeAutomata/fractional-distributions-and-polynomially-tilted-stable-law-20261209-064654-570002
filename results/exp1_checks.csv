@@ -1,25 +1,25 @@
 check,setting,value,reference,abs_err,stat,tol,passed
-mellin_laplace,E[S^-q] a=0.25 q=-0.075,1.2373134929989094,1.2371020272941837,0.00021146570472563297,0.30890029841254824,4.5,True
-mellin_laplace,E[S^-q] a=0.25 q=0.5,2.257676651319726,2.2567583341910256,0.0009183171287006076,0.21128849186545326,4.5,True
-mellin_laplace,E[S^-q] a=0.25 q=1,23.98717891790461,24.000000000000004,0.012821082095392455,-0.09276492502213397,4.5,True
-mellin_laplace,E[S^-q] a=0.25 q=2,19677.513431953113,20160.00000000001,482.48656804689745,-0.6160825769805863,4.5,True
-mellin_laplace,Laplace a=0.25 t=0.5,0.4310084183664408,0.4313237049315922,0.00031528656515139586,-0.7393013228330966,4.5,True
-mellin_laplace,Laplace a=0.25 t=1.0,0.3676411449908277,0.3678794411714424,0.00023829618061471658,-0.579408865646181,4.5,True
-mellin_laplace,Laplace a=0.25 t=2.0,0.30430685233063565,0.30446257219499123,0.0001557198643555857,-0.40145500939150514,4.5,True
-mellin_laplace,E[S^-q] a=0.5 q=-0.15,1.1663211078034925,1.1668083672019458,0.00048725939845328803,-0.8361661716469259,4.5,True
-mellin_laplace,E[S^-q] a=0.5 q=0.5,1.129428125350352,1.1283791670955126,0.001048958254839416,1.2306068268290302,4.5,True
-mellin_laplace,E[S^-q] a=0.5 q=1,2.002178405725872,2.0,0.0021784057258718015,0.7707926299728635,4.5,True
-mellin_laplace,E[S^-q] a=0.5 q=2,11.99606317298342,12.000000000000002,0.003936827016580935,-0.10064338641089975,4.5,True
-mellin_laplace,Laplace a=0.5 t=0.5,0.4936103810501074,0.4930686913952398,0.0005416896548676164,1.5337191628812696,4.5,True
-mellin_laplace,Laplace a=0.5 t=1.0,0.36839225828897865,0.3678794411714424,0.0005128171175362572,1.5617831894318146,4.5,True
-mellin_laplace,Laplace a=0.5 t=2.0,0.24352893623693875,0.2431167344342142,0.0004122018027245544,1.4922992753491455,4.5,True
-mellin_laplace,E[S^-q] a=0.75 q=-0.225,1.087307845770522,1.0875766618153457,0.00026881604482364985,-0.619081842941962,4.5,True
-mellin_laplace,E[S^-q] a=0.75 q=0.5,1.0189897990688028,1.0186389817593693,0.0003508173094335376,0.8972099187068298,4.5,True
-mellin_laplace,E[S^-q] a=0.75 q=1,1.191228384946163,1.1906393487589988,0.0005890361871641048,0.7680888005936168,4.5,True
-mellin_laplace,E[S^-q] a=0.75 q=2,2.0071384816917006,2.0061006510020745,0.0010378306896261513,0.46937682843907585,4.5,True
-mellin_laplace,Laplace a=0.75 t=0.5,0.552044531416157,0.5517812720589484,0.0002632593572085007,1.0460168660414124,4.5,True
-mellin_laplace,Laplace a=0.75 t=1.0,0.3680949439693755,0.3678794411714424,0.00021550279793308702,0.9573942701486144,4.5,True
-mellin_laplace,Laplace a=0.75 t=2.0,0.18616076969249667,0.18604013843591524,0.0001206312565814327,0.7708767216679873,4.5,True
+mellin_laplace,E[S^-q] a=0.25 q=-0.075,1.2368087067335534,1.2371020272941837,0.00029332056063036127,-0.6130137791052261,4.5,True
+mellin_laplace,E[S^-q] a=0.25 q=0.5,2.256579403286526,2.2567583341910256,0.00017893090449971893,-0.058346347500811024,4.5,True
+mellin_laplace,E[S^-q] a=0.25 q=1,23.901482152062773,24.000000000000004,0.09851784793723084,-1.008574477692942,4.5,True
+mellin_laplace,E[S^-q] a=0.25 q=2,19654.159139950818,20160.00000000001,505.840860049193,-0.914260151405067,4.5,True
+mellin_laplace,Laplace a=0.25 t=0.5,0.4312710862484673,0.4313237049315922,5.261868312494977e-05,-0.1744739656547492,4.5,True
+mellin_laplace,Laplace a=0.25 t=1.0,0.36790144373882533,0.3678794411714424,2.2002567382939375e-05,0.0756436929706161,4.5,True
+mellin_laplace,Laplace a=0.25 t=2.0,0.30456351516301206,0.30446257219499123,0.00010094296802082292,0.3679581157646475,4.5,True
+mellin_laplace,E[S^-q] a=0.5 q=-0.15,1.1668740091920515,1.1668083672019458,6.56419901057248e-05,0.15731495676711318,4.5,True
+mellin_laplace,E[S^-q] a=0.5 q=0.5,1.1280636583547208,1.1283791670955126,0.00031550874079178115,-0.5236001280208524,4.5,True
+mellin_laplace,E[S^-q] a=0.5 q=1,1.9987226906477131,2.0,0.0012773093522868706,-0.6389385821151532,4.5,True
+mellin_laplace,E[S^-q] a=0.5 q=2,11.987784533560735,12.000000000000002,0.012215466439267075,-0.4407404374181308,4.5,True
+mellin_laplace,Laplace a=0.5 t=0.5,0.49299257097595606,0.4930686913952398,7.61204192837317e-05,-0.30482297212935733,4.5,True
+mellin_laplace,Laplace a=0.5 t=1.0,0.3677619192774403,0.3678794411714424,0.00011752189400210389,-0.506352582820118,4.5,True
+mellin_laplace,Laplace a=0.5 t=2.0,0.24298499135566853,0.2431167344342142,0.0001317430785456597,-0.6749912880509353,4.5,True
+mellin_laplace,E[S^-q] a=0.75 q=-0.225,1.087431956019385,1.0875766618153457,0.00014470579596070898,-0.4682250345814477,4.5,True
+mellin_laplace,E[S^-q] a=0.75 q=0.5,1.0188808035290529,1.0186389817593693,0.00024182176968357005,0.8746844449758536,4.5,True
+mellin_laplace,E[S^-q] a=0.75 q=1,1.1909865830322497,1.1906393487589988,0.00034723427325089595,0.6403263713196916,4.5,True
+mellin_laplace,E[S^-q] a=0.75 q=2,2.0065777629095956,2.0061006510020745,0.00047711190752108834,0.3051112143556365,4.5,True
+mellin_laplace,Laplace a=0.75 t=0.5,0.551961931034681,0.5517812720589484,0.00018065897573260603,1.015045888825184,4.5,True
+mellin_laplace,Laplace a=0.75 t=1.0,0.3680165115371442,0.3678794411714424,0.00013707036570181907,0.8611657823524274,4.5,True
+mellin_laplace,Laplace a=0.75 t=2.0,0.18610530152329885,0.18604013843591524,6.516308738360732e-05,0.5889338028678981,4.5,True
 normalizer,a=0.25 b=-0.1,0.9314708604695247,0.9314708604695245,1.1102230246251565e-16,,9.314708604695247e-10,True
 normalizer,a=0.25 b=0,1.0,1.0,0.0,,1e-09,True
 normalizer,a=0.25 b=1,0.24999999999999997,0.2500000000000001,1.3877787807814457e-16,,2.500000000000001e-10,True
@@ -41,103 +41,103 @@ angular_ks,a=0.5 b=3 (CDF end value 0.999992),0.0013727330822882466,0.0,0.001372
 angular_ks,a=0.75 b=0 (CDF end value 0.999995),0.0017895927301055936,0.0,0.0017895927301055936,,0.004359157733881076,True
 angular_ks,a=0.75 b=1 (CDF end value 0.999996),0.0013989214672296413,0.0,0.0013989214672296413,,0.004359157733881076,True
 angular_ks,a=0.75 b=3 (CDF end value 0.999994),0.0019562262106244677,0.0,0.0019562262106244677,,0.004359157733881076,True
-moments_max_abs_z,a=0.25 b=-0.1 c=-1.0 (9 tests),1.971291605205054,0.0,1.971291605205054,1.971291605205054,4.5,True
-moments_max_abs_z,a=0.25 b=-0.1 c=0.5 (12 tests),1.891711731772599,0.0,1.891711731772599,1.891711731772599,4.5,True
-moments_max_abs_z,a=0.25 b=-0.1 c=1.0 (9 tests),1.5810718392404506,0.0,1.5810718392404506,1.5810718392404506,4.5,True
-moments_max_abs_z,a=0.25 b=-0.1 c=2.0 (6 tests),0.9234019922300005,0.0,0.9234019922300005,0.9234019922300005,4.5,True
-moments_max_abs_z,a=0.25 b=0 c=-1.0 (12 tests),1.4007167093855886,0.0,1.4007167093855886,1.4007167093855886,4.5,True
-moments_max_abs_z,a=0.25 b=0 c=0.5 (12 tests),1.6153464675972005,0.0,1.6153464675972005,1.6153464675972005,4.5,True
-moments_max_abs_z,a=0.25 b=0 c=1.0 (12 tests),2.448435663809068,0.0,2.448435663809068,2.448435663809068,4.5,True
-moments_max_abs_z,a=0.25 b=0 c=2.0 (9 tests),1.033369070782972,0.0,1.033369070782972,1.033369070782972,4.5,True
-moments_max_abs_z,a=0.25 b=1 c=-1.0 (15 tests),1.524014401313632,0.0,1.524014401313632,1.524014401313632,4.5,True
-moments_max_abs_z,a=0.25 b=1 c=0.5 (18 tests),1.359375788353141,0.0,1.359375788353141,1.359375788353141,4.5,True
-moments_max_abs_z,a=0.25 b=1 c=1.0 (15 tests),1.5849179949641792,0.0,1.5849179949641792,1.5849179949641792,4.5,True
-moments_max_abs_z,a=0.25 b=1 c=2.0 (9 tests),2.5626228515462715,0.0,2.5626228515462715,2.5626228515462715,4.5,True
-moments_max_abs_z,a=0.25 b=3 c=-1.0 (18 tests),1.9300381245727314,0.0,1.9300381245727314,1.9300381245727314,4.5,True
-moments_max_abs_z,a=0.25 b=3 c=0.5 (21 tests),1.325420019614309,0.0,1.325420019614309,1.325420019614309,4.5,True
-moments_max_abs_z,a=0.25 b=3 c=1.0 (18 tests),2.838912836171659,0.0,2.838912836171659,2.838912836171659,4.5,True
-moments_max_abs_z,a=0.25 b=3 c=2.0 (15 tests),0.9957380688237699,0.0,0.9957380688237699,0.9957380688237699,4.5,True
-moments_max_abs_z,a=0.5 b=-0.2 c=-1.0 (12 tests),2.5168349952331677,0.0,2.5168349952331677,2.5168349952331677,4.5,True
-moments_max_abs_z,a=0.5 b=-0.2 c=0.5 (12 tests),1.6718784380284164,0.0,1.6718784380284164,1.6718784380284164,4.5,True
-moments_max_abs_z,a=0.5 b=-0.2 c=1.0 (12 tests),1.3373113993507364,0.0,1.3373113993507364,1.3373113993507364,4.5,True
-moments_max_abs_z,a=0.5 b=-0.2 c=2.0 (12 tests),2.256138018075439,0.0,2.256138018075439,2.256138018075439,4.5,True
-moments_max_abs_z,a=0.5 b=0 c=-1.0 (12 tests),2.237571707208386,0.0,2.237571707208386,2.237571707208386,4.5,True
-moments_max_abs_z,a=0.5 b=0 c=0.5 (12 tests),1.1136104451875783,0.0,1.1136104451875783,1.1136104451875783,4.5,True
-moments_max_abs_z,a=0.5 b=0 c=1.0 (12 tests),1.4154442030171077,0.0,1.4154442030171077,1.4154442030171077,4.5,True
-moments_max_abs_z,a=0.5 b=0 c=2.0 (12 tests),3.0378523241449185,0.0,3.0378523241449185,3.0378523241449185,4.5,True
-moments_max_abs_z,a=0.5 b=1 c=-1.0 (15 tests),0.9751669602046809,0.0,0.9751669602046809,0.9751669602046809,4.5,True
-moments_max_abs_z,a=0.5 b=1 c=0.5 (18 tests),1.9880038780882008,0.0,1.9880038780882008,1.9880038780882008,4.5,True
-moments_max_abs_z,a=0.5 b=1 c=1.0 (15 tests),1.4519199275168002,0.0,1.4519199275168002,1.4519199275168002,4.5,True
-moments_max_abs_z,a=0.5 b=1 c=2.0 (12 tests),1.3195101300535348,0.0,1.3195101300535348,1.3195101300535348,4.5,True
-moments_max_abs_z,a=0.5 b=3 c=-1.0 (18 tests),1.7213140908888016,0.0,1.7213140908888016,1.7213140908888016,4.5,True
-moments_max_abs_z,a=0.5 b=3 c=0.5 (21 tests),2.013754430527961,0.0,2.013754430527961,2.013754430527961,4.5,True
-moments_max_abs_z,a=0.5 b=3 c=1.0 (18 tests),1.9730909109770849,0.0,1.9730909109770849,1.9730909109770849,4.5,True
-moments_max_abs_z,a=0.5 b=3 c=2.0 (15 tests),1.4441647668569386,0.0,1.4441647668569386,1.4441647668569386,4.5,True
-moments_max_abs_z,a=0.75 b=-0.3 c=-1.0 (12 tests),2.1012791604717878,0.0,2.1012791604717878,2.1012791604717878,4.5,True
-moments_max_abs_z,a=0.75 b=-0.3 c=0.5 (12 tests),1.6342211848782304,0.0,1.6342211848782304,1.6342211848782304,4.5,True
-moments_max_abs_z,a=0.75 b=-0.3 c=1.0 (12 tests),2.0806265862639046,0.0,2.0806265862639046,2.0806265862639046,4.5,True
-moments_max_abs_z,a=0.75 b=-0.3 c=2.0 (12 tests),2.1717342309576892,0.0,2.1717342309576892,2.1717342309576892,4.5,True
-moments_max_abs_z,a=0.75 b=0 c=-1.0 (12 tests),1.7425575459314921,0.0,1.7425575459314921,1.7425575459314921,4.5,True
-moments_max_abs_z,a=0.75 b=0 c=0.5 (15 tests),2.186317004875639,0.0,2.186317004875639,2.186317004875639,4.5,True
-moments_max_abs_z,a=0.75 b=0 c=1.0 (12 tests),2.3051542319128075,0.0,2.3051542319128075,2.3051542319128075,4.5,True
-moments_max_abs_z,a=0.75 b=0 c=2.0 (12 tests),1.3024035708234802,0.0,1.3024035708234802,1.3024035708234802,4.5,True
-moments_max_abs_z,a=0.75 b=1 c=-1.0 (15 tests),2.5584563700766774,0.0,2.5584563700766774,2.5584563700766774,4.5,True
-moments_max_abs_z,a=0.75 b=1 c=0.5 (18 tests),1.976590155807977,0.0,1.976590155807977,1.976590155807977,4.5,True
-moments_max_abs_z,a=0.75 b=1 c=1.0 (15 tests),1.8489288081329003,0.0,1.8489288081329003,1.8489288081329003,4.5,True
-moments_max_abs_z,a=0.75 b=1 c=2.0 (12 tests),2.2729486452222214,0.0,2.2729486452222214,2.2729486452222214,4.5,True
-moments_max_abs_z,a=0.75 b=3 c=-1.0 (18 tests),1.168767806184243,0.0,1.168767806184243,1.168767806184243,4.5,True
-moments_max_abs_z,a=0.75 b=3 c=0.5 (21 tests),1.5487070430915721,0.0,1.5487070430915721,1.5487070430915721,4.5,True
-moments_max_abs_z,a=0.75 b=3 c=1.0 (18 tests),2.0279811394345852,0.0,2.0279811394345852,2.0279811394345852,4.5,True
-moments_max_abs_z,a=0.75 b=3 c=2.0 (15 tests),1.1857177500125056,0.0,1.1857177500125056,1.1857177500125056,4.5,True
-moments_fraction_abs_z_lt_3,669 tests over the grid,0.9985052316890882,1.0,0.001494768310911776,,0.03,True
-moments_divergence_indicator,"a=0.25 b=-0.1 c=0.5 r=-0.6 (b+cr=-0.4, block CV=3.11, mean/median block=80.19, max share=0.88)",1.0,1.0,0.0,0.8833473873764182,0.0,True
-moments_divergence_indicator,"a=0.25 b=-0.1 c=1.0 r=-0.3 (b+cr=-0.4, block CV=1.60, mean/median block=5.63, max share=0.45)",1.0,1.0,0.0,0.45017051916103684,0.0,True
-moments_divergence_indicator,"a=0.25 b=-0.1 c=2.0 r=-0.15 (b+cr=-0.4, block CV=2.86, mean/median block=15.44, max share=0.91)",1.0,1.0,0.0,0.9109175217797212,0.0,True
-moments_divergence_indicator,"a=0.25 b=-0.1 c=-1.0 r=0.3 (b+cr=-0.4, block CV=3.16, mean/median block=3092.54, max share=1.00)",1.0,1.0,0.0,0.9992267765601053,0.0,True
-moments_divergence_indicator,"a=0.25 b=0 c=0.5 r=-1 (b+cr=-0.5, block CV=3.05, mean/median block=128.54, max share=0.96)",1.0,1.0,0.0,0.9599899082104648,0.0,True
-moments_divergence_indicator,"a=0.25 b=0 c=1.0 r=-0.5 (b+cr=-0.5, block CV=1.42, mean/median block=3.96, max share=0.39)",1.0,1.0,0.0,0.39488031498787923,0.0,True
-moments_divergence_indicator,"a=0.25 b=0 c=2.0 r=-0.25 (b+cr=-0.5, block CV=2.49, mean/median block=14.01, max share=0.75)",1.0,1.0,0.0,0.7542642562710508,0.0,True
-moments_divergence_indicator,"a=0.25 b=0 c=-1.0 r=0.5 (b+cr=-0.5, block CV=2.48, mean/median block=14.40, max share=0.78)",1.0,1.0,0.0,0.7817480446933355,0.0,True
-moments_divergence_indicator,"a=0.25 b=1 c=0.5 r=-5 (b+cr=-1.5, block CV=1.52, mean/median block=4.27, max share=0.39)",1.0,1.0,0.0,0.39336921358122057,0.0,True
-moments_divergence_indicator,"a=0.25 b=1 c=1.0 r=-2.5 (b+cr=-1.5, block CV=2.76, mean/median block=20.78, max share=0.88)",1.0,1.0,0.0,0.8801612697208306,0.0,True
-moments_divergence_indicator,"a=0.25 b=1 c=2.0 r=-1.25 (b+cr=-1.5, block CV=3.16, mean/median block=6324.19, max share=1.00)",1.0,1.0,0.0,0.9991135714927375,0.0,True
-moments_divergence_indicator,"a=0.25 b=1 c=-1.0 r=2.5 (b+cr=-1.5, block CV=2.76, mean/median block=7.44, max share=0.88)",1.0,1.0,0.0,0.8756967842576786,0.0,True
-moments_divergence_indicator,"a=0.25 b=3 c=0.5 r=-13 (b+cr=-3.5, block CV=2.07, mean/median block=14.93, max share=0.60)",1.0,1.0,0.0,0.6044856615180622,0.0,True
-moments_divergence_indicator,"a=0.25 b=3 c=1.0 r=-6.5 (b+cr=-3.5, block CV=3.10, mean/median block=242.63, max share=0.98)",1.0,1.0,0.0,0.9815409686508872,0.0,True
-moments_divergence_indicator,"a=0.25 b=3 c=2.0 r=-3.25 (b+cr=-3.5, block CV=1.38, mean/median block=1.84, max share=0.43)",1.0,1.0,0.0,0.4294471245725986,0.0,True
-moments_divergence_indicator,"a=0.25 b=3 c=-1.0 r=6.5 (b+cr=-3.5, block CV=2.30, mean/median block=50.79, max share=0.71)",1.0,1.0,0.0,0.7051810577248562,0.0,True
-moments_divergence_indicator,"a=0.5 b=-0.2 c=0.5 r=-1.2 (b+cr=-0.8, block CV=1.48, mean/median block=3.02, max share=0.38)",1.0,1.0,0.0,0.38325693159882596,0.0,True
-moments_divergence_indicator,"a=0.5 b=-0.2 c=1.0 r=-0.6 (b+cr=-0.8, block CV=2.49, mean/median block=6.24, max share=0.73)",1.0,1.0,0.0,0.7324385069599584,0.0,True
-moments_divergence_indicator,"a=0.5 b=-0.2 c=2.0 r=-0.3 (b+cr=-0.8, block CV=2.90, mean/median block=31.03, max share=0.71)",1.0,1.0,0.0,0.7148428798418929,0.0,True
-moments_divergence_indicator,"a=0.5 b=-0.2 c=-1.0 r=0.6 (b+cr=-0.8, block CV=0.87, mean/median block=1.23, max share=0.24)",1.0,1.0,0.0,0.23607253079074975,0.0,True
-moments_divergence_indicator,"a=0.5 b=0 c=0.5 r=-2 (b+cr=-1, block CV=2.72, mean/median block=36.57, max share=0.87)",1.0,1.0,0.0,0.8674204492356397,0.0,True
-moments_divergence_indicator,"a=0.5 b=0 c=1.0 r=-1 (b+cr=-1, block CV=1.62, mean/median block=3.76, max share=0.49)",1.0,1.0,0.0,0.4873044569281952,0.0,True
-moments_divergence_indicator,"a=0.5 b=0 c=2.0 r=-0.5 (b+cr=-1, block CV=2.83, mean/median block=429.25, max share=0.90)",1.0,1.0,0.0,0.8995836970317342,0.0,True
-moments_divergence_indicator,"a=0.5 b=0 c=-1.0 r=1 (b+cr=-1, block CV=2.65, mean/median block=24.67, max share=0.85)",1.0,1.0,0.0,0.8487874034406748,0.0,True
-moments_divergence_indicator,"a=0.5 b=1 c=0.5 r=-6 (b+cr=-2, block CV=1.95, mean/median block=7.67, max share=0.60)",1.0,1.0,0.0,0.6046401482882653,0.0,True
-moments_divergence_indicator,"a=0.5 b=1 c=1.0 r=-3 (b+cr=-2, block CV=1.62, mean/median block=4.55, max share=0.51)",1.0,1.0,0.0,0.5085870975458142,0.0,True
-moments_divergence_indicator,"a=0.5 b=1 c=2.0 r=-1.5 (b+cr=-2, block CV=3.11, mean/median block=496.95, max share=0.98)",1.0,1.0,0.0,0.9838933670470768,0.0,True
-moments_divergence_indicator,"a=0.5 b=1 c=-1.0 r=3 (b+cr=-2, block CV=1.78, mean/median block=3.65, max share=0.50)",1.0,1.0,0.0,0.5037630902033803,0.0,True
-moments_divergence_indicator,"a=0.5 b=3 c=0.5 r=-14 (b+cr=-4, block CV=1.06, mean/median block=1.31, max share=0.22)",1.0,1.0,0.0,0.2161625776339684,0.0,True
-moments_divergence_indicator,"a=0.5 b=3 c=1.0 r=-7 (b+cr=-4, block CV=1.52, mean/median block=3.63, max share=0.48)",1.0,1.0,0.0,0.47724019680891894,0.0,True
-moments_divergence_indicator,"a=0.5 b=3 c=2.0 r=-3.5 (b+cr=-4, block CV=0.92, mean/median block=1.04, max share=0.27)",1.0,1.0,0.0,0.27064264851277114,0.0,True
-moments_divergence_indicator,"a=0.5 b=3 c=-1.0 r=7 (b+cr=-4, block CV=2.85, mean/median block=26.94, max share=0.61)",1.0,1.0,0.0,0.6058096462352894,0.0,True
-moments_divergence_indicator,"a=0.75 b=-0.3 c=0.5 r=-1.8 (b+cr=-1.2, block CV=3.11, mean/median block=255.44, max share=0.98)",1.0,1.0,0.0,0.9834205143462366,0.0,True
-moments_divergence_indicator,"a=0.75 b=-0.3 c=1.0 r=-0.9 (b+cr=-1.2, block CV=1.70, mean/median block=4.19, max share=0.47)",1.0,1.0,0.0,0.46949584096446223,0.0,True
-moments_divergence_indicator,"a=0.75 b=-0.3 c=2.0 r=-0.45 (b+cr=-1.2, block CV=2.03, mean/median block=3.40, max share=0.62)",1.0,1.0,0.0,0.6230205472009271,0.0,True
-moments_divergence_indicator,"a=0.75 b=-0.3 c=-1.0 r=0.9 (b+cr=-1.2, block CV=3.16, mean/median block=388843.96, max share=1.00)",1.0,1.0,0.0,0.9999968129844141,0.0,True
-moments_divergence_indicator,"a=0.75 b=0 c=0.5 r=-3 (b+cr=-1.5, block CV=1.79, mean/median block=6.85, max share=0.53)",1.0,1.0,0.0,0.5251362032931832,0.0,True
-moments_divergence_indicator,"a=0.75 b=0 c=1.0 r=-1.5 (b+cr=-1.5, block CV=1.34, mean/median block=2.44, max share=0.34)",1.0,1.0,0.0,0.3377833079188751,0.0,True
-moments_divergence_indicator,"a=0.75 b=0 c=2.0 r=-0.75 (b+cr=-1.5, block CV=3.10, mean/median block=1110.88, max share=0.96)",1.0,1.0,0.0,0.9559411240772839,0.0,True
-moments_divergence_indicator,"a=0.75 b=0 c=-1.0 r=1.5 (b+cr=-1.5, block CV=1.00, mean/median block=1.29, max share=0.25)",1.0,1.0,0.0,0.25438113537805895,0.0,True
-moments_divergence_indicator,"a=0.75 b=1 c=0.5 r=-7 (b+cr=-2.5, block CV=2.72, mean/median block=12.34, max share=0.86)",1.0,1.0,0.0,0.858522992761235,0.0,True
-moments_divergence_indicator,"a=0.75 b=1 c=1.0 r=-3.5 (b+cr=-2.5, block CV=1.42, mean/median block=2.54, max share=0.38)",1.0,1.0,0.0,0.3845351541335681,0.0,True
-moments_divergence_indicator,"a=0.75 b=1 c=2.0 r=-1.75 (b+cr=-2.5, block CV=3.07, mean/median block=61.36, max share=0.97)",1.0,1.0,0.0,0.9680102131641777,0.0,True
-moments_divergence_indicator,"a=0.75 b=1 c=-1.0 r=3.5 (b+cr=-2.5, block CV=2.66, mean/median block=11.30, max share=0.85)",1.0,1.0,0.0,0.8512437258205748,0.0,True
-moments_divergence_indicator,"a=0.75 b=3 c=0.5 r=-15 (b+cr=-4.5, block CV=1.01, mean/median block=1.86, max share=0.29)",1.0,1.0,0.0,0.28995083287360496,0.0,True
-moments_divergence_indicator,"a=0.75 b=3 c=1.0 r=-7.5 (b+cr=-4.5, block CV=2.00, mean/median block=2.64, max share=0.60)",1.0,1.0,0.0,0.6028487620419023,0.0,True
-moments_divergence_indicator,"a=0.75 b=3 c=2.0 r=-3.75 (b+cr=-4.5, block CV=1.79, mean/median block=11.67, max share=0.47)",1.0,1.0,0.0,0.46856086162113514,0.0,True
-moments_divergence_indicator,"a=0.75 b=3 c=-1.0 r=7.5 (b+cr=-4.5, block CV=2.76, mean/median block=130.51, max share=0.51)",1.0,1.0,0.0,0.5071945472609702,0.0,True
+moments_max_abs_z,a=0.25 b=-0.1 c=-1.0 (9 tests),1.7987490630855167,0.0,1.7987490630855167,1.7987490630855167,4.5,True
+moments_max_abs_z,a=0.25 b=-0.1 c=0.5 (12 tests),1.8024040551021714,0.0,1.8024040551021714,1.8024040551021714,4.5,True
+moments_max_abs_z,a=0.25 b=-0.1 c=1.0 (9 tests),1.8328399391050376,0.0,1.8328399391050376,1.8328399391050376,4.5,True
+moments_max_abs_z,a=0.25 b=-0.1 c=2.0 (6 tests),2.0681758052815167,0.0,2.0681758052815167,2.0681758052815167,4.5,True
+moments_max_abs_z,a=0.25 b=0 c=-1.0 (12 tests),2.1387803959451794,0.0,2.1387803959451794,2.1387803959451794,4.5,True
+moments_max_abs_z,a=0.25 b=0 c=0.5 (12 tests),1.5112847299982128,0.0,1.5112847299982128,1.5112847299982128,4.5,True
+moments_max_abs_z,a=0.25 b=0 c=1.0 (12 tests),2.149375223956613,0.0,2.149375223956613,2.149375223956613,4.5,True
+moments_max_abs_z,a=0.25 b=0 c=2.0 (9 tests),2.4314035854537144,0.0,2.4314035854537144,2.4314035854537144,4.5,True
+moments_max_abs_z,a=0.25 b=1 c=-1.0 (15 tests),2.0181595087445015,0.0,2.0181595087445015,2.0181595087445015,4.5,True
+moments_max_abs_z,a=0.25 b=1 c=0.5 (18 tests),2.183305544553894,0.0,2.183305544553894,2.183305544553894,4.5,True
+moments_max_abs_z,a=0.25 b=1 c=1.0 (15 tests),1.9285161358013905,0.0,1.9285161358013905,1.9285161358013905,4.5,True
+moments_max_abs_z,a=0.25 b=1 c=2.0 (9 tests),1.7147976042454935,0.0,1.7147976042454935,1.7147976042454935,4.5,True
+moments_max_abs_z,a=0.25 b=3 c=-1.0 (18 tests),1.5720186510571394,0.0,1.5720186510571394,1.5720186510571394,4.5,True
+moments_max_abs_z,a=0.25 b=3 c=0.5 (21 tests),1.7455156133662295,0.0,1.7455156133662295,1.7455156133662295,4.5,True
+moments_max_abs_z,a=0.25 b=3 c=1.0 (18 tests),1.0255380736987778,0.0,1.0255380736987778,1.0255380736987778,4.5,True
+moments_max_abs_z,a=0.25 b=3 c=2.0 (15 tests),1.4469256931738792,0.0,1.4469256931738792,1.4469256931738792,4.5,True
+moments_max_abs_z,a=0.5 b=-0.2 c=-1.0 (12 tests),1.302468168892685,0.0,1.302468168892685,1.302468168892685,4.5,True
+moments_max_abs_z,a=0.5 b=-0.2 c=0.5 (12 tests),1.881067206190526,0.0,1.881067206190526,1.881067206190526,4.5,True
+moments_max_abs_z,a=0.5 b=-0.2 c=1.0 (12 tests),1.3119282033161266,0.0,1.3119282033161266,1.3119282033161266,4.5,True
+moments_max_abs_z,a=0.5 b=-0.2 c=2.0 (12 tests),1.5603942476361712,0.0,1.5603942476361712,1.5603942476361712,4.5,True
+moments_max_abs_z,a=0.5 b=0 c=-1.0 (12 tests),2.0068685934234147,0.0,2.0068685934234147,2.0068685934234147,4.5,True
+moments_max_abs_z,a=0.5 b=0 c=0.5 (12 tests),2.343959558694446,0.0,2.343959558694446,2.343959558694446,4.5,True
+moments_max_abs_z,a=0.5 b=0 c=1.0 (12 tests),1.4348587951916536,0.0,1.4348587951916536,1.4348587951916536,4.5,True
+moments_max_abs_z,a=0.5 b=0 c=2.0 (12 tests),1.795087540814691,0.0,1.795087540814691,1.795087540814691,4.5,True
+moments_max_abs_z,a=0.5 b=1 c=-1.0 (15 tests),2.146504375915473,0.0,2.146504375915473,2.146504375915473,4.5,True
+moments_max_abs_z,a=0.5 b=1 c=0.5 (18 tests),2.1557853891559446,0.0,2.1557853891559446,2.1557853891559446,4.5,True
+moments_max_abs_z,a=0.5 b=1 c=1.0 (15 tests),1.2578756188589348,0.0,1.2578756188589348,1.2578756188589348,4.5,True
+moments_max_abs_z,a=0.5 b=1 c=2.0 (12 tests),2.631570648057111,0.0,2.631570648057111,2.631570648057111,4.5,True
+moments_max_abs_z,a=0.5 b=3 c=-1.0 (18 tests),1.4580549699967484,0.0,1.4580549699967484,1.4580549699967484,4.5,True
+moments_max_abs_z,a=0.5 b=3 c=0.5 (21 tests),2.1937204523491793,0.0,2.1937204523491793,2.1937204523491793,4.5,True
+moments_max_abs_z,a=0.5 b=3 c=1.0 (18 tests),1.0373558154210383,0.0,1.0373558154210383,1.0373558154210383,4.5,True
+moments_max_abs_z,a=0.5 b=3 c=2.0 (15 tests),1.5340162115704492,0.0,1.5340162115704492,1.5340162115704492,4.5,True
+moments_max_abs_z,a=0.75 b=-0.3 c=-1.0 (12 tests),1.5343982597405783,0.0,1.5343982597405783,1.5343982597405783,4.5,True
+moments_max_abs_z,a=0.75 b=-0.3 c=0.5 (12 tests),2.1721282953584535,0.0,2.1721282953584535,2.1721282953584535,4.5,True
+moments_max_abs_z,a=0.75 b=-0.3 c=1.0 (12 tests),1.4926336548865178,0.0,1.4926336548865178,1.4926336548865178,4.5,True
+moments_max_abs_z,a=0.75 b=-0.3 c=2.0 (12 tests),1.2536323261734925,0.0,1.2536323261734925,1.2536323261734925,4.5,True
+moments_max_abs_z,a=0.75 b=0 c=-1.0 (12 tests),1.5238681217655194,0.0,1.5238681217655194,1.5238681217655194,4.5,True
+moments_max_abs_z,a=0.75 b=0 c=0.5 (15 tests),0.9406548791228768,0.0,0.9406548791228768,0.9406548791228768,4.5,True
+moments_max_abs_z,a=0.75 b=0 c=1.0 (12 tests),1.4205813142249568,0.0,1.4205813142249568,1.4205813142249568,4.5,True
+moments_max_abs_z,a=0.75 b=0 c=2.0 (12 tests),1.2585150423385627,0.0,1.2585150423385627,1.2585150423385627,4.5,True
+moments_max_abs_z,a=0.75 b=1 c=-1.0 (15 tests),2.2252552782005615,0.0,2.2252552782005615,2.2252552782005615,4.5,True
+moments_max_abs_z,a=0.75 b=1 c=0.5 (18 tests),1.1079209180493768,0.0,1.1079209180493768,1.1079209180493768,4.5,True
+moments_max_abs_z,a=0.75 b=1 c=1.0 (15 tests),2.0493628623904683,0.0,2.0493628623904683,2.0493628623904683,4.5,True
+moments_max_abs_z,a=0.75 b=1 c=2.0 (12 tests),1.4035203829070662,0.0,1.4035203829070662,1.4035203829070662,4.5,True
+moments_max_abs_z,a=0.75 b=3 c=-1.0 (18 tests),1.7680787825466562,0.0,1.7680787825466562,1.7680787825466562,4.5,True
+moments_max_abs_z,a=0.75 b=3 c=0.5 (21 tests),1.7642026860301476,0.0,1.7642026860301476,1.7642026860301476,4.5,True
+moments_max_abs_z,a=0.75 b=3 c=1.0 (18 tests),1.6756819829952747,0.0,1.6756819829952747,1.6756819829952747,4.5,True
+moments_max_abs_z,a=0.75 b=3 c=2.0 (15 tests),1.8085850065734126,0.0,1.8085850065734126,1.8085850065734126,4.5,True
+moments_fraction_abs_z_lt_3,669 tests over the grid,1.0,1.0,0.0,,0.03,True
+moments_divergence_indicator,"a=0.25 b=-0.1 c=0.5 r=-0.6 (b+cr=-0.4, block CV=1.74, mean/median block=5.54, max share=0.49)",1.0,1.0,0.0,0.489803852198268,0.0,True
+moments_divergence_indicator,"a=0.25 b=-0.1 c=1.0 r=-0.3 (b+cr=-0.4, block CV=1.49, mean/median block=2.76, max share=0.41)",1.0,1.0,0.0,0.40772427480941137,0.0,True
+moments_divergence_indicator,"a=0.25 b=-0.1 c=2.0 r=-0.15 (b+cr=-0.4, block CV=3.09, mean/median block=41.57, max share=0.98)",1.0,1.0,0.0,0.9770465599142725,0.0,True
+moments_divergence_indicator,"a=0.25 b=-0.1 c=-1.0 r=0.3 (b+cr=-0.4, block CV=2.60, mean/median block=12.31, max share=0.84)",1.0,1.0,0.0,0.8356930702836072,0.0,True
+moments_divergence_indicator,"a=0.25 b=0 c=0.5 r=-1 (b+cr=-0.5, block CV=2.52, mean/median block=4.57, max share=0.80)",1.0,1.0,0.0,0.7969668322226723,0.0,True
+moments_divergence_indicator,"a=0.25 b=0 c=1.0 r=-0.5 (b+cr=-0.5, block CV=2.37, mean/median block=8.13, max share=0.70)",1.0,1.0,0.0,0.7006278814774866,0.0,True
+moments_divergence_indicator,"a=0.25 b=0 c=2.0 r=-0.25 (b+cr=-0.5, block CV=3.16, mean/median block=10352.14, max share=1.00)",1.0,1.0,0.0,0.9989322334280271,0.0,True
+moments_divergence_indicator,"a=0.25 b=0 c=-1.0 r=0.5 (b+cr=-0.5, block CV=2.32, mean/median block=14.42, max share=0.75)",1.0,1.0,0.0,0.7482326091618416,0.0,True
+moments_divergence_indicator,"a=0.25 b=1 c=0.5 r=-5 (b+cr=-1.5, block CV=2.37, mean/median block=3.49, max share=0.77)",1.0,1.0,0.0,0.7659349353513502,0.0,True
+moments_divergence_indicator,"a=0.25 b=1 c=1.0 r=-2.5 (b+cr=-1.5, block CV=0.96, mean/median block=1.82, max share=0.21)",1.0,1.0,0.0,0.20763439256746616,0.0,True
+moments_divergence_indicator,"a=0.25 b=1 c=2.0 r=-1.25 (b+cr=-1.5, block CV=2.88, mean/median block=136.60, max share=0.92)",1.0,1.0,0.0,0.9179678837709622,0.0,True
+moments_divergence_indicator,"a=0.25 b=1 c=-1.0 r=2.5 (b+cr=-1.5, block CV=3.02, mean/median block=84.80, max share=0.96)",1.0,1.0,0.0,0.9593046383304917,0.0,True
+moments_divergence_indicator,"a=0.25 b=3 c=0.5 r=-13 (b+cr=-3.5, block CV=0.92, mean/median block=1.36, max share=0.22)",1.0,1.0,0.0,0.22416122160852853,0.0,True
+moments_divergence_indicator,"a=0.25 b=3 c=1.0 r=-6.5 (b+cr=-3.5, block CV=1.88, mean/median block=40.02, max share=0.59)",1.0,1.0,0.0,0.5932729686256285,0.0,True
+moments_divergence_indicator,"a=0.25 b=3 c=2.0 r=-3.25 (b+cr=-3.5, block CV=1.30, mean/median block=1.81, max share=0.29)",1.0,1.0,0.0,0.2878727472113362,0.0,True
+moments_divergence_indicator,"a=0.25 b=3 c=-1.0 r=6.5 (b+cr=-3.5, block CV=1.69, mean/median block=20.26, max share=0.45)",1.0,1.0,0.0,0.4497915300379965,0.0,True
+moments_divergence_indicator,"a=0.5 b=-0.2 c=0.5 r=-1.2 (b+cr=-0.8, block CV=2.76, mean/median block=42.38, max share=0.88)",1.0,1.0,0.0,0.8831506401854575,0.0,True
+moments_divergence_indicator,"a=0.5 b=-0.2 c=1.0 r=-0.6 (b+cr=-0.8, block CV=1.76, mean/median block=5.95, max share=0.46)",1.0,1.0,0.0,0.4569640085088435,0.0,True
+moments_divergence_indicator,"a=0.5 b=-0.2 c=2.0 r=-0.3 (b+cr=-0.8, block CV=2.17, mean/median block=5.48, max share=0.69)",1.0,1.0,0.0,0.6899163992378751,0.0,True
+moments_divergence_indicator,"a=0.5 b=-0.2 c=-1.0 r=0.6 (b+cr=-0.8, block CV=0.73, mean/median block=1.17, max share=0.11)",1.0,1.0,0.0,0.10777968197766355,0.0,True
+moments_divergence_indicator,"a=0.5 b=0 c=0.5 r=-2 (b+cr=-1, block CV=2.12, mean/median block=3.55, max share=0.52)",1.0,1.0,0.0,0.516807460549737,0.0,True
+moments_divergence_indicator,"a=0.5 b=0 c=1.0 r=-1 (b+cr=-1, block CV=2.77, mean/median block=70.00, max share=0.89)",1.0,1.0,0.0,0.8854967867938348,0.0,True
+moments_divergence_indicator,"a=0.5 b=0 c=2.0 r=-0.5 (b+cr=-1, block CV=1.31, mean/median block=1.84, max share=0.39)",1.0,1.0,0.0,0.39362044872852175,0.0,True
+moments_divergence_indicator,"a=0.5 b=0 c=-1.0 r=1 (b+cr=-1, block CV=1.64, mean/median block=4.37, max share=0.34)",1.0,1.0,0.0,0.3370521932178975,0.0,True
+moments_divergence_indicator,"a=0.5 b=1 c=0.5 r=-6 (b+cr=-2, block CV=2.85, mean/median block=19.74, max share=0.91)",1.0,1.0,0.0,0.9082441207341994,0.0,True
+moments_divergence_indicator,"a=0.5 b=1 c=1.0 r=-3 (b+cr=-2, block CV=3.13, mean/median block=168.02, max share=0.99)",1.0,1.0,0.0,0.9897446004348237,0.0,True
+moments_divergence_indicator,"a=0.5 b=1 c=2.0 r=-1.5 (b+cr=-2, block CV=3.01, mean/median block=29.48, max share=0.95)",1.0,1.0,0.0,0.9547247949230306,0.0,True
+moments_divergence_indicator,"a=0.5 b=1 c=-1.0 r=3 (b+cr=-2, block CV=3.12, mean/median block=562.80, max share=0.99)",1.0,1.0,0.0,0.9884195161977625,0.0,True
+moments_divergence_indicator,"a=0.5 b=3 c=0.5 r=-14 (b+cr=-4, block CV=2.56, mean/median block=150.29, max share=0.81)",1.0,1.0,0.0,0.8126882799276491,0.0,True
+moments_divergence_indicator,"a=0.5 b=3 c=1.0 r=-7 (b+cr=-4, block CV=1.40, mean/median block=4.83, max share=0.33)",1.0,1.0,0.0,0.3343929419394939,0.0,True
+moments_divergence_indicator,"a=0.5 b=3 c=2.0 r=-3.5 (b+cr=-4, block CV=2.18, mean/median block=5.37, max share=0.69)",1.0,1.0,0.0,0.685579512935492,0.0,True
+moments_divergence_indicator,"a=0.5 b=3 c=-1.0 r=7 (b+cr=-4, block CV=3.16, mean/median block=2053.56, max share=1.00)",1.0,1.0,0.0,0.9980688372415633,0.0,True
+moments_divergence_indicator,"a=0.75 b=-0.3 c=0.5 r=-1.8 (b+cr=-1.2, block CV=2.02, mean/median block=6.36, max share=0.65)",1.0,1.0,0.0,0.6535856115606423,0.0,True
+moments_divergence_indicator,"a=0.75 b=-0.3 c=1.0 r=-0.9 (b+cr=-1.2, block CV=2.12, mean/median block=3.67, max share=0.67)",1.0,1.0,0.0,0.6702736309785114,0.0,True
+moments_divergence_indicator,"a=0.75 b=-0.3 c=2.0 r=-0.45 (b+cr=-1.2, block CV=2.87, mean/median block=15.78, max share=0.91)",1.0,1.0,0.0,0.9136366283714049,0.0,True
+moments_divergence_indicator,"a=0.75 b=-0.3 c=-1.0 r=0.9 (b+cr=-1.2, block CV=1.27, mean/median block=3.42, max share=0.20)",1.0,1.0,0.0,0.19528498693638716,0.0,True
+moments_divergence_indicator,"a=0.75 b=0 c=0.5 r=-3 (b+cr=-1.5, block CV=2.07, mean/median block=10.56, max share=0.45)",1.0,1.0,0.0,0.4457799491588115,0.0,True
+moments_divergence_indicator,"a=0.75 b=0 c=1.0 r=-1.5 (b+cr=-1.5, block CV=3.06, mean/median block=63.56, max share=0.97)",1.0,1.0,0.0,0.9691655794330296,0.0,True
+moments_divergence_indicator,"a=0.75 b=0 c=2.0 r=-0.75 (b+cr=-1.5, block CV=1.90, mean/median block=2.58, max share=0.62)",1.0,1.0,0.0,0.619383978716908,0.0,True
+moments_divergence_indicator,"a=0.75 b=0 c=-1.0 r=1.5 (b+cr=-1.5, block CV=1.93, mean/median block=4.26, max share=0.46)",1.0,1.0,0.0,0.45524285664374875,0.0,True
+moments_divergence_indicator,"a=0.75 b=1 c=0.5 r=-7 (b+cr=-2.5, block CV=2.12, mean/median block=6.38, max share=0.62)",1.0,1.0,0.0,0.617378964626927,0.0,True
+moments_divergence_indicator,"a=0.75 b=1 c=1.0 r=-3.5 (b+cr=-2.5, block CV=1.53, mean/median block=3.33, max share=0.40)",1.0,1.0,0.0,0.39838727640912863,0.0,True
+moments_divergence_indicator,"a=0.75 b=1 c=2.0 r=-1.75 (b+cr=-2.5, block CV=2.06, mean/median block=8.85, max share=0.63)",1.0,1.0,0.0,0.6305092031263919,0.0,True
+moments_divergence_indicator,"a=0.75 b=1 c=-1.0 r=3.5 (b+cr=-2.5, block CV=2.04, mean/median block=2.85, max share=0.57)",1.0,1.0,0.0,0.5714182600485161,0.0,True
+moments_divergence_indicator,"a=0.75 b=3 c=0.5 r=-15 (b+cr=-4.5, block CV=2.74, mean/median block=12.80, max share=0.86)",1.0,1.0,0.0,0.8621054097255904,0.0,True
+moments_divergence_indicator,"a=0.75 b=3 c=1.0 r=-7.5 (b+cr=-4.5, block CV=1.78, mean/median block=6.24, max share=0.52)",1.0,1.0,0.0,0.5185017161205222,0.0,True
+moments_divergence_indicator,"a=0.75 b=3 c=2.0 r=-3.75 (b+cr=-4.5, block CV=2.96, mean/median block=26.90, max share=0.93)",1.0,1.0,0.0,0.927275960570505,0.0,True
+moments_divergence_indicator,"a=0.75 b=3 c=-1.0 r=7.5 (b+cr=-4.5, block CV=1.92, mean/median block=3.83, max share=0.62)",1.0,1.0,0.0,0.6155872924368252,0.0,True
 biasing_moment,a=0.5 b=1 r=0.5 s=0.5: weighted E[Y^s] vs tilt b+r,2.6590799729334678,2.6586807763582745,0.00039919657519327245,0.35503499332500227,4.5,True
 biasing_moment,a=0.5 b=1 r=0.5 s=1.0: weighted E[Y^s] vs tilt b+r,8.004932945388937,7.999999999999999,0.004932945388937959,0.6831089584806248,4.5,True
 biasing_ecdf,a=0.5 b=1 r=0.5: weighted vs direct ECDF (n_eff=848581),0.0011120972056146705,0.0,0.0011120972056146705,,0.003247096607841827,True
@@ -153,31 +153,35 @@ biasing_ecdf,a=0.75 b=3 r=1.0: weighted vs direct ECDF (n_eff=919666),0.00128645
 biasing_moment,a=0.5 b=-0.2 r=0.5 s=0.5: weighted E[Y^s] vs tilt b+r,1.5420165624148674,1.541741609453601,0.0002749529612664503,0.17985526704110605,4.5,True
 biasing_moment,a=0.5 b=-0.2 r=0.5 s=1.0: weighted E[Y^s] vs tilt b+r,3.2017929719466816,3.1999999999999997,0.0017929719466818206,0.2552950800213171,4.5,True
 biasing_ecdf,a=0.5 b=-0.2 r=0.5: weighted vs direct ECDF (n_eff=504672),0.0008876576519894486,0.0,0.0008876576519894486,,0.003798734205935532,True
-density_chi2,a=0.5 b=0: chi2 vs df=41 (z=-0.77),34.066682619531974,41.0,6.933317380468026,,33.74493839842374,True
-density_max_bin_dev,a=0.5 b=0: max |bin freq - bin prob|,0.0003673274509040994,0.0,0.0003673274509040994,,0.0007349710204760093,True
-density_chi2,a=0.5 b=1: chi2 vs df=41 (z=-0.75),34.17985162012425,41.0,6.8201483798757465,,33.74493839842374,True
-density_max_bin_dev,a=0.5 b=1: max |bin freq - bin prob|,0.0003258895463552486,0.0,0.0003258895463552486,,0.0007328462754949145,True
-density_chi2,a=0.25 b=-0.1: chi2 vs df=41 (z=-0.82),33.58597220184297,41.0,7.414027798157029,,33.74493839842374,True
-density_max_bin_dev,a=0.25 b=-0.1: max |bin freq - bin prob|,0.000398979005250745,0.0,0.000398979005250745,,0.000723513113520926,True
-density_chi2,a=0.75 b=3: chi2 vs df=41 (z=1.06),50.63919560261775,41.0,9.639195602617747,,33.74493839842374,True
-density_max_bin_dev,a=0.75 b=3: max |bin freq - bin prob|,0.0003784814073475133,0.0,0.0003784814073475133,,0.0007304278803470965,True
-crp_mean_vs_exact,a=0.5 b=1.0 n=1000: mean K_n/n^a vs exact E[K_n]/n^a,2.2029058636264964,2.1943589419663447,0.008546921660151696,0.20967019466250622,4.5,True
-crp_mean_vs_exact,a=0.5 b=1.0 n=10000: mean K_n/n^a vs exact E[K_n]/n^a,2.23974,2.236842961394414,0.0028970386055857666,0.06837784060588917,4.5,True
-crp_exact_mean_ratio_to_limit,a=0.5 b=1.0: |E[K_n]/n^a / E[T^-a] - 1| = 0.0277 -> 0.0088,1.0,1.0,0.0,,0.0,True
-crp_exact_second_ratio_to_limit,a=0.5 b=1.0: |E[K_n^2]/n^2a / E[T^-2a] - 1| = 0.0578 -> 0.0186,1.0,1.0,0.0,,0.0,True
-crp_w1_decreases,"a=0.5 b=1.0: W1(K_n/n^a, T^-a) = 0.0617 -> 0.0356 (noise floor 0.0851)",1.0,1.0,0.0,,0.0,True
-crp_mean_vs_exact,a=0.25 b=0.0 n=1000: mean K_n/n^a vs exact E[K_n]/n^a,1.167262604749549,1.1031592166802482,0.06410338806930072,1.5289540597160205,4.5,True
-crp_mean_vs_exact,a=0.25 b=0.0 n=10000: mean K_n/n^a vs exact E[K_n]/n^a,1.1424,1.1032523081957717,0.03914769180422839,0.8976636975140423,4.5,True
+density_chi2,a=0.5 b=0: chi2 vs df=41 (z=-1.07),31.28981522993523,41.0,9.710184770064771,,33.74493839842374,True
+density_max_bin_dev,a=0.5 b=0: max |bin freq - bin prob|,0.0003288803965506813,0.0,0.0003288803965506813,,0.0005197029925541831,True
+density_chi2,a=0.5 b=1: chi2 vs df=41 (z=-0.21),39.12729163573126,41.0,1.872708364268739,,33.74493839842374,True
+density_max_bin_dev,a=0.5 b=1: max |bin freq - bin prob|,0.0002464336036874862,0.0,0.0002464336036874862,,0.0005178616168935941,True
+density_chi2,a=0.25 b=-0.1: chi2 vs df=41 (z=0.00),41.023039960397185,41.0,0.0230399603971847,,33.74493839842374,True
+density_max_bin_dev,a=0.25 b=-0.1: max |bin freq - bin prob|,0.00028594255766412405,0.0,0.00028594255766412405,,0.0005174434320462742,True
+density_chi2,a=0.75 b=3: chi2 vs df=41 (z=0.26),43.360376049706815,41.0,2.360376049706815,,33.74493839842374,True
+density_max_bin_dev,a=0.75 b=3: max |bin freq - bin prob|,0.00023749731479911704,0.0,0.00023749731479911704,,0.0005191066454978337,True
+crp_mean_vs_exact,a=0.5 b=1.0 n=1000: mean K_n/n^a vs exact E[K_n]/n^a,2.1912686818370766,2.1943589419663447,0.003090260129268163,-0.14708305477597786,4.5,True
+crp_mean_vs_exact,a=0.5 b=1.0 n=10000: mean K_n/n^a vs exact E[K_n]/n^a,2.2413399999999997,2.236842961394414,0.00449703860558559,0.20889184222529755,4.5,True
+crp_mean_vs_exact,a=0.5 b=1.0 n=100000: mean K_n/n^a vs exact E[K_n]/n^a,2.253225606893926,2.250442241702091,0.0027833651918349744,0.12879015018173093,4.5,True
+crp_exact_mean_ratio_to_limit,a=0.5 b=1.0: |E[K_n]/n^a / E[T^-a] - 1| = 0.0277 -> 0.0028,1.0,1.0,0.0,,0.0,True
+crp_exact_second_ratio_to_limit,a=0.5 b=1.0: |E[K_n^2]/n^2a / E[T^-2a] - 1| = 0.0578 -> 0.0059,1.0,1.0,0.0,,0.0,True
+crp_w1_decreases,"a=0.5 b=1.0: W1(K_n/n^a, T^-a) = 0.0682 -> 0.0222 (noise floor 0.0426)",1.0,1.0,0.0,,0.0,True
+crp_mean_vs_exact,a=0.25 b=0.0 n=1000: mean K_n/n^a vs exact E[K_n]/n^a,1.067678957787369,1.1031592166802482,0.03548025889287909,-1.6972664254816108,4.5,True
+crp_mean_vs_exact,a=0.25 b=0.0 n=10000: mean K_n/n^a vs exact E[K_n]/n^a,1.0710500000000003,1.1032523081957717,0.03220230819577141,-1.4719561346949606,4.5,True
+crp_mean_vs_exact,a=0.25 b=0.0 n=100000: mean K_n/n^a vs exact E[K_n]/n^a,1.0672113669462446,1.1032616170117011,0.03605025006545648,-1.6340475157034993,4.5,True
 crp_exact_mean_ratio_to_limit,a=0.25 b=0.0: |E[K_n]/n^a / E[T^-a] - 1| = 0.0001 -> 0.0000,1.0,1.0,0.0,,0.0,True
-crp_exact_second_ratio_to_limit,a=0.25 b=0.0: |E[K_n^2]/n^2a / E[T^-2a] - 1| = 0.0871 -> 0.0489,1.0,1.0,0.0,,0.0,True
-crp_w1_decreases,"a=0.25 b=0.0: W1(K_n/n^a, T^-a) = 0.1011 -> 0.0688 (noise floor 0.0910)",1.0,1.0,0.0,,0.0,True
-crp_mean_vs_exact,a=0.75 b=3.0 n=1000: mean K_n/n^a vs exact E[K_n]/n^a,1.7860747765900755,1.7901368974632028,0.004062120873127295,-0.22708422633220474,4.5,True
-crp_mean_vs_exact,a=0.75 b=3.0 n=10000: mean K_n/n^a vs exact E[K_n]/n^a,1.798562,1.8051218417359445,0.006559841735944483,-0.3518683686852483,4.5,True
-crp_exact_mean_ratio_to_limit,a=0.75 b=3.0: |E[K_n]/n^a / E[T^-a] - 1| = 0.0103 -> 0.0020,1.0,1.0,0.0,,0.0,True
-crp_exact_second_ratio_to_limit,a=0.75 b=3.0: |E[K_n^2]/n^2a / E[T^-2a] - 1| = 0.0217 -> 0.0042,1.0,1.0,0.0,,0.0,True
-crp_w1_decreases,"a=0.75 b=3.0: W1(K_n/n^a, T^-a) = 0.0245 -> 0.0161 (noise floor 0.0366)",1.0,1.0,0.0,,0.0,True
-crp_mean_vs_exact,a=0.5 b=-0.2 n=1000: mean K_n/n^a vs exact E[K_n]/n^a,0.7603380406108852,0.7908145185302697,0.03047647791938457,-0.8893776829332782,4.5,True
-crp_mean_vs_exact,a=0.5 b=-0.2 n=10000: mean K_n/n^a vs exact E[K_n]/n^a,0.75662,0.7823230293103682,0.025703029310368275,-0.7385716434076529,4.5,True
-crp_exact_mean_ratio_to_limit,a=0.5 b=-0.2: |E[K_n]/n^a / E[T^-a] - 1| = 0.0160 -> 0.0051,1.0,1.0,0.0,,0.0,True
-crp_exact_second_ratio_to_limit,a=0.5 b=-0.2: |E[K_n^2]/n^2a / E[T^-2a] - 1| = 0.0042 -> 0.0013,1.0,1.0,0.0,,0.0,True
-crp_w1_decreases,"a=0.5 b=-0.2: W1(K_n/n^a, T^-a) = 0.0419 -> 0.0406 (noise floor 0.0690)",1.0,1.0,0.0,,0.0,True
+crp_exact_second_ratio_to_limit,a=0.25 b=0.0: |E[K_n^2]/n^2a / E[T^-2a] - 1| = 0.0871 -> 0.0275,1.0,1.0,0.0,,0.0,True
+crp_w1_decreases,"a=0.25 b=0.0: W1(K_n/n^a, T^-a) = 0.0897 -> 0.0461 (noise floor 0.0456)",1.0,1.0,0.0,,0.0,True
+crp_mean_vs_exact,a=0.75 b=3.0 n=1000: mean K_n/n^a vs exact E[K_n]/n^a,1.7869520290573724,1.7901368974632028,0.003184868405830432,-0.3527943600301432,4.5,True
+crp_mean_vs_exact,a=0.75 b=3.0 n=10000: mean K_n/n^a vs exact E[K_n]/n^a,1.8032615,1.8051218417359445,0.001860341735944404,-0.20209698785142372,4.5,True
+crp_mean_vs_exact,a=0.75 b=3.0 n=100000: mean K_n/n^a vs exact E[K_n]/n^a,1.8064227267241102,1.8080595365770604,0.0016368098529502273,-0.17747254185940323,4.5,True
+crp_exact_mean_ratio_to_limit,a=0.75 b=3.0: |E[K_n]/n^a / E[T^-a] - 1| = 0.0103 -> 0.0004,1.0,1.0,0.0,,0.0,True
+crp_exact_second_ratio_to_limit,a=0.75 b=3.0: |E[K_n^2]/n^2a / E[T^-2a] - 1| = 0.0217 -> 0.0008,1.0,1.0,0.0,,0.0,True
+crp_w1_decreases,"a=0.75 b=3.0: W1(K_n/n^a, T^-a) = 0.0230 -> 0.0069 (noise floor 0.0183)",1.0,1.0,0.0,,0.0,True
+crp_mean_vs_exact,a=0.5 b=-0.2 n=1000: mean K_n/n^a vs exact E[K_n]/n^a,0.7363205417819063,0.7908145185302697,0.054493976748363426,-3.365237244704397,4.5,True
+crp_mean_vs_exact,a=0.5 b=-0.2 n=10000: mean K_n/n^a vs exact E[K_n]/n^a,0.726795,0.7823230293103682,0.055528029310368265,-3.395221901183408,4.5,True
+crp_mean_vs_exact,a=0.5 b=-0.2 n=100000: mean K_n/n^a vs exact E[K_n]/n^a,0.7251387279755509,0.7796037018450382,0.05446497386948734,-3.2981298164165387,4.5,True
+crp_exact_mean_ratio_to_limit,a=0.5 b=-0.2: |E[K_n]/n^a / E[T^-a] - 1| = 0.0160 -> 0.0016,1.0,1.0,0.0,,0.0,True
+crp_exact_second_ratio_to_limit,a=0.5 b=-0.2: |E[K_n^2]/n^2a / E[T^-2a] - 1| = 0.0042 -> 0.0004,1.0,1.0,0.0,,0.0,True
+crp_w1_decreases,"a=0.5 b=-0.2: W1(K_n/n^a, T^-a) = 0.0514 -> 0.0535 (noise floor 0.0345)",1.0,1.0,0.0,,0.0,True

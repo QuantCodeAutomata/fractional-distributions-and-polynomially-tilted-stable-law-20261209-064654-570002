@@ -170,8 +170,8 @@ def check_wright(rows: list[dict], a_grid: tuple[float, ...] | None = None) -> p
         err = np.where(ref.log_M(u) > ref.log_M(u).max() - 25.0, err, 0.0)
         out.append(dict(a=a, kanter_u_min_reliable=kanter_u_min(a), max_log_err_u_ge_1e_2=float(err[u >= 1e-2].max()),
                         max_log_err_u_ge_u_min=float(err[u >= kanter_u_min(a)].max()), u_max_reference=ref.u_max))
-        reporting.add_check(rows, "kanter_vs_series_log_M", f"a={a}: max |log M kanter - reference| for u in [0.01, u_max]",
-                            out[-1]["max_log_err_u_ge_1e_2"], 0.0, 1e-5)
+        reporting.add_check(rows, "kanter_vs_series_log_M", f"a={a}: max |log M kanter - reference| for u in [u_min_reliable, u_max]",
+                            out[-1]["max_log_err_u_ge_u_min"], 0.0, 1e-5)
     return pd.DataFrame(out)
 
 
