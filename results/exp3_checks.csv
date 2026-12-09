@@ -1,0 +1,453 @@
+check,setting,value,reference,abs_err,stat,tol,passed
+moment_forms_agree,"alpha=0.3, k=1.5",3.774758283725532e-15,0.0,3.774758283725532e-15,,1e-10,True
+moment_at_zero,"alpha=0.3, k=1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=1.5",2.0202511452662035,0.0,2.0202511452662035,2.0202511452662035,4.5,True
+divergence_flagged,"alpha=0.3, k=1.5",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.3, k=2.0",7.105427357601002e-15,0.0,7.105427357601002e-15,,1e-10,True
+moment_at_zero,"alpha=0.3, k=2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=2.0",0.6888443580181688,0.0,0.6888443580181688,0.6888443580181688,4.5,True
+divergence_flagged,"alpha=0.3, k=2.0",1.0,1.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.3, k=3.0",8.881784197001252e-15,0.0,8.881784197001252e-15,,1e-10,True
+moment_at_zero,"alpha=0.3, k=3.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=3.0",1.6305168534158245,0.0,1.6305168534158245,1.6305168534158245,4.5,True
+moment_forms_agree,"alpha=0.3, k=5.0",1.5987211554602254e-14,0.0,1.5987211554602254e-14,,1e-10,True
+moment_at_zero,"alpha=0.3, k=5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=5.0",1.256880800354537,0.0,1.256880800354537,1.256880800354537,4.5,True
+moment_forms_agree,"alpha=0.3, k=10.0",2.1760371282653068e-14,0.0,2.1760371282653068e-14,,1e-10,True
+moment_at_zero,"alpha=0.3, k=10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=10.0",1.2293768976184294,0.0,1.2293768976184294,1.2293768976184294,4.5,True
+moment_forms_agree,"alpha=0.3, k=30.0",1.0302869668521453e-13,0.0,1.0302869668521453e-13,,1e-10,True
+moment_at_zero,"alpha=0.3, k=30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=30.0",0.22713099101447812,0.0,0.22713099101447812,0.22713099101447812,4.5,True
+moment_forms_agree,"alpha=0.3, k=100.0",3.979039320256561e-13,0.0,3.979039320256561e-13,,1e-10,True
+moment_at_zero,"alpha=0.3, k=100.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=100.0",0.20249243924981392,0.0,0.20249243924981392,0.20249243924981392,4.5,True
+moment_forms_agree,"alpha=0.3, k=-1.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-10,True
+moment_at_zero,"alpha=0.3, k=-1.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=-1.0",1.5912452390086649,0.0,1.5912452390086649,1.5912452390086649,4.5,True
+divergence_flagged,"alpha=0.3, k=-1.0",3.0,3.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.3, k=-1.5",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-10,True
+moment_at_zero,"alpha=0.3, k=-1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=-1.5",2.4143853167207463,0.0,2.4143853167207463,2.4143853167207463,4.5,True
+divergence_flagged,"alpha=0.3, k=-1.5",3.0,3.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.3, k=-2.0",8.881784197001252e-15,0.0,8.881784197001252e-15,,1e-10,True
+moment_at_zero,"alpha=0.3, k=-2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=-2.0",0.4347200759615164,0.0,0.4347200759615164,0.4347200759615164,4.5,True
+divergence_flagged,"alpha=0.3, k=-2.0",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.3, k=-5.0",1.2434497875801753e-14,0.0,1.2434497875801753e-14,,1e-10,True
+moment_at_zero,"alpha=0.3, k=-5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=-5.0",0.8359457463245421,0.0,0.8359457463245421,0.8359457463245421,4.5,True
+moment_forms_agree,"alpha=0.3, k=-10.0",2.4980018054066022e-14,0.0,2.4980018054066022e-14,,1e-10,True
+moment_at_zero,"alpha=0.3, k=-10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=-10.0",1.5456256165104294,0.0,1.5456256165104294,1.5456256165104294,4.5,True
+moment_forms_agree,"alpha=0.3, k=-30.0",8.881784197001252e-14,0.0,8.881784197001252e-14,,1e-10,True
+moment_at_zero,"alpha=0.3, k=-30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.3, k=-30.0",1.2446331620866142,0.0,1.2446331620866142,1.2446331620866142,4.5,True
+moment_forms_agree,"alpha=0.5, k=1.5",9.992007221626409e-16,0.0,9.992007221626409e-16,,1e-10,True
+moment_at_zero,"alpha=0.5, k=1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=1.5",1.4779288573715488,0.0,1.4779288573715488,1.4779288573715488,4.5,True
+divergence_flagged,"alpha=0.5, k=1.5",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.5, k=2.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-10,True
+moment_at_zero,"alpha=0.5, k=2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=2.0",0.9527951709401657,0.0,0.9527951709401657,0.9527951709401657,4.5,True
+divergence_flagged,"alpha=0.5, k=2.0",1.0,1.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.5, k=3.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-10,True
+moment_at_zero,"alpha=0.5, k=3.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=3.0",1.4957832029500153,0.0,1.4957832029500153,1.4957832029500153,4.5,True
+moment_forms_agree,"alpha=0.5, k=5.0",5.329070518200751e-15,0.0,5.329070518200751e-15,,1e-10,True
+moment_at_zero,"alpha=0.5, k=5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=5.0",0.8611632296951561,0.0,0.8611632296951561,0.8611632296951561,4.5,True
+moment_forms_agree,"alpha=0.5, k=10.0",1.4210854715202004e-14,0.0,1.4210854715202004e-14,,1e-10,True
+moment_at_zero,"alpha=0.5, k=10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=10.0",0.7469270127267825,0.0,0.7469270127267825,0.7469270127267825,4.5,True
+moment_forms_agree,"alpha=0.5, k=30.0",4.618527782440651e-14,0.0,4.618527782440651e-14,,1e-10,True
+moment_at_zero,"alpha=0.5, k=30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=30.0",1.343846092648191,0.0,1.343846092648191,1.343846092648191,4.5,True
+moment_forms_agree,"alpha=0.5, k=100.0",2.275957200481571e-13,0.0,2.275957200481571e-13,,1e-10,True
+moment_at_zero,"alpha=0.5, k=100.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=100.0",0.9821765120339362,0.0,0.9821765120339362,0.9821765120339362,4.5,True
+moment_forms_agree,"alpha=0.5, k=-1.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-10,True
+moment_at_zero,"alpha=0.5, k=-1.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=-1.0",0.9480917559405975,0.0,0.9480917559405975,0.9480917559405975,4.5,True
+divergence_flagged,"alpha=0.5, k=-1.0",3.0,3.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.5, k=-1.5",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-10,True
+moment_at_zero,"alpha=0.5, k=-1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=-1.5",3.0439908828404114,0.0,3.0439908828404114,3.0439908828404114,4.5,True
+divergence_flagged,"alpha=0.5, k=-1.5",3.0,3.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.5, k=-2.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-10,True
+moment_at_zero,"alpha=0.5, k=-2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=-2.0",0.7477731721976332,0.0,0.7477731721976332,0.7477731721976332,4.5,True
+divergence_flagged,"alpha=0.5, k=-2.0",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=0.5, k=-5.0",4.884981308350689e-15,0.0,4.884981308350689e-15,,1e-10,True
+moment_at_zero,"alpha=0.5, k=-5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=-5.0",0.9267026007191583,0.0,0.9267026007191583,0.9267026007191583,4.5,True
+moment_forms_agree,"alpha=0.5, k=-10.0",7.771561172376096e-15,0.0,7.771561172376096e-15,,1e-10,True
+moment_at_zero,"alpha=0.5, k=-10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=-10.0",1.3021018058698814,0.0,1.3021018058698814,1.3021018058698814,4.5,True
+moment_forms_agree,"alpha=0.5, k=-30.0",7.815970093361102e-14,0.0,7.815970093361102e-14,,1e-10,True
+moment_at_zero,"alpha=0.5, k=-30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=0.5, k=-30.0",0.5865196998160235,0.0,0.5865196998160235,0.5865196998160235,4.5,True
+moment_forms_agree,"alpha=1.0, k=1.5",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=1.0, k=1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=1.5",1.9661646310400238,0.0,1.9661646310400238,1.9661646310400238,4.5,True
+divergence_flagged,"alpha=1.0, k=1.5",1.0,1.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.0, k=2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=1.0, k=2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=2.0",1.0213194720611671,0.0,1.0213194720611671,1.0213194720611671,4.5,True
+divergence_flagged,"alpha=1.0, k=2.0",1.0,1.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.0, k=3.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-10,True
+moment_at_zero,"alpha=1.0, k=3.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=3.0",1.9114419360007986,0.0,1.9114419360007986,1.9114419360007986,4.5,True
+moment_forms_agree,"alpha=1.0, k=5.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-10,True
+moment_at_zero,"alpha=1.0, k=5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=5.0",1.110325720067001,0.0,1.110325720067001,1.110325720067001,4.5,True
+moment_forms_agree,"alpha=1.0, k=10.0",3.1086244689504383e-15,0.0,3.1086244689504383e-15,,1e-10,True
+moment_at_zero,"alpha=1.0, k=10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=10.0",2.402120384759363,0.0,2.402120384759363,2.402120384759363,4.5,True
+moment_forms_agree,"alpha=1.0, k=30.0",2.4868995751603507e-14,0.0,2.4868995751603507e-14,,1e-10,True
+moment_at_zero,"alpha=1.0, k=30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=30.0",0.918695844499593,0.0,0.918695844499593,0.918695844499593,4.5,True
+moment_forms_agree,"alpha=1.0, k=100.0",8.526512829121202e-14,0.0,8.526512829121202e-14,,1e-10,True
+moment_at_zero,"alpha=1.0, k=100.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=100.0",0.34183954618718204,0.0,0.34183954618718204,0.34183954618718204,4.5,True
+moment_forms_agree,"alpha=1.0, k=-1.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=1.0, k=-1.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=-1.0",0.5473130972488393,0.0,0.5473130972488393,0.5473130972488393,4.5,True
+divergence_flagged,"alpha=1.0, k=-1.0",3.0,3.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.0, k=-1.5",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=1.0, k=-1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=-1.5",0.5485209686705746,0.0,0.5485209686705746,0.5485209686705746,4.5,True
+divergence_flagged,"alpha=1.0, k=-1.5",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.0, k=-2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=1.0, k=-2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=-2.0",1.5355059473002104,0.0,1.5355059473002104,1.5355059473002104,4.5,True
+divergence_flagged,"alpha=1.0, k=-2.0",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.0, k=-5.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-10,True
+moment_at_zero,"alpha=1.0, k=-5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=-5.0",1.3277782117207173,0.0,1.3277782117207173,1.3277782117207173,4.5,True
+moment_forms_agree,"alpha=1.0, k=-10.0",2.7755575615628914e-15,0.0,2.7755575615628914e-15,,1e-10,True
+moment_at_zero,"alpha=1.0, k=-10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=-10.0",2.453956001299452,0.0,2.453956001299452,2.453956001299452,4.5,True
+moment_forms_agree,"alpha=1.0, k=-30.0",1.0658141036401503e-14,0.0,1.0658141036401503e-14,,1e-10,True
+moment_at_zero,"alpha=1.0, k=-30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.0, k=-30.0",0.9653658600670857,0.0,0.9653658600670857,0.9653658600670857,4.5,True
+moment_forms_agree,"alpha=1.5, k=1.5",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-10,True
+moment_at_zero,"alpha=1.5, k=1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=1.5",1.5423736928578875,0.0,1.5423736928578875,1.5423736928578875,4.5,True
+divergence_flagged,"alpha=1.5, k=1.5",1.0,1.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.5, k=2.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-10,True
+moment_at_zero,"alpha=1.5, k=2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=2.0",0.7966098056488777,0.0,0.7966098056488777,0.7966098056488777,4.5,True
+moment_forms_agree,"alpha=1.5, k=3.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-10,True
+moment_at_zero,"alpha=1.5, k=3.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=3.0",0.6135458104429451,0.0,0.6135458104429451,0.6135458104429451,4.5,True
+moment_forms_agree,"alpha=1.5, k=5.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-10,True
+moment_at_zero,"alpha=1.5, k=5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=5.0",1.6153007718095518,0.0,1.6153007718095518,1.6153007718095518,4.5,True
+moment_forms_agree,"alpha=1.5, k=10.0",2.6645352591003757e-15,0.0,2.6645352591003757e-15,,1e-10,True
+moment_at_zero,"alpha=1.5, k=10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=10.0",0.6522358916497382,0.0,0.6522358916497382,0.6522358916497382,4.5,True
+moment_forms_agree,"alpha=1.5, k=30.0",1.787459069646502e-14,0.0,1.787459069646502e-14,,1e-10,True
+moment_at_zero,"alpha=1.5, k=30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=30.0",0.42703603976548693,0.0,0.42703603976548693,0.42703603976548693,4.5,True
+moment_forms_agree,"alpha=1.5, k=100.0",5.684341886080802e-14,0.0,5.684341886080802e-14,,1e-10,True
+moment_at_zero,"alpha=1.5, k=100.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=100.0",0.758114872616177,0.0,0.758114872616177,0.758114872616177,4.5,True
+moment_forms_agree,"alpha=1.5, k=-1.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=1.5, k=-1.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=-1.0",0.7935483595371317,0.0,0.7935483595371317,0.7935483595371317,4.5,True
+divergence_flagged,"alpha=1.5, k=-1.0",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.5, k=-1.5",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=1.5, k=-1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=-1.5",0.7450584786827491,0.0,0.7450584786827491,0.7450584786827491,4.5,True
+divergence_flagged,"alpha=1.5, k=-1.5",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.5, k=-2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=1.5, k=-2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=-2.0",0.7074881572773225,0.0,0.7074881572773225,0.7074881572773225,4.5,True
+divergence_flagged,"alpha=1.5, k=-2.0",1.0,1.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.5, k=-5.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-10,True
+moment_at_zero,"alpha=1.5, k=-5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=-5.0",1.2359726368165693,0.0,1.2359726368165693,1.2359726368165693,4.5,True
+moment_forms_agree,"alpha=1.5, k=-10.0",2.9976021664879227e-15,0.0,2.9976021664879227e-15,,1e-10,True
+moment_at_zero,"alpha=1.5, k=-10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=-10.0",0.9282198431656258,0.0,0.9282198431656258,0.9282198431656258,4.5,True
+moment_forms_agree,"alpha=1.5, k=-30.0",1.4210854715202004e-14,0.0,1.4210854715202004e-14,,1e-10,True
+moment_at_zero,"alpha=1.5, k=-30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.5, k=-30.0",1.188570213233711,0.0,1.188570213233711,1.188570213233711,4.5,True
+moment_forms_agree,"alpha=1.9, k=1.5",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-10,True
+moment_at_zero,"alpha=1.9, k=1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=1.5",1.6661619458525523,0.0,1.6661619458525523,1.6661619458525523,4.5,True
+moment_forms_agree,"alpha=1.9, k=2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-10,True
+moment_at_zero,"alpha=1.9, k=2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=2.0",0.565913219496939,0.0,0.565913219496939,0.565913219496939,4.5,True
+moment_forms_agree,"alpha=1.9, k=3.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-10,True
+moment_at_zero,"alpha=1.9, k=3.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=3.0",1.1168684740534565,0.0,1.1168684740534565,1.1168684740534565,4.5,True
+moment_forms_agree,"alpha=1.9, k=5.0",7.771561172376096e-16,0.0,7.771561172376096e-16,,1e-10,True
+moment_at_zero,"alpha=1.9, k=5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=5.0",2.590703063939249,0.0,2.590703063939249,2.590703063939249,4.5,True
+moment_forms_agree,"alpha=1.9, k=10.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-10,True
+moment_at_zero,"alpha=1.9, k=10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=10.0",1.3447155998361568,0.0,1.3447155998361568,1.3447155998361568,4.5,True
+moment_forms_agree,"alpha=1.9, k=30.0",1.0436096431476471e-14,0.0,1.0436096431476471e-14,,1e-10,True
+moment_at_zero,"alpha=1.9, k=30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=30.0",0.5265870769266553,0.0,0.5265870769266553,0.5265870769266553,4.5,True
+moment_forms_agree,"alpha=1.9, k=100.0",5.340172748447003e-14,0.0,5.340172748447003e-14,,1e-10,True
+moment_at_zero,"alpha=1.9, k=100.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=100.0",0.7071341678530432,0.0,0.7071341678530432,0.7071341678530432,4.5,True
+moment_forms_agree,"alpha=1.9, k=-1.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-10,True
+moment_at_zero,"alpha=1.9, k=-1.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=-1.0",0.8118523051874815,0.0,0.8118523051874815,0.8118523051874815,4.5,True
+divergence_flagged,"alpha=1.9, k=-1.0",2.0,2.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.9, k=-1.5",7.771561172376096e-16,0.0,7.771561172376096e-16,,1e-10,True
+moment_at_zero,"alpha=1.9, k=-1.5",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=-1.5",1.2733761366212282,0.0,1.2733761366212282,1.2733761366212282,4.5,True
+divergence_flagged,"alpha=1.9, k=-1.5",1.0,1.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.9, k=-2.0",6.661338147750939e-16,0.0,6.661338147750939e-16,,1e-10,True
+moment_at_zero,"alpha=1.9, k=-2.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=-2.0",0.8068989336241412,0.0,0.8068989336241412,0.8068989336241412,4.5,True
+divergence_flagged,"alpha=1.9, k=-2.0",1.0,1.0,0.0,,0.0,True
+moment_forms_agree,"alpha=1.9, k=-5.0",8.881784197001252e-16,0.0,8.881784197001252e-16,,1e-10,True
+moment_at_zero,"alpha=1.9, k=-5.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=-5.0",0.45735133746299245,0.0,0.45735133746299245,0.45735133746299245,4.5,True
+moment_forms_agree,"alpha=1.9, k=-10.0",1.3322676295501878e-15,0.0,1.3322676295501878e-15,,1e-10,True
+moment_at_zero,"alpha=1.9, k=-10.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=-10.0",0.7848721055036547,0.0,0.7848721055036547,0.7848721055036547,4.5,True
+moment_forms_agree,"alpha=1.9, k=-30.0",9.325873406851315e-15,0.0,9.325873406851315e-15,,1e-10,True
+moment_at_zero,"alpha=1.9, k=-30.0",1.0,1.0,0.0,,1e-12,True
+mc_moment_zscore,"alpha=1.9, k=-30.0",1.3993908341626236,0.0,1.3993908341626236,1.3993908341626236,4.5,True
+moment_forms_agree,"alpha=2.0, k=1.5",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=1.5",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=1.5",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=1.5",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=2.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=2.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=2.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=3.0",1.1102230246251565e-16,0.0,1.1102230246251565e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=3.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=3.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=3.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=5.0",0.0,0.0,0.0,,1e-10,True
+moment_at_zero,"alpha=2.0, k=5.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=5.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=5.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=10.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=10.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=10.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=30.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-10,True
+moment_at_zero,"alpha=2.0, k=30.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=30.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=30.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=100.0",1.3766765505351941e-14,0.0,1.3766765505351941e-14,,1e-10,True
+moment_at_zero,"alpha=2.0, k=100.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=100.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=100.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=-1.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=-1.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=-1.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=-1.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=-1.5",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=-1.5",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=-1.5",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=-1.5",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=-2.0",1.1102230246251565e-16,0.0,1.1102230246251565e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=-2.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=-2.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=-2.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=-5.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=-5.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=-5.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=-5.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=-10.0",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+moment_at_zero,"alpha=2.0, k=-10.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=-10.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=-10.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-12,True
+moment_forms_agree,"alpha=2.0, k=-30.0",1.7763568394002505e-15,0.0,1.7763568394002505e-15,,1e-10,True
+moment_at_zero,"alpha=2.0, k=-30.0",1.0,1.0,0.0,,1e-12,True
+alpha2_point_mass,"alpha=2.0, k=-30.0",0.0,0.0,0.0,,1e-12,True
+alpha2_moment,"alpha=2.0, k=-30.0",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-12,True
+alpha1_chi_ks,k=1.0,0.7696319124723244,0.0,0.7696319124723244,0.7696319124723244,1.95,True
+alpha1_chi_ks,k=1.5,0.6387345866307398,0.0,0.6387345866307398,0.6387345866307398,1.95,True
+alpha1_chi_ks,k=2.0,0.9940924660245449,0.0,0.9940924660245449,0.9940924660245449,1.95,True
+alpha1_chi_ks,k=3.0,1.067869686960675,0.0,1.067869686960675,1.067869686960675,1.95,True
+alpha1_chi_ks,k=5.0,0.7171122226661556,0.0,0.7171122226661556,0.7171122226661556,1.95,True
+alpha1_chi_ks,k=10.0,1.1562684532496135,0.0,1.1562684532496135,1.1562684532496135,1.95,True
+alpha1_chi_ks,k=30.0,1.1082218398249117,0.0,1.1082218398249117,1.1082218398249117,1.95,True
+alpha1_chi_ks,k=100.0,0.9610487618270367,0.0,0.9610487618270367,0.9610487618270367,1.95,True
+alpha1_second_moment_is_one,all k>0,5.684341886080802e-14,0.0,5.684341886080802e-14,,1e-10,True
+alpha1_moments_vs_chi,"all k>0, q grid",8.537615059367454e-14,0.0,8.537615059367454e-14,,1e-10,True
+alpha1_inverse_chi_ks,r=1.0,0.8136917824858866,0.0,0.8136917824858866,0.8136917824858866,1.95,True
+alpha1_inverse_chi_ks,r=1.5,1.193062426175296,0.0,1.193062426175296,1.193062426175296,1.95,True
+alpha1_inverse_chi_ks,r=2.0,0.7867126141543391,0.0,0.7867126141543391,0.7867126141543391,1.95,True
+alpha1_inverse_chi_ks,r=5.0,0.6136142986959333,0.0,0.6136142986959333,0.6136142986959333,1.95,True
+alpha1_inverse_chi_ks,r=10.0,1.0802276072792691,0.0,1.0802276072792691,1.0802276072792691,1.95,True
+alpha1_inverse_chi_ks,r=30.0,0.619606758114977,0.0,0.619606758114977,0.619606758114977,1.95,True
+T_half_closed_form_vs_kanter_ks,b=0.0,0.5723722564904874,0.0,0.5723722564904874,0.5723722564904874,1.95,True
+T_half_closed_form_vs_kanter_ks,b=0.25,1.0894046539280167,0.0,1.0894046539280167,1.0894046539280167,1.95,True
+T_half_closed_form_vs_kanter_ks,b=0.5,0.7368106948192497,0.0,0.7368106948192497,0.7368106948192497,1.95,True
+T_half_closed_form_vs_kanter_ks,b=0.75,0.6356178096938656,0.0,0.6356178096938656,0.6356178096938656,1.95,True
+T_half_closed_form_vs_kanter_ks,b=1.0,0.6514291979947058,0.0,0.6514291979947058,0.6514291979947058,1.95,True
+T_half_closed_form_vs_kanter_ks,b=2.0,0.93129077091958,0.0,0.93129077091958,0.93129077091958,1.95,True
+T_half_closed_form_vs_kanter_ks,b=2.5,0.6403612261841141,0.0,0.6403612261841141,0.6403612261841141,1.95,True
+T_half_closed_form_vs_kanter_ks,b=4.5,0.7083501958777233,0.0,0.7083501958777233,0.7083501958777233,1.95,True
+T_half_closed_form_vs_kanter_ks,b=5.0,0.9992797406132068,0.0,0.9992797406132068,0.9992797406132068,1.95,True
+T_half_closed_form_vs_kanter_ks,b=14.5,0.5186135362676063,0.0,0.5186135362676063,0.5186135362676063,1.95,True
+T_half_closed_form_vs_kanter_ks,b=15.0,0.5518174516993987,0.0,0.5518174516993987,0.5518174516993987,1.95,True
+T_half_closed_form_vs_kanter_ks,b=49.5,0.7526220831200722,0.0,0.7526220831200722,0.7526220831200722,1.95,True
+reflection_qq_max_dev,"alpha=0.3, r=1.0",0.006893156548107311,0.0,0.006893156548107311,,0.04,True
+reflection_ks,"alpha=0.3, r=1.0",0.6561726144849455,0.0,0.6561726144849455,0.6561726144849455,1.95,True
+reflection_moment_zscore,"alpha=0.3, r=1.0",0.7203439997936614,0.0,0.7203439997936614,0.7203439997936614,4.5,True
+reflection_qq_max_dev,"alpha=0.3, r=1.5",0.013946542344564326,0.0,0.013946542344564326,,0.04,True
+reflection_ks,"alpha=0.3, r=1.5",0.9154793826187398,0.0,0.9154793826187398,0.9154793826187398,1.95,True
+reflection_moment_zscore,"alpha=0.3, r=1.5",2.07901259205401,0.0,2.07901259205401,2.07901259205401,4.5,True
+reflection_qq_max_dev,"alpha=0.3, r=2.0",0.009125042192372356,0.0,0.009125042192372356,,0.04,True
+reflection_ks,"alpha=0.3, r=2.0",0.817448775153545,0.0,0.817448775153545,0.817448775153545,1.95,True
+reflection_moment_zscore,"alpha=0.3, r=2.0",0.9833954182333469,0.0,0.9833954182333469,0.9833954182333469,4.5,True
+reflection_qq_max_dev,"alpha=0.3, r=5.0",0.008004644864006276,0.0,0.008004644864006276,,0.04,True
+reflection_ks,"alpha=0.3, r=5.0",1.015091128914047,0.0,1.015091128914047,1.015091128914047,1.95,True
+reflection_moment_zscore,"alpha=0.3, r=5.0",1.3401926598267644,0.0,1.3401926598267644,1.3401926598267644,4.5,True
+reflection_qq_max_dev,"alpha=0.3, r=10.0",0.010501569463500901,0.0,0.010501569463500901,,0.04,True
+reflection_ks,"alpha=0.3, r=10.0",1.209571205014395,0.0,1.209571205014395,1.209571205014395,1.95,True
+reflection_moment_zscore,"alpha=0.3, r=10.0",0.9161473097811179,0.0,0.9161473097811179,0.9161473097811179,4.5,True
+reflection_qq_max_dev,"alpha=0.3, r=30.0",0.013615772926340435,0.0,0.013615772926340435,,0.04,True
+reflection_ks,"alpha=0.3, r=30.0",1.5352858040117654,0.0,1.5352858040117654,1.5352858040117654,1.95,True
+reflection_moment_zscore,"alpha=0.3, r=30.0",1.9125833438704434,0.0,1.9125833438704434,1.9125833438704434,4.5,True
+reflection_qq_max_dev,"alpha=0.5, r=1.0",0.012206838124815354,0.0,0.012206838124815354,,0.04,True
+reflection_ks,"alpha=0.5, r=1.0",0.7747580267412555,0.0,0.7747580267412555,0.7747580267412555,1.95,True
+reflection_moment_zscore,"alpha=0.5, r=1.0",2.3831975716113463,0.0,2.3831975716113463,2.3831975716113463,4.5,True
+reflection_qq_max_dev,"alpha=0.5, r=1.5",0.018399664342249714,0.0,0.018399664342249714,,0.04,True
+reflection_ks,"alpha=0.5, r=1.5",0.8965057166577457,0.0,0.8965057166577457,0.8965057166577457,1.95,True
+reflection_moment_zscore,"alpha=0.5, r=1.5",2.0249704260349204,0.0,2.0249704260349204,2.0249704260349204,4.5,True
+reflection_qq_max_dev,"alpha=0.5, r=2.0",0.014897856800367499,0.0,0.014897856800367499,,0.04,True
+reflection_ks,"alpha=0.5, r=2.0",1.3724285045130802,0.0,1.3724285045130802,1.3724285045130802,1.95,True
+reflection_moment_zscore,"alpha=0.5, r=2.0",1.290600518404804,0.0,1.290600518404804,1.290600518404804,4.5,True
+reflection_qq_max_dev,"alpha=0.5, r=5.0",0.009885426256802587,0.0,0.009885426256802587,,0.04,True
+reflection_ks,"alpha=0.5, r=5.0",0.9787249358221005,0.0,0.9787249358221005,0.9787249358221005,1.95,True
+reflection_moment_zscore,"alpha=0.5, r=5.0",2.3094980534422174,0.0,2.3094980534422174,2.3094980534422174,4.5,True
+reflection_qq_max_dev,"alpha=0.5, r=10.0",0.006748830586559104,0.0,0.006748830586559104,,0.04,True
+reflection_ks,"alpha=0.5, r=10.0",0.6340366708637623,0.0,0.6340366708637623,0.6340366708637623,1.95,True
+reflection_moment_zscore,"alpha=0.5, r=10.0",1.7471060169854373,0.0,1.7471060169854373,1.7471060169854373,4.5,True
+reflection_qq_max_dev,"alpha=0.5, r=30.0",0.008834521889262748,0.0,0.008834521889262748,,0.04,True
+reflection_ks,"alpha=0.5, r=30.0",0.7304861394989065,0.0,0.7304861394989065,0.7304861394989065,1.95,True
+reflection_moment_zscore,"alpha=0.5, r=30.0",1.4632363986689145,0.0,1.4632363986689145,1.4632363986689145,4.5,True
+reflection_qq_max_dev,"alpha=1.0, r=1.0",0.0057982126208130595,0.0,0.0057982126208130595,,0.04,True
+reflection_ks,"alpha=1.0, r=1.0",0.6387800873540108,0.0,0.6387800873540108,0.6387800873540108,1.95,True
+reflection_moment_zscore,"alpha=1.0, r=1.0",2.4244607535997944,0.0,2.4244607535997944,2.4244607535997944,4.5,True
+reflection_qq_max_dev,"alpha=1.0, r=1.5",0.011674398087588553,0.0,0.011674398087588553,,0.04,True
+reflection_ks,"alpha=1.0, r=1.5",0.7289050006688119,0.0,0.7289050006688119,0.7289050006688119,1.95,True
+reflection_moment_zscore,"alpha=1.0, r=1.5",0.7409112372558233,0.0,0.7409112372558233,0.7409112372558233,4.5,True
+reflection_qq_max_dev,"alpha=1.0, r=2.0",0.012102532841732348,0.0,0.012102532841732348,,0.04,True
+reflection_ks,"alpha=1.0, r=2.0",1.2570053699169328,0.0,1.2570053699169328,1.2570053699169328,1.95,True
+reflection_moment_zscore,"alpha=1.0, r=2.0",1.0202534138161565,0.0,1.0202534138161565,1.0202534138161565,4.5,True
+reflection_qq_max_dev,"alpha=1.0, r=5.0",0.013114239838153949,0.0,0.013114239838153949,,0.04,True
+reflection_ks,"alpha=1.0, r=5.0",0.6719840027857944,0.0,0.6719840027857944,0.6719840027857944,1.95,True
+reflection_moment_zscore,"alpha=1.0, r=5.0",1.9866435948902423,0.0,1.9866435948902423,1.9866435948902423,4.5,True
+reflection_qq_max_dev,"alpha=1.0, r=10.0",0.006876946157131678,0.0,0.006876946157131678,,0.04,True
+reflection_ks,"alpha=1.0, r=10.0",0.9091548272984319,0.0,0.9091548272984319,0.9091548272984319,1.95,True
+reflection_moment_zscore,"alpha=1.0, r=10.0",0.4927531913371955,0.0,0.4927531913371955,0.4927531913371955,4.5,True
+reflection_qq_max_dev,"alpha=1.0, r=30.0",0.008696169322447853,0.0,0.008696169322447853,,0.04,True
+reflection_ks,"alpha=1.0, r=30.0",1.087823515097922,0.0,1.087823515097922,1.087823515097922,1.95,True
+reflection_moment_zscore,"alpha=1.0, r=30.0",1.6282407491823865,0.0,1.6282407491823865,1.6282407491823865,4.5,True
+reflection_qq_max_dev,"alpha=1.5, r=1.0",0.007779952218863566,0.0,0.007779952218863566,,0.04,True
+reflection_ks,"alpha=1.5, r=1.0",0.9961174629530352,0.0,0.9961174629530352,0.9961174629530352,1.95,True
+reflection_moment_zscore,"alpha=1.5, r=1.0",1.6924759505477822,0.0,1.6924759505477822,1.6924759505477822,4.5,True
+reflection_qq_max_dev,"alpha=1.5, r=1.5",0.0395243388078157,0.0,0.0395243388078157,,0.04,True
+reflection_ks,"alpha=1.5, r=1.5",0.7795014432314864,0.0,0.7795014432314864,0.7795014432314864,1.95,True
+reflection_moment_zscore,"alpha=1.5, r=1.5",1.8418009190945006,0.0,1.8418009190945006,1.8418009190945006,4.5,True
+reflection_qq_max_dev,"alpha=1.5, r=2.0",0.00999411602134667,0.0,0.00999411602134667,,0.04,True
+reflection_ks,"alpha=1.5, r=2.0",1.097310348078428,0.0,1.097310348078428,1.097310348078428,1.95,True
+reflection_moment_zscore,"alpha=1.5, r=2.0",2.254054343576097,0.0,2.254054343576097,2.254054343576097,4.5,True
+reflection_qq_max_dev,"alpha=1.5, r=5.0",0.015551102723103153,0.0,0.015551102723103153,,0.04,True
+reflection_ks,"alpha=1.5, r=5.0",0.4695982325350088,0.0,0.4695982325350088,0.4695982325350088,1.95,True
+reflection_moment_zscore,"alpha=1.5, r=5.0",2.1954293711896624,0.0,2.1954293711896624,2.1954293711896624,4.5,True
+reflection_qq_max_dev,"alpha=1.5, r=10.0",0.010448650681645041,0.0,0.010448650681645041,,0.04,True
+reflection_ks,"alpha=1.5, r=10.0",0.9012491331479943,0.0,0.9012491331479943,0.9012491331479943,1.95,True
+reflection_moment_zscore,"alpha=1.5, r=10.0",1.4838654770949486,0.0,1.4838654770949486,1.4838654770949486,4.5,True
+reflection_qq_max_dev,"alpha=1.5, r=30.0",0.006862187400152858,0.0,0.006862187400152858,,0.04,True
+reflection_ks,"alpha=1.5, r=30.0",0.630874393203617,0.0,0.630874393203617,0.630874393203617,1.95,True
+reflection_moment_zscore,"alpha=1.5, r=30.0",1.0357379766471764,0.0,1.0357379766471764,1.0357379766471764,4.5,True
+reflection_qq_max_dev,"alpha=1.9, r=1.0",0.009049545014066095,0.0,0.009049545014066095,,0.04,True
+reflection_ks,"alpha=1.9, r=1.0",0.6530103368247652,0.0,0.6530103368247652,0.6530103368247652,1.95,True
+reflection_moment_zscore,"alpha=1.9, r=1.0",1.9951476813848936,0.0,1.9951476813848936,1.9951476813848936,4.5,True
+reflection_qq_max_dev,"alpha=1.9, r=1.5",0.008102518111120626,0.0,0.008102518111120626,,0.04,True
+reflection_ks,"alpha=1.9, r=1.5",0.9059925496382428,0.0,0.9059925496382428,0.9059925496382428,1.95,True
+reflection_moment_zscore,"alpha=1.9, r=1.5",1.501881282386614,0.0,1.501881282386614,1.501881282386614,4.5,True
+reflection_qq_max_dev,"alpha=1.9, r=2.0",0.023004056109347835,0.0,0.023004056109347835,,0.04,True
+reflection_ks,"alpha=1.9, r=2.0",0.8870188836772311,0.0,0.8870188836772311,0.8870188836772311,1.95,True
+reflection_moment_zscore,"alpha=1.9, r=2.0",1.0781555981536166,0.0,1.0781555981536166,1.0781555981536166,4.5,True
+reflection_qq_max_dev,"alpha=1.9, r=5.0",0.00897532256963295,0.0,0.00897532256963295,,0.04,True
+reflection_ks,"alpha=1.9, r=5.0",0.8696263565463139,0.0,0.8696263565463139,0.8696263565463139,1.95,True
+reflection_moment_zscore,"alpha=1.9, r=5.0",1.253758350944771,0.0,1.253758350944771,1.253758350944771,4.5,True
+reflection_qq_max_dev,"alpha=1.9, r=10.0",0.008934477762617717,0.0,0.008934477762617717,,0.04,True
+reflection_ks,"alpha=1.9, r=10.0",0.774758026741238,0.0,0.774758026741238,0.774758026741238,1.95,True
+reflection_moment_zscore,"alpha=1.9, r=10.0",1.1824456895364284,0.0,1.1824456895364284,1.1824456895364284,4.5,True
+reflection_qq_max_dev,"alpha=1.9, r=30.0",0.005202000455016998,0.0,0.005202000455016998,,0.04,True
+reflection_ks,"alpha=1.9, r=30.0",0.5676288400002213,0.0,0.5676288400002213,0.5676288400002213,1.95,True
+reflection_moment_zscore,"alpha=1.9, r=30.0",0.21528832017695498,0.0,0.21528832017695498,0.21528832017695498,4.5,True
+reflection_moment_identity,"alpha=0.3, all r>=1",1.4210854715202004e-14,0.0,1.4210854715202004e-14,,1e-10,True
+reflection_moment_identity,"alpha=0.5, all r>=1",2.842170943040401e-14,0.0,2.842170943040401e-14,,1e-10,True
+reflection_moment_identity,"alpha=1.0, all r>=1",7.105427357601002e-15,0.0,7.105427357601002e-15,,1e-10,True
+reflection_moment_identity,"alpha=1.5, all r>=1",4.440892098500626e-16,0.0,4.440892098500626e-16,,1e-10,True
+reflection_moment_identity,"alpha=1.9, all r>=1",2.220446049250313e-16,0.0,2.220446049250313e-16,,1e-10,True
+reflection_moment_identity,"alpha=2.0, all r>=1",1.1102230246251565e-16,0.0,1.1102230246251565e-16,,1e-10,True
+reflection_density_identity,"alpha=0.3, all r>=1",8.548717289613705e-14,0.0,8.548717289613705e-14,,1e-05,True
+reflection_density_identity,"alpha=0.5, all r>=1",5.551115123125783e-14,0.0,5.551115123125783e-14,,1e-05,True
+reflection_density_identity,"alpha=1.0, all r>=1",2.453592884421596e-14,0.0,2.453592884421596e-14,,1e-05,True
+reflection_density_identity,"alpha=1.5, all r>=1",8.215650382226158e-15,0.0,8.215650382226158e-15,,1e-05,True
+reflection_density_identity,"alpha=1.9, all r>=1",3.643751966819764e-13,0.0,3.643751966819764e-13,,1e-05,True
+size_bias_importance_weight_zscore,"alpha=0.5, r=2.0",0.8052659022645225,0.0,0.8052659022645225,0.8052659022645225,4.5,True
+size_bias_importance_weight_zscore,"alpha=0.5, r=5.0",2.592292321031658,0.0,2.592292321031658,2.592292321031658,4.5,True
+size_bias_importance_weight_zscore,"alpha=1.5, r=2.0",0.4219367902754055,0.0,0.4219367902754055,0.4219367902754055,4.5,True
+size_bias_importance_weight_zscore,"alpha=1.5, r=5.0",1.0877928401197228,0.0,1.0877928401197228,1.0877928401197228,4.5,True
+gauss_limit_mean_rel_err,"alpha=0.5, characteristic, r=300",0.0026535370073057507,0.0,0.0026535370073057507,,0.05,True
+gauss_limit_sd_ratio_last_over_first,"alpha=0.5, characteristic",0.1541263301675322,0.0,0.1541263301675322,,1.0,True
+gauss_limit_sd_sqrt_r_scaling,"alpha=0.5, characteristic",0.9871601205084068,1.0,0.012839879491593154,,0.05,True
+gauss_limit_skew_ratio_last_over_first,"alpha=0.5, characteristic",0.14267213082888983,0.0,0.14267213082888983,,1.0,True
+gauss_limit_mean_rel_err,"alpha=0.5, ordinary, r=300",0.0022305914043093678,0.0,0.0022305914043093678,,0.05,True
+gauss_limit_sd_ratio_last_over_first,"alpha=0.5, ordinary",0.19034678916016537,0.0,0.19034678916016537,,1.0,True
+gauss_limit_sd_sqrt_r_scaling,"alpha=0.5, ordinary",1.0017218991337489,1.0,0.001721899133748872,,0.05,True
+gauss_limit_skew_ratio_last_over_first,"alpha=0.5, ordinary",0.17948849100745234,0.0,0.17948849100745234,,1.0,True
+gauss_limit_mean_rel_err,"alpha=1.5, characteristic, r=300",0.00024686394792006183,0.0,0.00024686394792006183,,0.05,True
+gauss_limit_sd_ratio_last_over_first,"alpha=1.5, characteristic",0.17180939467792247,0.0,0.17180939467792247,,1.0,True
+gauss_limit_sd_sqrt_r_scaling,"alpha=1.5, characteristic",0.9976464670497543,1.0,0.0023535329502456515,,0.05,True
+gauss_limit_skew_ratio_last_over_first,"alpha=1.5, characteristic",0.15966721417338997,0.0,0.15966721417338997,,1.0,True
+gauss_limit_mean_rel_err,"alpha=1.5, ordinary, r=300",0.0002910239082584143,0.0,0.0002910239082584143,,0.05,True
+gauss_limit_sd_ratio_last_over_first,"alpha=1.5, ordinary",0.18338094259561338,0.0,0.18338094259561338,,1.0,True
+gauss_limit_sd_sqrt_r_scaling,"alpha=1.5, ordinary",1.00191786996265,1.0,0.0019178699626500872,,0.05,True
+gauss_limit_skew_ratio_last_over_first,"alpha=1.5, ordinary",0.21175728028616764,0.0,0.21175728028616764,,1.0,True
+fourth_moment_iff_k_gt_5_minus_alpha,alpha=0.3,1.0,1.0,0.0,,0.0,True
+characteristic_all_moments_finite,alpha=0.3,1.0,1.0,0.0,,0.0,True
+fourth_moment_iff_k_gt_5_minus_alpha,alpha=0.5,1.0,1.0,0.0,,0.0,True
+characteristic_all_moments_finite,alpha=0.5,1.0,1.0,0.0,,0.0,True
+fourth_moment_iff_k_gt_5_minus_alpha,alpha=1.0,1.0,1.0,0.0,,0.0,True
+characteristic_all_moments_finite,alpha=1.0,1.0,1.0,0.0,,0.0,True
+fourth_moment_iff_k_gt_5_minus_alpha,alpha=1.5,1.0,1.0,0.0,,0.0,True
+characteristic_all_moments_finite,alpha=1.5,1.0,1.0,0.0,,0.0,True
+fourth_moment_iff_k_gt_5_minus_alpha,alpha=1.9,1.0,1.0,0.0,,0.0,True
+characteristic_all_moments_finite,alpha=1.9,1.0,1.0,0.0,,0.0,True
+geometric_centring_zscore,"alpha=0.5, k=2.0",0.6170429481266132,0.0,0.6170429481266132,0.6170429481266132,4.5,True
+log_mean_is_log_moment_derivative,"alpha=0.5, k=2.0",0.4410293220846739,0.44102932208775547,3.0815905383008158e-12,,1e-06,True
+geometric_centring_zscore,"alpha=0.5, k=5.0",1.0440418658081607,0.0,1.0440418658081607,1.0440418658081607,4.5,True
+log_mean_is_log_moment_derivative,"alpha=0.5, k=5.0",1.0591603293086393,1.059160329430863,1.2222356460256378e-10,,1e-06,True
+geometric_centring_zscore,"alpha=0.5, k=-1.0",-0.4804556915537492,0.0,0.4804556915537492,-0.4804556915537492,4.5,True
+log_mean_is_log_moment_derivative,"alpha=0.5, k=-1.0",-1.4807500929192583,-1.4807500929276733,8.415046437448837e-12,,1e-06,True
+geometric_centring_zscore,"alpha=0.5, k=-5.0",0.2809173152567169,0.0,0.2809173152567169,0.2809173152567169,4.5,True
+log_mean_is_log_moment_derivative,"alpha=0.5, k=-5.0",-1.3911963986146245,-1.391196398879698,2.650735186904285e-10,,1e-06,True
+geometric_centring_zscore,"alpha=1.0, k=2.0",-0.9582267136453125,0.0,0.9582267136453125,-0.9582267136453125,4.5,True
+log_mean_is_log_moment_derivative,"alpha=1.0, k=2.0",-0.2886078324604302,-0.28860783245076643,9.663769784395981e-12,,1e-06,True
+geometric_centring_zscore,"alpha=1.0, k=5.0",-1.2317434796417461,0.0,1.2317434796417461,-1.2317434796417461,4.5,True
+log_mean_is_log_moment_derivative,"alpha=1.0, k=5.0",-0.10656704565459306,-0.10656704561445607,4.0136990953065776e-11,,1e-06,True
+geometric_centring_zscore,"alpha=1.0, k=-1.0",-1.0863071916227602,0.0,1.0863071916227602,-1.0863071916227602,4.5,True
+log_mean_is_log_moment_derivative,"alpha=1.0, k=-1.0",-0.05796575781868984,-0.05796575782920621,1.0516372495050774e-11,,1e-06,True
+geometric_centring_zscore,"alpha=1.0, k=-5.0",-1.3788169494680913,0.0,1.3788169494680913,-1.3788169494680913,4.5,True
+log_mean_is_log_moment_derivative,"alpha=1.0, k=-5.0",-0.0032468015387365763,-0.0032468016121562915,7.341971518595725e-11,,1e-06,True
+geometric_centring_zscore,"alpha=1.5, k=2.0",0.08218672923615944,0.0,0.08218672923615944,0.08218672923615944,4.5,True
+log_mean_is_log_moment_derivative,"alpha=1.5, k=2.0",-0.3591660512246297,-0.35916605122031087,4.31882307694309e-12,,1e-06,True
+geometric_centring_zscore,"alpha=1.5, k=5.0",-0.7948123942541369,0.0,0.7948123942541369,-0.7948123942541369,4.5,True
+log_mean_is_log_moment_derivative,"alpha=1.5, k=5.0",-0.30502835374757176,-0.305028353759282,1.1710243885687532e-11,,1e-06,True
+geometric_centring_zscore,"alpha=1.5, k=-1.0",-0.5835845258488325,0.0,0.5835845258488325,-0.5835845258488325,4.5,True
+log_mean_is_log_moment_derivative,"alpha=1.5, k=-1.0",0.2436415211311271,0.24364152112698664,4.140465748037059e-12,,1e-06,True
+geometric_centring_zscore,"alpha=1.5, k=-5.0",-0.21389472387175806,0.0,0.21389472387175806,-0.21389472387175806,4.5,True
+log_mean_is_log_moment_derivative,"alpha=1.5, k=-5.0",0.268699796968086,0.2686997969745295,6.4435123903194835e-12,,1e-06,True

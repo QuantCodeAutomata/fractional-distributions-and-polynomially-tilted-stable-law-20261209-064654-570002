@@ -1,0 +1,8 @@
+name,v1,v2,R,side,boundary_B,attainable
+GLD,0.2867,0.2499,0.2683,below diagonal,,True
+TLT,0.1932,0.092,0.1426,below diagonal,1.0278377704210213,True
+BTC,0.2896,0.3611,0.32535000000000003,above diagonal,,True
+DXY,0.1241,0.1806,0.15235,above diagonal,0.524379366497631,True
+SPX,0.381,0.3572,0.3691,below diagonal,,True
+SPX bull,0.1207,0.1754,0.14805000000000001,above diagonal,0.505329649946388,True
+SPX bear,0.2574,0.2573,0.25734999999999997,below diagonal,2.1660632928818506,True

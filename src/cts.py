@@ -25,7 +25,7 @@ from src import config
 
 def cts_cgf(tau2: float, z: float, theta: np.ndarray | float) -> np.ndarray:
     """C_S(theta) = tau2 z^2 [(1 - theta/z) log(1 - theta/z) + theta/z], theta < z."""
-    x = np.asarray(theta, dtype=float) / z
+    x = np.asarray(theta) / z
     with np.errstate(divide="ignore", invalid="ignore"):
         term = np.where(x == 1.0, 0.0, (1.0 - x) * np.log1p(-x))
     return tau2 * z * z * (term + x)
