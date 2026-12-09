@@ -80,7 +80,7 @@ def partition_stats(labels: np.ndarray) -> dict[str, object]:
     episodes = int(((lab[1:] == 1) & (lab[:-1] == 0)).sum() + (lab[0] == 1))
     counts = np.zeros((2, 2))
     for a, b in zip(lab[:-1], lab[1:]):
-        counts[1 - a, 1 - b] += 1
+        counts[a, b] += 1
     P = counts / counts.sum(axis=1, keepdims=True)
     w, v = np.linalg.eig(P.T)
     pi = np.real(v[:, np.argmax(np.real(w))])
