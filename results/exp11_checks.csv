@@ -1,0 +1,17 @@
+check,setting,value,reference,abs_err,stat,tol,passed
+n_bear,bear,2201.0,2996.0,795.0,,59.92,False
+exkurt,bear,4.245676941260289,5.401,1.155323058739711,,0.5401,False
+tau,mle,0.41826436053357435,0.457,0.038735639466425664,,0.045700000000000005,True
+tau,penalized,0.4670274921203976,0.506,0.03897250787960238,,0.050600000000000006,True
+tau,matched,0.46951909396381064,0.507,0.037480906036189365,,0.0507,True
+exkurt_model,penalized,4.178360413038315,5.35,1.1716395869616845,,0.535,False
+tau_ordering_mle_below_matched,bear,1.0,1.0,0.0,,0.0,True
+mle_model_kurt_below_sample,bear,1.0,1.0,0.0,,0.0,True
+tau2_matched_at_printed_kurt,printed,0.25740485429528953,0.2574,4.854295289513644e-06,,0.0005,True
+tau2_matched_equals_v1,bear,0.22044817959659765,0.22044817959659765,0.0,,1e-12,True
+qq_max_dev_central_over_sd,mle,0.1345829749637041,0.0,0.1345829749637041,,0.25,True
+qq_central_smaller_than_tail,mle,1.0,1.0,0.0,,0.0,True
+qq_max_dev_central_over_sd,penalized,0.1921622291000481,0.0,0.1921622291000481,,0.25,True
+qq_central_smaller_than_tail,penalized,1.0,1.0,0.0,,0.0,True
+qq_max_dev_central_over_sd,matched,0.20341656752032758,0.0,0.20341656752032758,,0.25,True
+qq_central_smaller_than_tail,matched,1.0,1.0,0.0,,0.0,True

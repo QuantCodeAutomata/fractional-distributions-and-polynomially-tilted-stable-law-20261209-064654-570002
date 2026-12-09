@@ -1,8 +1,8 @@
 """Two-state statistical jump model (Shu et al. [14] as cited in paper Section 7.3): clustering of feature vectors built
 from past returns, with a penalty on every change of state.
 
-The paper does not specify the features or the penalty; the choices below (exponentially weighted mean return and
-downside deviation at three half-lives, squared Euclidean loss, k-means initialisation) follow the usual statistical
+The paper does not specify the features or the penalty; the choices below (exponentially weighted downside
+deviation and Sortino ratio at three half-lives, squared Euclidean loss, k-means initialisation) follow the usual statistical
 jump model construction.
 
 Public signatures
@@ -11,7 +11,7 @@ make_features(r, halflives=None) -> ndarray (n, 2 * len(halflives))   standardis
 fit_jump_model(features, r, penalty, n_iter=None) -> ndarray (n,) of 0/1 labels, 1 = bear
 dp_states(loss, penalty) -> ndarray                      dynamic programme minimising loss + penalty * (#switches)
 partition_stats(labels) -> dict(n_bull, n_bear, n_episodes, P, pi)
-calibrate_penalty(features, r, target_bear, penalties=None) -> dict(penalty, labels)
+calibrate_penalty(features, r, target_bear, target_episodes, penalties=None) -> dict(penalty, labels, gap)
 """
 from __future__ import annotations
 
@@ -23,13 +23,15 @@ from src import config
 
 
 def make_features(r: np.ndarray, halflives: tuple[float, ...] | None = None) -> np.ndarray:
-    """EWM mean return and EWM downside deviation sqrt(EWM[min(r,0)^2]) for each half-life, standardised."""
+    """EWM downside deviation sqrt(EWM[min(r,0)^2]) and EWM Sortino ratio (EWM mean / downside deviation) for each
+    half-life, standardised."""
     halflives = halflives or config.JUMP_HALFLIVES
     s = pd.Series(np.asarray(r, dtype=float))
     cols = []
     for h in halflives:
-        cols.append(s.ewm(halflife=h).mean().to_numpy())
-        cols.append(np.sqrt((np.minimum(s, 0.0) ** 2).ewm(halflife=h).mean().to_numpy()))
+        mean = s.ewm(halflife=h).mean().to_numpy()
+        dd = np.sqrt((np.minimum(s, 0.0) ** 2).ewm(halflife=h).mean().to_numpy())
+        cols.extend([dd, np.nan_to_num(mean / np.where(dd > 0, dd, np.nan))])
     x = np.column_stack(cols)
     return (x - x.mean(axis=0)) / x.std(axis=0)
 
@@ -86,14 +88,25 @@ def partition_stats(labels: np.ndarray) -> dict[str, object]:
     return dict(n_bull=int(len(lab) - n_bear), n_bear=n_bear, n_episodes=episodes, P=P, pi=pi)
 
 
-def calibrate_penalty(features: np.ndarray, r: np.ndarray, target_bear: int,
+def calibrate_penalty(features: np.ndarray, r: np.ndarray, target_bear: int, target_episodes: int,
                       penalties: np.ndarray | None = None) -> dict[str, object]:
-    """Penalty from a grid whose partition has the bear count closest to the target (the paper does not give the penalty)."""
+    """Penalty from a grid minimising |n_bear - target_bear|/target_bear + |episodes - target_episodes|/target_episodes
+    (the paper does not give the penalty; it prints the bear count and the number of bear episodes)."""
     penalties = config.JUMP_PENALTY_GRID if penalties is None else penalties
     best = None
     for p in penalties:
         lab = fit_jump_model(features, r, float(p))
-        gap = abs(int(lab.sum()) - target_bear)
+        st = partition_stats(lab)
+        gap = abs(st["n_bear"] - target_bear) / target_bear + abs(st["n_episodes"] - target_episodes) / target_episodes
         if best is None or gap < best["gap"]:
             best = dict(penalty=float(p), labels=lab, gap=gap)
     return best
+
+
+def regime_labels(r: np.ndarray, target_bear: int | None = None) -> dict[str, object]:
+    """Bull/bear labels of a return sample: features from past returns, penalty calibrated so that the number of bear
+    days and bear episodes are closest to the printed Section 7.3 counts, then the penalised fit. Returns penalty, labels, partition stats."""
+    target_bear = config.EXP10_PAPER_BEAR_N if target_bear is None else target_bear
+    r = np.asarray(r, dtype=float)
+    best = calibrate_penalty(make_features(r), r, target_bear, config.EXP10_PAPER_EPISODES)
+    return dict(penalty=best["penalty"], labels=best["labels"], **partition_stats(best["labels"]))

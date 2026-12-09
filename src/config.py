@@ -31,7 +31,7 @@ CTS_EPS_J = 1e-4  # default jump truncation threshold of the compound-Poisson sa
 # --- Experiments 10-11: jump model (Section 7.3) ---
 JUMP_HALFLIVES = (5.0, 10.0, 21.0)  # EWM half-lives in trading days of the jump-model features (paper: not specified)
 JUMP_MAX_ITER = 50  # maximum alternating iterations of the jump-model fit (not specified in the paper)
-JUMP_PENALTY_GRID = (5.0, 10.0, 20.0, 40.0, 60.0, 80.0, 100.0, 140.0, 200.0)  # candidate switch penalties (paper: not specified)
+JUMP_PENALTY_GRID = (1.0, 2.0, 3.0, 5.0, 7.0, 10.0, 15.0, 20.0, 30.0, 50.0, 100.0)  # candidate switch penalties (paper: not specified)
 
 # --- Experiment 3: fractional chi V_{alpha,k} (Section 4) ---
 EXP3_SEED_OFFSET = 3  # offset added to SEED for the experiment-3 random generator (implementation choice)
@@ -324,3 +324,34 @@ EXP8_FIG1_LIMITS = (0.5, 0.5)  # (x max, y max) of Figure 1 (implementation choi
 EXP8_FIG3_LIMITS = (0.5, 5.0)  # (panel (a) axis max for both axes, panel (b) ordinate max) of Figure 3 (implementation choice)
 EXP8_ORIGIN_ALPHA_TOL = 1e-2  # v1 at alpha = EXP8_ALPHA_MAX must stay below this, i.e. the curves reach the origin (implementation choice)
 EXP8_STUDENT_PLOT_K = (4.05, 4.2, 4.5, 5.0, 6.0, 10.0, 20.0, 100.0, 1000.0)  # k nodes of the dotted Student curve (implementation choice)
+
+# --- Experiment 9: coordinate-matched GSaS fits to GLD, TLT, BTC, DXY (Section 7.2, Table 1) ---
+EXP9_END_DATE = "2026-09-04"  # last observation of every sample (Table 1)
+EXP9_START_DATES = {"GLD": "2004-11-19", "TLT": "2002-07-31", "BTC": "2017-01-04", "DXY": "1991-02-04"}  # first price date (Table 1)
+EXP9_NYSE_ONLY = {"GLD": False, "TLT": False, "BTC": True, "DXY": True}  # prices restricted to NYSE trading days (Table 1)
+EXP9_PAPER_STATS = {  # Table 1: exkurt, SPD, v1, v2, alpha, k
+    "GLD": (6.443, 0.5804, 0.2867, 0.2499, 0.2629, 14.58),
+    "TLT": (3.498, 0.4580, 0.1932, 0.0920, 1.2214, 4.80),
+    "BTC": (6.554, 0.6857, 0.2896, 0.3611, 0.3451, -6.35),
+    "DXY": (1.929, 0.5231, 0.1241, 0.1806, 0.8760, -3.24),
+}
+EXP9_PAPER_N = {"GLD": 5482, "TLT": 6064, "BTC": 2431, "DXY": 8959}  # sample sizes printed in Table 1
+EXP9_V_TOL = 0.005  # absolute tolerance on (v1, v2) against the printed coordinates (printed to 4 decimals; vendor differences)
+EXP9_FIT_REL_TOL = 0.05  # relative tolerance on the fitted (alpha, k) against Table 1 (printed values)
+EXP9_HIST_BINS = 80  # histogram bins of Figure 4 (not specified in the paper)
+
+# --- Experiments 10-11: SPX regimes and LNN fits (Sections 7.3, 6.2) ---
+EXP10_START_DATE = "1991-01-31"  # first price; first return 1991-02-01 (Section 7.3)
+EXP10_END_DATE = "2026-09-04"  # last observation (Section 7.3)
+EXP10_PAPER_N = 8962  # number of daily returns (Section 7.3)
+EXP10_PAPER_BEAR_N = 2996  # bear observations (Section 7.3)
+EXP10_PAPER_BULL_N = 5966  # bull observations (Section 7.3)
+EXP10_PAPER_EPISODES = 35  # bear episodes (Section 7.3)
+EXP10_PAPER_STATS = {  # Table 1 / Section 7.3: exkurt, SPD, v1, v2, alpha, k
+    "full": (10.772, 0.6817, 0.3810, 0.3572, 0.0993, 28.15),
+    "bull": (1.861, 0.5190, 0.1207, 0.1754, 0.8884, -3.26),
+    "bear": (5.401, 0.5868, 0.2574, 0.2573, 0.001286, 3021.82),
+}
+EXP11_PAPER_TAU = {"mle": 0.457, "penalized": 0.506, "matched": 0.507}  # Figure 7 annotations (log-standard deviations)
+EXP11_PAPER_PENALIZED_KURT = 5.35  # model excess kurtosis of the penalized fit (Figure 7)
+EXP11_PENALTY = 1e-2  # kurtosis penalty weight lambda (Figure 7); the penalty functional is not specified in the paper

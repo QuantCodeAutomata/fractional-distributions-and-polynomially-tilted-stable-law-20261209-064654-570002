@@ -10,6 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 import requests
+import yfinance as yf
 from dotenv import load_dotenv
 
 API_ROOT = "https://quantx-api.limex.pro/apis/dataloader"
@@ -204,14 +205,12 @@ def load_ohlcv(
     return bars, meta
 
 
-YAHOO_SYMBOLS = {"SPX": "^GSPC", "DXY": "DX-Y.NYB"}  # index series the Dataloader and the Massive plan do not serve
+YAHOO_SYMBOLS = {"SPX": "^GSPC", "DXY": "DX-Y.NYB", "BTC_YAHOO": "BTC-USD"}  # index series the Dataloader and the Massive plan do not serve
 DATALOADER_SYMBOLS = {"GLD": "GLD", "TLT": "TLT", "BTC": "X:BTCUSD"}
 
 
 def load_yahoo_close(symbol: str, start_date: str, end_date: str) -> pd.Series:
     """Daily closes of an index from Yahoo Finance, indexed by trading date (end date inclusive)."""
-    import yfinance as yf
-
     end = (pd.Timestamp(end_date) + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
     cache = CACHE_DIR / f"yahoo_{symbol}_{start_date}_{end_date}.csv"
     if cache.exists():
@@ -245,3 +244,19 @@ def simple_returns(close: pd.Series, trading_days: pd.DatetimeIndex | None = Non
     if trading_days is not None:
         close = close[close.index.isin(trading_days)]
     return (close / close.shift(1) - 1.0).dropna()
+
+
+def load_returns(asset: str, start_date: str, end_date: str, nyse_days_only: bool = False) -> tuple[pd.Series, dict]:
+    """Daily simple returns of ``asset`` from the first price on ``start_date`` to ``end_date``.
+
+    With ``nyse_days_only`` the prices are restricted to NYSE trading days (taken from the S&P 500 index calendar)
+    before returns are formed, so a return that spans a weekend covers several calendar days (Section 7.2)."""
+    close, meta = load_close(asset, start_date, end_date)
+    days = None
+    if nyse_days_only:
+        days = load_close("SPX", "1990-01-01", end_date)[0].index
+    close = close[close.index >= pd.Timestamp(start_date)]
+    ret = simple_returns(close, days)
+    meta.update(n_returns=len(ret), first_return=str(ret.index[0].date()), last_return=str(ret.index[-1].date()),
+                n_prices=len(close if days is None else close[close.index.isin(days)]))
+    return ret, meta
